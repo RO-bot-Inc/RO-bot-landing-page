@@ -229,7 +229,7 @@ We put numbers on what that costs in [why your MPI completion rate is your bigge
 
 ## Take the typing out of it
 
-Most of the cost of a good MPI is the second job: typing up what the tech already saw. With TenthGear, the tech says it instead. "Left front pad, 3 millimeters" fills in the item with the measurement and the right color, on a color-coded carousel that follows the same 38 items above. If the tech shoots an MPI video, TenthGear matches what they said on camera to the checklist, and the tech reviews the findings before anything is applied. The customer gets a [report](/product/) with the reds and yellows in plain language.
+Most of the cost of a good MPI is the second job: typing up what the tech already saw. With TenthGear, the tech says it instead. "Left front pad, 3 millimeters" fills in the item with the measurement and the right color, on a color-coded carousel that follows the same 38 items above. If the tech shoots an MPI video, TenthGear matches what they said on camera to the checklist and places the matching findings on the report automatically; the tech only reviews the ones that disagree with a score or that the AI could not match. The customer gets a [report](/product/) with the reds and yellows in plain language.
 
 ## Run it for one week
 
