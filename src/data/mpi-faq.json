@@ -47,7 +47,7 @@
    "name": "What if the voice finding is wrong?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "The tech reviews every finding on the report before saving. Nothing becomes a line on the RO without the tech."
+    "text": "Findings that match an item are placed on the report automatically; the tech only reviews the ones that disagree with a score or that the AI could not match. Nothing becomes a line on the RO without the tech."
    }
   },
   {
@@ -55,7 +55,7 @@
    "name": "Does it work in a loud shop?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The tech presses and holds the mic and talks with the phone close, the way they would on a call, so the app hears their voice over the air tools and compressors. Every finding shows up on the report for the tech to review before it is saved, so a misheard word gets caught in the bay, not by the customer."
+    "text": "Yes. The tech presses and holds the mic and talks with the phone close, the way they would on a call, so the app hears their voice over the air tools and compressors. Findings land on the report in the bay, where the tech can see and correct them before anything goes to the customer."
    }
   },
   {
