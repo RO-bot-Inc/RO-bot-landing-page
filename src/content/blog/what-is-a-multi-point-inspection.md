@@ -1,7 +1,7 @@
 ---
 title: "What Is a Multi-Point Inspection?"
 subtitle: "What it checks, and what makes the results useful"
-date: "2026-12-04"
+date: "2026-12-05"
 category: "Multi-Point Inspections"
 tags: ["MPI", "Multi-Point Inspections", "Service Department", "Fixed Ops", "Customer Pay"]
 excerpt: "Every car in your drive is supposed to get one. Here is what a multi-point inspection checks, how the results move through the store, and what makes them useful to the advisor and the customer."
