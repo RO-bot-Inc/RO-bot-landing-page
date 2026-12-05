@@ -36,11 +36,11 @@ A multi-point inspection is a standard walk-around and under-car check of a vehi
 
 Each point gets one of three colors:
 
-| Color | Meaning | What happens next |
-|---|---|---|
-| **Green** | Good, no action needed | Nothing, but it shows on the customer's report |
-| **Yellow** | Needs attention soon | Advisor mentions it; often scheduled for a later visit |
-| **Red** | Needs attention now | Advisor quotes it today |
+<div class="not-prose my-8 grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+<div class="rounded-lg border border-gray-200 border-t-[6px] border-t-[#78bc61] bg-white p-4 flex flex-col gap-2"><span class="flex items-center gap-2 text-xl font-extrabold text-navy"><span class="inline-block w-3 h-3 rounded-full bg-[#78bc61]" aria-hidden="true"></span>Green</span><span class="text-[15px] font-semibold text-gray-900">Good, no action needed</span><span class="text-sm leading-snug text-gray-600">Nothing, but it shows on the customer's report.</span></div>
+<div class="rounded-lg border border-gray-200 border-t-[6px] border-t-[#ffd23f] bg-white p-4 flex flex-col gap-2"><span class="flex items-center gap-2 text-xl font-extrabold text-navy"><span class="inline-block w-3 h-3 rounded-full bg-[#ffd23f]" aria-hidden="true"></span>Yellow</span><span class="text-[15px] font-semibold text-gray-900">Needs attention soon</span><span class="text-sm leading-snug text-gray-600">Advisor mentions it; often scheduled for a later visit.</span></div>
+<div class="rounded-lg border border-gray-200 border-t-[6px] border-t-[#b9314f] bg-white p-4 flex flex-col gap-2"><span class="flex items-center gap-2 text-xl font-extrabold text-navy"><span class="inline-block w-3 h-3 rounded-full bg-[#b9314f]" aria-hidden="true"></span>Red</span><span class="text-[15px] font-semibold text-gray-900">Needs attention now</span><span class="text-sm leading-snug text-gray-600">Advisor quotes it today.</span></div>
+</div>
 
 Items that can be measured, like brake pads, tire tread and battery voltage, get a number as well as a color. That number is what makes the color believable to the customer.
 
@@ -48,13 +48,16 @@ Items that can be measured, like brake pads, tire tread and battery voltage, get
 
 Most dealership MPIs cover the same ground in roughly the same order: around the outside, inside the cab, under the hood, then on the lift. TenthGear's voice-first MPI uses 38 items in seven groups:
 
-1. **Exterior** (5): lights, wipers, glass, horn, body condition
-2. **Interior** (3): cabin filter, upholstery and trim, parking brake
-3. **Under the hood** (9): belts, hoses, radiator, air filter, fluids, A/C
-4. **Battery** (2): terminals and cables, battery health
-5. **Brakes** (5): pads at each wheel, brake fluid
-6. **Tires and wheels** (6): tread at each wheel, wheels, alignment
-7. **Undercarriage, on the lift** (8): exhaust, fuel system, leaks, driveline, suspension, steering
+<ol class="not-prose my-8 grid grid-cols-2 sm:grid-cols-4 gap-2.5 list-none p-0">
+<li class="rounded-lg bg-surface p-3 flex flex-col gap-1"><span class="text-2xl font-extrabold text-navy">5</span><span class="text-sm font-bold text-gray-900">Exterior</span><span class="text-xs leading-snug text-gray-600">Lights, wipers, glass, horn, body condition</span></li>
+<li class="rounded-lg bg-surface p-3 flex flex-col gap-1"><span class="text-2xl font-extrabold text-navy">3</span><span class="text-sm font-bold text-gray-900">Interior</span><span class="text-xs leading-snug text-gray-600">Cabin filter, upholstery and trim, parking brake</span></li>
+<li class="rounded-lg bg-surface p-3 flex flex-col gap-1"><span class="text-2xl font-extrabold text-navy">9</span><span class="text-sm font-bold text-gray-900">Under the hood</span><span class="text-xs leading-snug text-gray-600">Belts, hoses, radiator, air filter, fluids, A/C</span></li>
+<li class="rounded-lg bg-surface p-3 flex flex-col gap-1"><span class="text-2xl font-extrabold text-navy">2</span><span class="text-sm font-bold text-gray-900">Battery</span><span class="text-xs leading-snug text-gray-600">Terminals and cables, battery health</span></li>
+<li class="rounded-lg bg-surface p-3 flex flex-col gap-1"><span class="text-2xl font-extrabold text-navy">5</span><span class="text-sm font-bold text-gray-900">Brakes</span><span class="text-xs leading-snug text-gray-600">Pads at each wheel, brake fluid</span></li>
+<li class="rounded-lg bg-surface p-3 flex flex-col gap-1"><span class="text-2xl font-extrabold text-navy">6</span><span class="text-sm font-bold text-gray-900">Tires and wheels</span><span class="text-xs leading-snug text-gray-600">Tread at each wheel, wheels, alignment</span></li>
+<li class="rounded-lg bg-surface p-3 flex flex-col gap-1"><span class="text-2xl font-extrabold text-navy">8</span><span class="text-sm font-bold text-gray-900">Undercarriage, on the lift</span><span class="text-xs leading-snug text-gray-600">Exhaust, fuel system, leaks, driveline, suspension, steering</span></li>
+<li class="rounded-lg bg-navy p-3 flex flex-col gap-1"><span class="text-2xl font-extrabold text-white">38</span><span class="text-sm font-bold text-white">Items in all</span><span class="text-xs leading-snug text-muted">In walk order</span></li>
+</ol>
 
 The full list, in walk order with the red and yellow lines for each measurement, is in our [multi-point inspection checklist](/blog/multi-point-inspection-checklist/).
 
@@ -65,6 +68,8 @@ In a franchise dealership the MPI passes through three hands:
 1. **The technician** runs the inspection, marks each item and records measurements and notes. Increasingly that includes a short video of anything red or yellow.
 2. **The service advisor** reviews the results, prices the yellows and reds, and sorts out pay type. A red item on a car still under factory coverage is a warranty line, not a customer-pay sale, and the advisor needs to know which is which before calling the customer.
 3. **The customer** gets the report, by text or email, usually with photos or video, and approves or declines each recommendation.
+
+<figure class="not-prose my-8"><img src="/images/mpi/how-4-customer-report-ui.jpg" alt="Customer at a kitchen table reading a multi-point inspection report on a phone, with recommended repairs marked now and soon" loading="lazy" class="w-full aspect-[16/10] object-cover object-[50%_55%] rounded-xl"><figcaption class="mt-3 text-sm text-gray-500">The customer gets the report by text or email, usually with photos or video.</figcaption></figure>
 
 Declined items are not dead. They are the list your BDC calls from next month. More on that in [the cheapest revenue in your store](/blog/recover-declined-service-work/).
 
@@ -114,15 +119,13 @@ A useful MPI helps the advisor explain the findings and the customer make an inf
 
 TenthGear turns the technician's spoken findings into a structured MPI report, reducing the separate work of entering those findings on a checklist.
 
-For example, a technician might say:
+For example, here is a spoken finding and the report entry it becomes:
 
-> Left front tire is at three thirty-seconds, with wear on the inside edge.
-
-The corresponding report entry would capture:
-
-- **Item:** Tire tread, left front
-- **Tread depth:** 3/32 inch
-- **Note:** Wear on the inside edge
+<div class="not-prose my-8 grid grid-cols-1 sm:grid-cols-[1fr_28px_1fr] gap-3 items-center">
+<div class="rounded-xl bg-navy text-white p-5 flex flex-col gap-2.5"><span class="flex items-center gap-2 text-xs font-bold tracking-wider uppercase text-muted"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0"></path><path d="M12 18v3"></path></svg>The tech says</span><span class="text-[17px] leading-relaxed italic">&ldquo;Left front tire is at three thirty-seconds, with wear on the inside edge.&rdquo;</span></div>
+<svg class="mx-auto rotate-90 sm:rotate-0" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#7b8794" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg>
+<div class="rounded-xl border border-gray-200 overflow-hidden shadow-[0_10px_24px_-14px_rgba(15,42,68,.35)] bg-white"><img src="/images/mpi/lines/tires.jpg" alt="" loading="lazy" class="block w-full h-24 object-cover"><div class="px-4 py-3 flex flex-col gap-1.5"><span class="text-[11px] font-bold tracking-wider uppercase text-gray-500">On the MPI report</span><span class="flex items-center gap-2 text-[15px] font-bold text-gray-900"><span class="inline-block w-3 h-3 rounded-full bg-[#ffd23f]" aria-hidden="true"></span><span class="flex-1">Tire tread, left front</span><span>3/32"</span></span><span class="text-sm text-gray-600">Note: wear on the inside edge</span></div></div>
+</div>
 
 The advisor has a measurement and a specific finding to discuss with the customer, instead of having to ask the technician what a tire score means.
 
