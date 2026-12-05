@@ -23,6 +23,7 @@ Post-publication tracking of target keywords. Review quarterly.
 | mpi-video-guide | 2026-10-15 | mpi video | — | — |
 | multi-point-inspection-checklist | 2026-10-23 | multi point inspection checklist | — | — |
 | warranty-parts-markup-increase | 2026-11-09 | warranty parts markup increase | — | — |
+| what-is-a-multi-point-inspection | 2026-12-05 | what is a multi point inspection | — | — |
 
 ## How to check ranks
 

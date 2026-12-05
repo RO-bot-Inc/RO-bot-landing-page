@@ -27,7 +27,7 @@ The fix is not a longer form. It is a checklist built in the order the tech actu
 
 ## What is a multi-point inspection checklist?
 
-A multi-point inspection (MPI) is the condition check a technician runs on every vehicle that comes through the service drive, whatever it came in for. The checklist is the list of items checked, each marked green (good), yellow (needs attention soon) or red (needs attention now). The advisor turns the yellows and reds into recommendations, and the customer gets a report on their vehicle's health.
+A multi-point inspection (MPI) is the condition check a technician runs on every vehicle that comes through the service drive, whatever it came in for. The checklist is the list of items checked, each marked green (good), yellow (needs attention soon) or red (needs attention now). The advisor turns the yellows and reds into recommendations, and the customer gets a report on their vehicle's health. For who does what with the results, and how an MPI differs from other inspections, see [what is a multi-point inspection](/blog/what-is-a-multi-point-inspection/).
 
 In a franchise dealership, the MPI has one more job. A red item on a car still under factory coverage is a warranty line, not a customer-pay sale, and the advisor needs to know which is which before calling the customer.
 
