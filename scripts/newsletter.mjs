@@ -29,7 +29,7 @@
 // field names below are the ones the resend SDK (6.18.x) sends; audiences were
 // renamed to segments and `segment_id` is the current name.
 
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync, existsSync, statSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { join } from 'node:path';
 import { createInterface } from 'node:readline/promises';
@@ -269,10 +269,22 @@ function readEmailDraft(slug) {
   if (!body) throw new Error('Email section has no body text');
   // Older docs used a {{unsubscribe}} token for the footer.
   body = body.replace(/^\{\{unsubscribe\}\}.*$/m, UNSUBSCRIBE_PLACEHOLDER);
-  return { subject, previewText, body };
+  // Optional: "**Image:** /path/on/site.jpg | alt text | after paragraph N"
+  // (N = 0 puts it above the first paragraph). One image, linked to the post.
+  let image = null;
+  const imageLine = section.match(/\*\*Image:\*\*\s*(.+)/)?.[1];
+  if (imageLine) {
+    const [src, alt, where] = imageLine.split('|').map((x) => x.trim());
+    const after = Number(where?.match(/after paragraph (\d+)/)?.[1]);
+    if (!src?.startsWith('/') || !alt || !Number.isInteger(after)) {
+      throw new Error('"**Image:**" must read: /path/on/site.jpg | alt text | after paragraph N');
+    }
+    image = { src, alt, after };
+  }
+  return { subject, previewText, body, image };
 }
 
-function preflight(slug, { subject, previewText, body }) {
+function preflight(slug, { subject, previewText, body, image }) {
   const warnings = [];
   const url = `${SITE}/blog/${slug}/`;
   if (!body.includes(url) && !body.includes(url.slice(0, -1))) {
@@ -292,6 +304,11 @@ function preflight(slug, { subject, previewText, body }) {
   for (const re of BANNED_WORDS) {
     const m = all.match(re);
     if (m) warnings.push(`Banned word (brand.md): "${m[0]}"`);
+  }
+  if (image) {
+    const file = join(ROOT, 'public', image.src);
+    if (!existsSync(file)) warnings.push(`Image ${image.src} is not in public/ (it must be live on ${SITE} before sending).`);
+    else if (statSync(file).size > 200 * 1024) warnings.push(`Image ${image.src} is over 200 KB.`);
   }
   return warnings;
 }
@@ -323,6 +340,11 @@ function render(draft, { forTest = false, slug } = {}) {
       : 'margin:0 0 16px;font-size:16px;line-height:24px;color:#333132';
     return `<p style="${style}">${escaped}</p>`;
   });
+  if (draft.image) {
+    const { src, alt, after } = draft.image;
+    const img = `<a href="${SITE}/blog/${slug}/" style="display:block;margin:4px 0 24px"><img src="${SITE}${src}" alt="${escapeHtml(alt)}" width="560" style="display:block;width:100%;max-width:560px;height:auto;border:0;border-radius:8px"></a>`;
+    htmlParas.splice(Math.min(after, htmlParas.length), 0, img);
+  }
 
   const html = [
     '<!doctype html><html><body style="margin:0;padding:0;background:#ffffff">',
@@ -356,6 +378,7 @@ async function announce({ slug, test, send, force }) {
   console.log(`Subject:  ${draft.subject}`);
   console.log(`Preview:  ${draft.previewText}`);
   console.log(`From:     ${FROM}  (reply-to ${REPLY_TO})`);
+  if (draft.image) console.log(`Image:    ${SITE}${draft.image.src} (after paragraph ${draft.image.after})`);
   console.log(`Segment:  ${SEGMENT_NAME}\n`);
   if (warnings.length) {
     console.log('Pre-flight warnings:');
