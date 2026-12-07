@@ -95,6 +95,36 @@ def t3():
                 f'<div style="background:#fff;border:1px solid {LINE};display:flex;align-items:center;justify-content:center;text-align:center;padding:12px 18px"><p style="font-size:15px;font-weight:600;line-height:1.35">{lab}</p></div>{R}</div>')
     return h+FOOT.replace('{extra}','')
 
+
+# ---------- T1b: T1 with notes in hover cards
+def tip(icon,name,note,color,open_=False):
+    if not note: return f'<span style="display:inline-flex">{icon}</span>'
+    return (f'<span class="tip{" open" if open_ else ""}" tabindex="0">{icon}'
+            f'<span class="card"><b style="color:{color}">{name}</b><br>{note}</span></span>')
+def t1b():
+    h=''
+    first=True
+    for g,rows in G:
+        tg=sum(r[3] for r in rows); pw=sum(r[4] for r in rows); n=len(rows)
+        items=''
+        for i,(lab,tn,pn,th,ph,_,__) in enumerate(rows):
+            bt='' if i==0 else f'border-top:1px solid {LINE};'
+            op = first and bool(tn) and bool(pn) and th and ph and lab.startswith('Flags required')
+            items+=(f'<div style="{bt}display:grid;grid-template-columns:minmax(0,1fr) 120px 120px;align-items:center;padding:16px 0">'
+                    f'<p style="font-size:17px;font-weight:600;line-height:1.35">{lab}</p>'
+                    f'<div style="display:flex;justify-content:center">{tip(yes(TEAL) if th else no(),"TenthGear",tn,"#5eead4")}</div>'
+                    f'<div style="display:flex;justify-content:center">{tip(yes(GREY) if ph else no(),"Pencilwrench",pn,"#cbd5e1",op)}</div></div>')
+        h+=(f'<div style="background:#fff;border:1px solid {LINE};border-radius:14px;padding:8px 28px 8px;margin-top:20px">'
+            f'<div style="display:grid;grid-template-columns:minmax(0,1fr) 120px 120px;align-items:end;padding:18px 0 10px;border-bottom:2px solid {TEXT}">'
+            f'<h3 style="font-size:20px;font-weight:800">{g}</h3><p style="text-align:center;font-size:13px;font-weight:800;color:{TEAL}">TenthGear<br><span style="font-size:15px">{tg} of {n}</span></p><p style="text-align:center;font-size:13px;font-weight:800;color:{GREY}">Pencilwrench<br><span style="font-size:15px">{pw} of {n}</span></p></div>'
+            f'{items}</div>')
+    return h+FOOT.replace('{extra}','Hover or tap a mark with a ring for the detail. ')
+TIPCSS=('.tip{position:relative;display:inline-flex;cursor:pointer;border-radius:50%;outline:none}'
+ '.tip::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:1.5px dotted #9aa3ad}'
+ '.tip .card{display:none;position:absolute;bottom:calc(100% + 12px);left:50%;transform:translateX(-50%);width:240px;background:#0F2137;color:#fff;font-size:14px;line-height:1.45;padding:12px 14px;border-radius:10px;box-shadow:0 12px 30px -10px rgba(15,33,55,.5);text-align:left;z-index:5}'
+ '.tip .card::after{content:"";position:absolute;top:100%;left:50%;margin-left:-7px;border:7px solid transparent;border-top-color:#0F2137}'
+ '.tip:hover .card,.tip:focus .card,.tip.open .card{display:block}')
+
 def doc(title,body,H):
     return f'''<!doctype html>
 <html lang="en">
@@ -109,7 +139,7 @@ def doc(title,body,H):
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&amp;display=swap">
 <style>
 body{{margin:0;background:{SURF};color:{TEXT};font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.55}}
-h2,h3,p{{margin:0}}h2{{letter-spacing:-.02em}}
+h2,h3,p{{margin:0}}h2{{letter-spacing:-.02em}}{TIPCSS}
 </style>
 </helmet>
 <div style="overflow-x:clip">
@@ -131,6 +161,7 @@ class Component extends DCLogic {{
 H=json.loads(sys.argv[1]) if len(sys.argv)>1 else {}
 for f,t,code,cap,fn in [('Table-T1.dc.html','Table T1','T1','Clean checklist: grouped cards, bigger rows, notes under each label, a count per group.',t1),
                          ('Table-T2.dc.html','Table T2','T2','Magnitude: each feature rated Full, Partial, Basic or not listed, with a total bar per group.',t2),
+                         ('Table-T1b.dc.html','Table T1b','T1b','T1 with the notes moved into hover cards: one row per feature. Marks with a dotted ring have a note (one shown open).',t1b),
                          ('Table-T3.dc.html','Table T3','T3','Head to head: feature in the middle, TenthGear on the left, Pencilwrench on the right.',t3)]:
     open(OUT+f,'w').write(doc(t,label(code,cap)+KICK+fn(),H.get(f,3000)))
 print('ok')
