@@ -58,17 +58,17 @@
   "PageAB-1.dc.html": {
    "expand": "fill",
    "h": 7140,
-   "title": "Page with A (Venn) and B (scorecard), part 1",
+   "title": "Master, part 1: hero to the feature table",
    "w": 1280,
-   "x": 4700,
+   "x": 11500,
    "y": 0
   },
   "PageAB-2.dc.html": {
    "expand": "fill",
    "h": 6680,
-   "title": "Page with A (Venn) and B (scorecard), part 2",
+   "title": "Master, part 2: TenthGear features to sources",
    "w": 1280,
-   "x": 4700,
+   "x": 11500,
    "y": 7260
   },
   "ShortAnswer-Treatments.dc.html": {
@@ -136,7 +136,8 @@
   "t3",
   "n10",
   "n9",
-  "n11"
+  "n11",
+  "t4"
  ],
  "notes": {
   "n1": {
@@ -227,7 +228,7 @@
   "t2": {
    "kind": "title1",
    "maxW": 2680,
-   "text": "Two full pages: with A, and with A + B",
+   "text": "Full page with A only",
    "w": 400,
    "x": 3300,
    "y": -300
@@ -238,6 +239,14 @@
    "text": "Feature table: T1, T2, T3",
    "w": 400,
    "x": 6600,
+   "y": -300
+  },
+  "t4": {
+   "kind": "title1",
+   "maxW": 1280,
+   "text": "Master: the full page",
+   "w": 400,
+   "x": 11500,
    "y": -300
   }
  },
@@ -250,13 +259,13 @@
   "ShortAnswer-Treatments.dc.html",
   "PageA-1.dc.html",
   "PageA-2.dc.html",
-  "PageAB-1.dc.html",
-  "PageAB-2.dc.html",
   "Table-T1.dc.html",
   "Table-T1b.dc.html",
   "Table-T1c.dc.html",
   "Table-T2.dc.html",
-  "Table-T3.dc.html"
+  "Table-T3.dc.html",
+  "PageAB-1.dc.html",
+  "PageAB-2.dc.html"
  ],
  "pages": [],
  "title": "TenthGear vs Pencilwrench page"
