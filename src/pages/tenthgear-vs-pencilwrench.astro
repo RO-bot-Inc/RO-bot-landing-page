@@ -410,7 +410,7 @@ const icon = {
         <div class="faq">
           {faqs.map((f, i) => (
             <details open={i === 0}>
-              <summary>{f.q}</summary>
+              <summary><span>{f.q}</span></summary>
               <p>{f.a}</p>
             </details>
           ))}
