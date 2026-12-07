@@ -45,6 +45,38 @@
    "w": 1280,
    "h": 2500,
    "title": "Short answer: S1, S2, S3 (your words, three layouts)"
+  },
+  "PageA-1.dc.html": {
+   "x": 3300,
+   "y": 0,
+   "w": 1280,
+   "h": 5340,
+   "expand": "fill",
+   "title": "Page with A (Venn), part 1"
+  },
+  "PageA-2.dc.html": {
+   "x": 3300,
+   "y": 5460,
+   "w": 1280,
+   "h": 5880,
+   "expand": "fill",
+   "title": "Page with A (Venn), part 2"
+  },
+  "PageAB-1.dc.html": {
+   "x": 4700,
+   "y": 0,
+   "w": 1280,
+   "h": 6720,
+   "expand": "fill",
+   "title": "Page with A (Venn) and B (scorecard), part 1"
+  },
+  "PageAB-2.dc.html": {
+   "x": 4700,
+   "y": 6840,
+   "w": 1280,
+   "h": 5880,
+   "expand": "fill",
+   "title": "Page with A (Venn) and B (scorecard), part 2"
   }
  },
  "createdOnFiles": {
@@ -63,7 +95,9 @@
   "n4",
   "n5",
   "n6",
-  "n7"
+  "n7",
+  "t2",
+  "n8"
  ],
  "notes": {
   "n1": {
@@ -122,6 +156,21 @@
    "w": 380,
    "fill": "orange",
    "text": "Accuracy check on your new TenthGear sentence:\n1. Order: Guide me asks its questions (bulletins, contradictions, gaps) BEFORE the story is written, not after a draft.\n2. \"fills gaps\": the tech fills them; TenthGear never adds a fact the tech didn't give. As written, it reads as if the AI fills them in.\n3. Product name is \"AI Story Writer\".\nSuggested: \"the tech shares voice notes, TenthGear finds relevant bulletins, settles contradictions and asks for what's missing, then AI Story Writer writes the story and grades it.\""
+  },
+  "t2": {
+   "kind": "title1",
+   "maxW": 2680,
+   "text": "Two full pages: with A, and with A + B",
+   "w": 400,
+   "x": 3300,
+   "y": -300
+  },
+  "n8": {
+   "x": 6100,
+   "y": 0,
+   "w": 380,
+   "fill": "blue",
+   "text": "Both pages: short answer in S2, the numbered strip opens \"Where TenthGear pulls ahead\" (part 2).\nWith A: short answer, Venn, feature table.\nWith A + B: short answer, Venn, scorecard, feature table.\nRetype copy in place; pick one by name."
   }
  },
  "order": [
@@ -130,7 +179,11 @@
   "LayoutA-Venn.dc.html",
   "LayoutB-Scorecard.dc.html",
   "LayoutC-OneJob.dc.html",
-  "ShortAnswer-Treatments.dc.html"
+  "ShortAnswer-Treatments.dc.html",
+  "PageA-1.dc.html",
+  "PageA-2.dc.html",
+  "PageAB-1.dc.html",
+  "PageAB-2.dc.html"
  ],
  "pages": [],
  "title": "TenthGear vs Pencilwrench page"
