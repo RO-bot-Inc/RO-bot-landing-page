@@ -1,0 +1,272 @@
+{
+ "v": 3,
+ "attachments": {},
+ "boards": {
+  "LayoutA-Venn.dc.html": {
+   "h": 1180,
+   "title": "A: Venn (what each does, where they overlap)",
+   "w": 1280,
+   "x": 1400,
+   "y": 0
+  },
+  "LayoutB-Scorecard.dc.html": {
+   "h": 1500,
+   "title": "B: Scorecard (rows counted, bars per group)",
+   "w": 1280,
+   "x": 1400,
+   "y": 1400
+  },
+  "LayoutC-OneJob.dc.html": {
+   "h": 1900,
+   "title": "C: One job, two ways (same CV axle, step by step)",
+   "w": 1280,
+   "x": 1400,
+   "y": 3120
+  },
+  "Main-2.dc.html": {
+   "expand": "fill",
+   "h": 2900,
+   "title": "Page v2, part 2: One app, FAQ, closing offer, sources",
+   "w": 1280,
+   "x": 0,
+   "y": 7320
+  },
+  "Main.dc.html": {
+   "expand": "fill",
+   "h": 7200,
+   "title": "Page v2, part 1: hero to the TenthGear features",
+   "w": 1280,
+   "x": 0,
+   "y": 0
+  },
+  "PageA-1.dc.html": {
+   "expand": "fill",
+   "h": 5340,
+   "title": "Page with A (Venn), part 1",
+   "w": 1280,
+   "x": 3300,
+   "y": 0
+  },
+  "PageA-2.dc.html": {
+   "expand": "fill",
+   "h": 5880,
+   "title": "Page with A (Venn), part 2",
+   "w": 1280,
+   "x": 3300,
+   "y": 5460
+  },
+  "PageAB-1.dc.html": {
+   "expand": "fill",
+   "h": 7140,
+   "title": "Master, part 1: hero to the feature table",
+   "w": 1280,
+   "x": 11500,
+   "y": 0
+  },
+  "PageAB-2.dc.html": {
+   "expand": "fill",
+   "h": 6420,
+   "title": "Master, part 2: TenthGear features to sources",
+   "w": 1280,
+   "x": 11500,
+   "y": 7260
+  },
+  "ShortAnswer-Treatments.dc.html": {
+   "h": 2500,
+   "title": "Short answer: S1, S2, S3 (your words, three layouts)",
+   "w": 1280,
+   "x": 1400,
+   "y": 5140
+  },
+  "Table-T1.dc.html": {
+   "h": 2560,
+   "title": "Table T1: clean checklist",
+   "w": 1280,
+   "x": 6600,
+   "y": 0
+  },
+  "Table-T1b.dc.html": {
+   "h": 2300,
+   "title": "Table T1b: T1 with hover cards",
+   "w": 1280,
+   "x": 8500,
+   "y": 0
+  },
+  "Table-T1c.dc.html": {
+   "h": 2600,
+   "title": "Table T1c: notes under each mark",
+   "w": 1280,
+   "x": 9900,
+   "y": 0
+  },
+  "Table-T2.dc.html": {
+   "h": 2420,
+   "title": "Table T2: magnitude (Full / Partial / Basic)",
+   "w": 1280,
+   "x": 6600,
+   "y": 2720
+  },
+  "Table-T3.dc.html": {
+   "h": 2120,
+   "title": "Table T3: head to head",
+   "w": 1280,
+   "x": 6600,
+   "y": 5300
+  }
+ },
+ "createdOnFiles": {
+  "at": "2026-12-07T13:37:46Z",
+  "v": 1
+ },
+ "designSystems": [],
+ "launch": {
+  "view": "canvas"
+ },
+ "noteOrder": [
+  "t1",
+  "n1",
+  "n2",
+  "n3",
+  "n4",
+  "n5",
+  "n6",
+  "n7",
+  "t2",
+  "n8",
+  "t3",
+  "n10",
+  "n9",
+  "n11",
+  "t4"
+ ],
+ "notes": {
+  "n1": {
+   "fill": "blue",
+   "text": "Pick one by letter.\nA, B or C goes right above the feature table (the table stays for search engines and AI answers).\nOr say \"A instead of the table\" to replace it.\nNo pick = the page keeps the table only.",
+   "w": 380,
+   "x": 2760,
+   "y": 0
+  },
+  "n10": {
+   "fill": "blue",
+   "text": "Same 22 rows and notes in all three. Pick one by name to replace the table on the A + B page.",
+   "w": 380,
+   "x": 8000,
+   "y": 0
+  },
+  "n11": {
+   "fill": "orange",
+   "text": "Phones have no hover. On the live page the marks become tap targets: tap opens the card, tap elsewhere closes it. The notes stay in the page's HTML, so search engines and AI answers still read them.",
+   "w": 380,
+   "x": 8500,
+   "y": 2420
+  },
+  "n2": {
+   "fill": "blue",
+   "text": "B counts the table's rows: 18 of 22 vs 9 of 22. \"How the story gets written\" has no check either way, so it is not counted. The Pencilwrench-ahead row shows them winning 4 of 4, on purpose.",
+   "w": 380,
+   "x": 2760,
+   "y": 1400
+  },
+  "n3": {
+   "fill": "orange",
+   "text": "C's Pencilwrench steps are drawn from their own pages (system-level start, phrase library, red indicators, browser extension). We have not watched a tech use it. Fine as is, or soften the step names.",
+   "w": 380,
+   "x": 2760,
+   "y": 3120
+  },
+  "n4": {
+   "fill": "blue",
+   "text": "This is the page as built (round 2): Pencilwrench spelling throughout, Guide me on every repair order, and the new story grade card.\nRetype any words in place. The live page gets your copy verbatim.",
+   "w": 380,
+   "x": -440,
+   "y": 0
+  },
+  "n5": {
+   "fill": "orange",
+   "text": "Closing offer: \"Bring a story your techs wrote in Pencilwrench. We'll run the same job through TenthGear on the call.\" It is a promise for your demos. Keep, reword or delete.",
+   "w": 380,
+   "x": -440,
+   "y": 8900
+  },
+  "n6": {
+   "fill": "blue",
+   "text": "Pick S1, S2 or S3 for the short answer. Your words are unchanged in all three; only the layout differs. S1 is my pick: it folds the two \"Choose\" cards into the comparison, so the section reads in one glance.",
+   "w": 380,
+   "x": 2760,
+   "y": 5140
+  },
+  "n7": {
+   "fill": "orange",
+   "text": "Accuracy check on your new TenthGear sentence:\n1. Order: Guide me asks its questions (bulletins, contradictions, gaps) BEFORE the story is written, not after a draft.\n2. \"fills gaps\": the tech fills them; TenthGear never adds a fact the tech didn't give. As written, it reads as if the AI fills them in.\n3. Product name is \"AI Story Writer\".\nSuggested: \"the tech shares voice notes, TenthGear finds relevant bulletins, settles contradictions and asks for what's missing, then AI Story Writer writes the story and grades it.\"",
+   "w": 380,
+   "x": 2760,
+   "y": 5700
+  },
+  "n8": {
+   "fill": "blue",
+   "text": "Both pages: short answer in S2, the numbered strip opens \"Where TenthGear pulls ahead\" (part 2).\nWith A: short answer, Venn, feature table.\nWith A + B: short answer, Venn, scorecard, feature table.\nRetype copy in place; pick one by name.",
+   "w": 380,
+   "x": 6100,
+   "y": 0
+  },
+  "n9": {
+   "fill": "orange",
+   "text": "T2's ratings are our judgment, made from each product's public pages; the footnote says so. Pencilwrench gets Full where its pages show it does the whole job (documentation flags, laptop, its four strengths) and Partial for voice (announced Jan 2026), its checklist, and DMS (works alongside, no named integrations). Retype any level you disagree with.",
+   "w": 380,
+   "x": 8000,
+   "y": 2720
+  },
+  "t1": {
+   "kind": "title1",
+   "maxW": 1280,
+   "text": "Alternate ways to show the difference",
+   "w": 240,
+   "x": 1400,
+   "y": -300
+  },
+  "t2": {
+   "kind": "title1",
+   "maxW": 2680,
+   "text": "Full page with A only",
+   "w": 400,
+   "x": 3300,
+   "y": -300
+  },
+  "t3": {
+   "kind": "title1",
+   "maxW": 1280,
+   "text": "Feature table: T1, T2, T3",
+   "w": 400,
+   "x": 6600,
+   "y": -300
+  },
+  "t4": {
+   "kind": "title1",
+   "maxW": 1280,
+   "text": "Master: the full page",
+   "w": 400,
+   "x": 11500,
+   "y": -300
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Main-2.dc.html",
+  "LayoutA-Venn.dc.html",
+  "LayoutB-Scorecard.dc.html",
+  "LayoutC-OneJob.dc.html",
+  "ShortAnswer-Treatments.dc.html",
+  "PageA-1.dc.html",
+  "PageA-2.dc.html",
+  "Table-T1.dc.html",
+  "Table-T1b.dc.html",
+  "Table-T1c.dc.html",
+  "Table-T2.dc.html",
+  "Table-T3.dc.html",
+  "PageAB-1.dc.html",
+  "PageAB-2.dc.html"
+ ],
+ "pages": [],
+ "title": "TenthGear vs Pencilwrench page"
+}
