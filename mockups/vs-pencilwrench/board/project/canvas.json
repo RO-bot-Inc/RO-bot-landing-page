@@ -105,6 +105,13 @@
    "w": 1280,
    "h": 2300,
    "title": "Table T1b: T1 with hover cards"
+  },
+  "Table-T1c.dc.html": {
+   "x": 9900,
+   "y": 0,
+   "w": 1280,
+   "h": 2600,
+   "title": "Table T1c: notes under each mark"
   }
  },
  "createdOnFiles": {
@@ -247,6 +254,7 @@
   "PageAB-2.dc.html",
   "Table-T1.dc.html",
   "Table-T1b.dc.html",
+  "Table-T1c.dc.html",
   "Table-T2.dc.html",
   "Table-T3.dc.html"
  ],

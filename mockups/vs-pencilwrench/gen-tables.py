@@ -125,6 +125,27 @@ TIPCSS=('.tip{position:relative;display:inline-flex;cursor:pointer;border-radius
  '.tip .card::after{content:"";position:absolute;top:100%;left:50%;margin-left:-7px;border:7px solid transparent;border-top-color:#0F2137}'
  '.tip:hover .card,.tip:focus .card,.tip.open .card{display:block}')
 
+# ---------- T1c: notes shown under each mark
+def cellc(icon,note):
+    n=f'<p style="font-size:13px;line-height:1.35;color:{T2};margin-top:6px;text-align:center">{note}</p>' if note else ''
+    return f'<div style="display:flex;flex-direction:column;align-items:center">{icon}{n}</div>'
+def t1c():
+    h=''
+    cols='minmax(0,1fr) 230px 230px'
+    for g,rows in G:
+        tg=sum(r[3] for r in rows); pw=sum(r[4] for r in rows); n=len(rows)
+        items=''
+        for i,(lab,tn,pn,th,ph,_,__) in enumerate(rows):
+            bt='' if i==0 else f'border-top:1px solid {LINE};'
+            items+=(f'<div style="{bt}display:grid;grid-template-columns:{cols};gap:16px;align-items:start;padding:16px 0">'
+                    f'<p style="font-size:17px;font-weight:600;line-height:1.35">{lab}</p>'
+                    f'{cellc(yes(TEAL) if th else no(),tn)}{cellc(yes(GREY) if ph else no(),pn)}</div>')
+        h+=(f'<div style="background:#fff;border:1px solid {LINE};border-radius:14px;padding:8px 28px 8px;margin-top:20px">'
+            f'<div style="display:grid;grid-template-columns:{cols};gap:16px;align-items:end;padding:18px 0 10px;border-bottom:2px solid {TEXT}">'
+            f'<h3 style="font-size:20px;font-weight:800">{g}</h3><p style="text-align:center;font-size:13px;font-weight:800;color:{TEAL}">TenthGear<br><span style="font-size:15px">{tg} of {n}</span></p><p style="text-align:center;font-size:13px;font-weight:800;color:{GREY}">Pencilwrench<br><span style="font-size:15px">{pw} of {n}</span></p></div>'
+            f'{items}</div>')
+    return h+FOOT.replace('{extra}','')
+
 def doc(title,body,H):
     return f'''<!doctype html>
 <html lang="en">
@@ -162,6 +183,7 @@ H=json.loads(sys.argv[1]) if len(sys.argv)>1 else {}
 for f,t,code,cap,fn in [('Table-T1.dc.html','Table T1','T1','Clean checklist: grouped cards, bigger rows, notes under each label, a count per group.',t1),
                          ('Table-T2.dc.html','Table T2','T2','Magnitude: each feature rated Full, Partial, Basic or not listed, with a total bar per group.',t2),
                          ('Table-T1b.dc.html','Table T1b','T1b','T1 with the notes moved into hover cards: one row per feature. Marks with a dotted ring have a note (one shown open).',t1b),
+                         ('Table-T1c.dc.html','Table T1c','T1c','T1 with each product\u2019s note printed under its mark: one line per feature, no hover needed.',t1c),
                          ('Table-T3.dc.html','Table T3','T3','Head to head: feature in the middle, TenthGear on the left, Pencilwrench on the right.',t3)]:
     open(OUT+f,'w').write(doc(t,label(code,cap)+KICK+fn(),H.get(f,3000)))
 print('ok')
