@@ -23,6 +23,14 @@
    "x": 1400,
    "y": 3120
   },
+  "Main-2.dc.html": {
+   "expand": "fill",
+   "h": 2900,
+   "title": "Page v2, part 2: One app, FAQ, closing offer, sources",
+   "w": 1280,
+   "x": 0,
+   "y": 7320
+  },
   "Main.dc.html": {
    "expand": "fill",
    "h": 7200,
@@ -31,87 +39,79 @@
    "x": 0,
    "y": 0
   },
-  "Main-2.dc.html": {
-   "x": 0,
-   "y": 7320,
-   "w": 1280,
-   "h": 2900,
-   "expand": "fill",
-   "title": "Page v2, part 2: One app, FAQ, closing offer, sources"
-  },
-  "ShortAnswer-Treatments.dc.html": {
-   "x": 1400,
-   "y": 5140,
-   "w": 1280,
-   "h": 2500,
-   "title": "Short answer: S1, S2, S3 (your words, three layouts)"
-  },
   "PageA-1.dc.html": {
-   "x": 3300,
-   "y": 0,
-   "w": 1280,
-   "h": 5340,
    "expand": "fill",
-   "title": "Page with A (Venn), part 1"
+   "h": 5340,
+   "title": "Page with A (Venn), part 1",
+   "w": 1280,
+   "x": 3300,
+   "y": 0
   },
   "PageA-2.dc.html": {
-   "x": 3300,
-   "y": 5460,
-   "w": 1280,
-   "h": 5880,
    "expand": "fill",
-   "title": "Page with A (Venn), part 2"
+   "h": 5880,
+   "title": "Page with A (Venn), part 2",
+   "w": 1280,
+   "x": 3300,
+   "y": 5460
   },
   "PageAB-1.dc.html": {
-   "x": 4700,
-   "y": 0,
-   "w": 1280,
-   "h": 6720,
    "expand": "fill",
-   "title": "Page with A (Venn) and B (scorecard), part 1"
+   "h": 7140,
+   "title": "Page with A (Venn) and B (scorecard), part 1",
+   "w": 1280,
+   "x": 4700,
+   "y": 0
   },
   "PageAB-2.dc.html": {
-   "x": 4700,
-   "y": 6840,
-   "w": 1280,
-   "h": 6680,
    "expand": "fill",
-   "title": "Page with A (Venn) and B (scorecard), part 2"
+   "h": 6680,
+   "title": "Page with A (Venn) and B (scorecard), part 2",
+   "w": 1280,
+   "x": 4700,
+   "y": 7260
+  },
+  "ShortAnswer-Treatments.dc.html": {
+   "h": 2500,
+   "title": "Short answer: S1, S2, S3 (your words, three layouts)",
+   "w": 1280,
+   "x": 1400,
+   "y": 5140
   },
   "Table-T1.dc.html": {
-   "x": 6600,
-   "y": 0,
-   "w": 1280,
    "h": 2560,
-   "title": "Table T1: clean checklist"
-  },
-  "Table-T2.dc.html": {
-   "x": 6600,
-   "y": 2720,
+   "title": "Table T1: clean checklist",
    "w": 1280,
-   "h": 2420,
-   "title": "Table T2: magnitude (Full / Partial / Basic)"
-  },
-  "Table-T3.dc.html": {
    "x": 6600,
-   "y": 5300,
-   "w": 1280,
-   "h": 2120,
-   "title": "Table T3: head to head"
+   "y": 0
   },
   "Table-T1b.dc.html": {
-   "x": 8500,
-   "y": 0,
-   "w": 1280,
    "h": 2300,
-   "title": "Table T1b: T1 with hover cards"
+   "title": "Table T1b: T1 with hover cards",
+   "w": 1280,
+   "x": 8500,
+   "y": 0
   },
   "Table-T1c.dc.html": {
-   "x": 9900,
-   "y": 0,
-   "w": 1280,
    "h": 2600,
-   "title": "Table T1c: notes under each mark"
+   "title": "Table T1c: notes under each mark",
+   "w": 1280,
+   "x": 9900,
+   "y": 0
+  },
+  "Table-T2.dc.html": {
+   "h": 2420,
+   "title": "Table T2: magnitude (Full / Partial / Basic)",
+   "w": 1280,
+   "x": 6600,
+   "y": 2720
+  },
+  "Table-T3.dc.html": {
+   "h": 2120,
+   "title": "Table T3: head to head",
+   "w": 1280,
+   "x": 6600,
+   "y": 5300
   }
  },
  "createdOnFiles": {
@@ -146,6 +146,20 @@
    "x": 2760,
    "y": 0
   },
+  "n10": {
+   "fill": "blue",
+   "text": "Same 22 rows and notes in all three. Pick one by name to replace the table on the A + B page.",
+   "w": 380,
+   "x": 8000,
+   "y": 0
+  },
+  "n11": {
+   "fill": "orange",
+   "text": "Phones have no hover. On the live page the marks become tap targets: tap opens the card, tap elsewhere closes it. The notes stay in the page's HTML, so search engines and AI answers still read them.",
+   "w": 380,
+   "x": 8500,
+   "y": 2420
+  },
   "n2": {
    "fill": "blue",
    "text": "B counts the table's rows: 18 of 22 vs 9 of 22. \"How the story gets written\" has no check either way, so it is not counted. The Pencilwrench-ahead row shows them winning 4 of 4, on purpose.",
@@ -174,6 +188,34 @@
    "x": -440,
    "y": 8900
   },
+  "n6": {
+   "fill": "blue",
+   "text": "Pick S1, S2 or S3 for the short answer. Your words are unchanged in all three; only the layout differs. S1 is my pick: it folds the two \"Choose\" cards into the comparison, so the section reads in one glance.",
+   "w": 380,
+   "x": 2760,
+   "y": 5140
+  },
+  "n7": {
+   "fill": "orange",
+   "text": "Accuracy check on your new TenthGear sentence:\n1. Order: Guide me asks its questions (bulletins, contradictions, gaps) BEFORE the story is written, not after a draft.\n2. \"fills gaps\": the tech fills them; TenthGear never adds a fact the tech didn't give. As written, it reads as if the AI fills them in.\n3. Product name is \"AI Story Writer\".\nSuggested: \"the tech shares voice notes, TenthGear finds relevant bulletins, settles contradictions and asks for what's missing, then AI Story Writer writes the story and grades it.\"",
+   "w": 380,
+   "x": 2760,
+   "y": 5700
+  },
+  "n8": {
+   "fill": "blue",
+   "text": "Both pages: short answer in S2, the numbered strip opens \"Where TenthGear pulls ahead\" (part 2).\nWith A: short answer, Venn, feature table.\nWith A + B: short answer, Venn, scorecard, feature table.\nRetype copy in place; pick one by name.",
+   "w": 380,
+   "x": 6100,
+   "y": 0
+  },
+  "n9": {
+   "fill": "orange",
+   "text": "T2's ratings are our judgment, made from each product's public pages; the footnote says so. Pencilwrench gets Full where its pages show it does the whole job (documentation flags, laptop, its four strengths) and Partial for voice (announced Jan 2026), its checklist, and DMS (works alongside, no named integrations). Retype any level you disagree with.",
+   "w": 380,
+   "x": 8000,
+   "y": 2720
+  },
   "t1": {
    "kind": "title1",
    "maxW": 1280,
@@ -181,20 +223,6 @@
    "w": 240,
    "x": 1400,
    "y": -300
-  },
-  "n6": {
-   "x": 2760,
-   "y": 5140,
-   "w": 380,
-   "fill": "blue",
-   "text": "Pick S1, S2 or S3 for the short answer. Your words are unchanged in all three; only the layout differs. S1 is my pick: it folds the two \"Choose\" cards into the comparison, so the section reads in one glance."
-  },
-  "n7": {
-   "x": 2760,
-   "y": 5700,
-   "w": 380,
-   "fill": "orange",
-   "text": "Accuracy check on your new TenthGear sentence:\n1. Order: Guide me asks its questions (bulletins, contradictions, gaps) BEFORE the story is written, not after a draft.\n2. \"fills gaps\": the tech fills them; TenthGear never adds a fact the tech didn't give. As written, it reads as if the AI fills them in.\n3. Product name is \"AI Story Writer\".\nSuggested: \"the tech shares voice notes, TenthGear finds relevant bulletins, settles contradictions and asks for what's missing, then AI Story Writer writes the story and grades it.\""
   },
   "t2": {
    "kind": "title1",
@@ -204,13 +232,6 @@
    "x": 3300,
    "y": -300
   },
-  "n8": {
-   "x": 6100,
-   "y": 0,
-   "w": 380,
-   "fill": "blue",
-   "text": "Both pages: short answer in S2, the numbered strip opens \"Where TenthGear pulls ahead\" (part 2).\nWith A: short answer, Venn, feature table.\nWith A + B: short answer, Venn, scorecard, feature table.\nRetype copy in place; pick one by name."
-  },
   "t3": {
    "kind": "title1",
    "maxW": 1280,
@@ -218,27 +239,6 @@
    "w": 400,
    "x": 6600,
    "y": -300
-  },
-  "n9": {
-   "x": 8000,
-   "y": 2720,
-   "w": 380,
-   "fill": "orange",
-   "text": "T2's ratings are our judgment, made from each product's public pages; the footnote says so. Pencilwrench gets Full where its pages show it does the whole job (documentation flags, laptop, its four strengths) and Partial for voice (announced Jan 2026), its checklist, and DMS (works alongside, no named integrations). Retype any level you disagree with."
-  },
-  "n10": {
-   "x": 8000,
-   "y": 0,
-   "w": 380,
-   "fill": "blue",
-   "text": "Same 22 rows and notes in all three. Pick one by name to replace the table on the A + B page."
-  },
-  "n11": {
-   "x": 8500,
-   "y": 2420,
-   "w": 380,
-   "fill": "orange",
-   "text": "Phones have no hover. On the live page the marks become tap targets: tap opens the card, tap elsewhere closes it. The notes stay in the page's HTML, so search engines and AI answers still read them."
   }
  },
  "order": [
