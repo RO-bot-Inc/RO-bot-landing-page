@@ -74,9 +74,30 @@
    "x": 4700,
    "y": 6840,
    "w": 1280,
-   "h": 5880,
+   "h": 6680,
    "expand": "fill",
    "title": "Page with A (Venn) and B (scorecard), part 2"
+  },
+  "Table-T1.dc.html": {
+   "x": 6600,
+   "y": 0,
+   "w": 1280,
+   "h": 2560,
+   "title": "Table T1: clean checklist"
+  },
+  "Table-T2.dc.html": {
+   "x": 6600,
+   "y": 2720,
+   "w": 1280,
+   "h": 2420,
+   "title": "Table T2: magnitude (Full / Partial / Basic)"
+  },
+  "Table-T3.dc.html": {
+   "x": 6600,
+   "y": 5300,
+   "w": 1280,
+   "h": 2120,
+   "title": "Table T3: head to head"
   }
  },
  "createdOnFiles": {
@@ -97,7 +118,10 @@
   "n6",
   "n7",
   "t2",
-  "n8"
+  "n8",
+  "t3",
+  "n10",
+  "n9"
  ],
  "notes": {
   "n1": {
@@ -171,6 +195,28 @@
    "w": 380,
    "fill": "blue",
    "text": "Both pages: short answer in S2, the numbered strip opens \"Where TenthGear pulls ahead\" (part 2).\nWith A: short answer, Venn, feature table.\nWith A + B: short answer, Venn, scorecard, feature table.\nRetype copy in place; pick one by name."
+  },
+  "t3": {
+   "kind": "title1",
+   "maxW": 1280,
+   "text": "Feature table: T1, T2, T3",
+   "w": 400,
+   "x": 6600,
+   "y": -300
+  },
+  "n9": {
+   "x": 8000,
+   "y": 2720,
+   "w": 380,
+   "fill": "orange",
+   "text": "T2's ratings are our judgment, made from each product's public pages; the footnote says so. Pencilwrench gets Full where its pages show it does the whole job (documentation flags, laptop, its four strengths) and Partial for voice (announced Jan 2026), its checklist, and DMS (works alongside, no named integrations). Retype any level you disagree with."
+  },
+  "n10": {
+   "x": 8000,
+   "y": 0,
+   "w": 380,
+   "fill": "blue",
+   "text": "Same 22 rows and notes in all three. Pick one by name to replace the table on the A + B page."
   }
  },
  "order": [
@@ -183,7 +229,10 @@
   "PageA-1.dc.html",
   "PageA-2.dc.html",
   "PageAB-1.dc.html",
-  "PageAB-2.dc.html"
+  "PageAB-2.dc.html",
+  "Table-T1.dc.html",
+  "Table-T2.dc.html",
+  "Table-T3.dc.html"
  ],
  "pages": [],
  "title": "TenthGear vs Pencilwrench page"
