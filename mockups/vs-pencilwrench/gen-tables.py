@@ -9,7 +9,7 @@ G=[
  ('Separate writing for warranty auditors and for customers','','',1,0,3,0),
  ('Every story graded A to F before it is sent','6 criteria on warranty stories','',1,0,3,0)]),
 ('Catching problems before the claim',[
- ('Flags required warranty documentation','','Red warning indicators',1,1,3,3),
+ ('Flags required warranty documentation','Grades the story on 6 warranty criteria and names what is missing','Red warning indicators',1,1,3,3),
  ('Asks for what is missing','One question at a time, built from the tech’s own notes','A guided checklist',1,1,3,2),
  ('Catches notes that contradict each other','','',1,0,3,0),
  ('Flags a cause that reads as wear or outside damage','','',1,0,3,0),
@@ -21,7 +21,7 @@ G=[
  ('Reminds the parts counter to bill one-time-use hardware','','',1,0,3,0)]),
 ('Where it runs',[
  ('iPhone and Android apps','','',1,0,3,0),
- ('Laptop browser','','Browser extension for web-based DMSs',1,1,3,3),
+ ('Laptop browser','The full app in any browser, nothing to install','Browser extension for web-based DMSs',1,1,3,3),
  ('DMS connection','10 DMS platforms','Works alongside your DMS',1,1,3,2)]),
 ('Beyond the repair story',[
  ('Voice MPI, inspection video and customer report','','',1,0,3,0),

@@ -31,7 +31,7 @@ const groups: Group[] = [
   {
     title: 'Catching problems before the claim',
     rows: [
-      { label: 'Flags required warranty documentation', tg: yes(), pw: yes('Red warning indicators') },
+      { label: 'Flags required warranty documentation', tg: yes('Grades the story on 6 warranty criteria and names what is missing'), pw: yes('Red warning indicators') },
       { label: 'Asks for what is missing', tg: yes('One question at a time, built from the tech’s own notes'), pw: yes('A guided checklist') },
       { label: 'Catches notes that contradict each other', tg: yes(), pw: no() },
       { label: 'Flags a cause that reads as wear or outside damage', tg: yes(), pw: no() },
@@ -51,7 +51,7 @@ const groups: Group[] = [
     title: 'Where it runs',
     rows: [
       { label: 'iPhone and Android apps', tg: yes(), pw: no() },
-      { label: 'Laptop browser', tg: yes(), pw: yes('Browser extension for web-based DMSs') },
+      { label: 'Laptop browser', tg: yes('The full app in any browser, nothing to install'), pw: yes('Browser extension for web-based DMSs') },
       { label: 'DMS connection', tg: yes('10 DMS platforms'), pw: txt('Works alongside your DMS') },
     ],
   },
