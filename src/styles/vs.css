@@ -6,7 +6,6 @@
 .vs a{color:inherit}
 .vs .wrap{max-width:1120px;margin:0 auto;padding-inline:16px}
 .vs .wrap.narrow{max-width:780px}
-.vs .wrap.mid{max-width:880px}
 @media (min-width:760px){.vs .wrap{padding-inline:32px}}
 .vs h1,.vs h2,.vs h3{margin:0;letter-spacing:-.02em;text-wrap:balance;color:inherit}
 .vs h2{font-size:28px;line-height:1.15;font-weight:800}
@@ -42,6 +41,8 @@
 .vs .hero .sub{color:var(--mutedn);font-size:19px;line-height:1.45;max-width:52ch;margin-top:18px}
 
 /* Short answer */
+.vs .short .inner{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px 20px}
+@media (min-width:760px){.vs .short .inner{padding:40px}}
 .vs .short h2{font-size:24px}
 .vs .answer{font-size:18px;margin-top:14px}
 .vs .ledger{margin-top:24px;border-top:2px solid var(--text);border-bottom:1px solid var(--line)}
