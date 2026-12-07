@@ -1,0 +1,94 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-07T13:37:46Z"
+ },
+ "title": "TenthGear vs Pencilwrench page",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1280,
+   "h": 9400,
+   "expand": "fill",
+   "title": "Page v2: retype any copy in place"
+  },
+  "LayoutA-Venn.dc.html": {
+   "x": 1400,
+   "y": 0,
+   "w": 1280,
+   "h": 1180,
+   "title": "A: Venn (what each does, where they overlap)"
+  },
+  "LayoutB-Scorecard.dc.html": {
+   "x": 1400,
+   "y": 1400,
+   "w": 1280,
+   "h": 1500,
+   "title": "B: Scorecard (rows counted, bars per group)"
+  },
+  "LayoutC-OneJob.dc.html": {
+   "x": 1400,
+   "y": 3120,
+   "w": 1280,
+   "h": 1900,
+   "title": "C: One job, two ways (same CV axle, step by step)"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "LayoutA-Venn.dc.html",
+  "LayoutB-Scorecard.dc.html",
+  "LayoutC-OneJob.dc.html"
+ ],
+ "notes": {
+  "t1": {
+   "x": 1400,
+   "y": -300,
+   "text": "Alternate ways to show the difference",
+   "kind": "title1",
+   "maxW": 1280
+  },
+  "n1": {
+   "x": 2760,
+   "y": 0,
+   "w": 380,
+   "fill": "blue",
+   "text": "Pick one by letter.\nA, B or C goes right above the feature table (the table stays for search engines and AI answers).\nOr say \"A instead of the table\" to replace it.\nNo pick = the page keeps the table only."
+  },
+  "n2": {
+   "x": 2760,
+   "y": 1400,
+   "w": 380,
+   "fill": "blue",
+   "text": "B counts the table's rows: 18 of 22 vs 9 of 22. \"How the story gets written\" has no check either way, so it is not counted. The Pencilwrench-ahead row shows them winning 4 of 4, on purpose."
+  },
+  "n3": {
+   "x": 2760,
+   "y": 3120,
+   "w": 380,
+   "fill": "orange",
+   "text": "C's Pencilwrench steps are drawn from their own pages (system-level start, phrase library, red indicators, browser extension). We have not watched a tech use it. Fine as is, or soften the step names."
+  },
+  "n4": {
+   "x": -440,
+   "y": 0,
+   "w": 380,
+   "fill": "blue",
+   "text": "This is the page as built (round 2): Pencilwrench spelling throughout, Guide me on every repair order, and the new story grade card.\nRetype any words in place. The live page gets your copy verbatim."
+  },
+  "n5": {
+   "x": -440,
+   "y": 8500,
+   "w": 380,
+   "fill": "orange",
+   "text": "Closing offer: \"Bring a story your techs wrote in Pencilwrench. We'll run the same job through TenthGear on the call.\" It is a promise for your demos. Keep, reword or delete."
+  }
+ },
+ "designSystems": []
+}

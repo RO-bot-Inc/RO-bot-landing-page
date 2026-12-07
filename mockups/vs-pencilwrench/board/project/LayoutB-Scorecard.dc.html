@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Layout B: Scorecard</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&amp;display=swap">
+<style>
+body{margin:0;background:#fff;color:#1b2430;font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.55}
+a{color:inherit;text-decoration:none}a:hover{color:#2A9D8F}
+h1,h2,h3,p{margin:0}h1,h2{letter-spacing:-.02em;text-wrap:balance}
+details summary{list-style:none;cursor:pointer}details summary::-webkit-details-marker{display:none}
+</style>
+</helmet>
+<div style="overflow-x:clip">
+<section style="padding:72px 0 88px;background:#F7F9FC">
+  <div style="max-width:1120px;margin:0 auto;padding:0 32px">
+    <p style="font-size:13px;font-weight:700;color:#2A9D8F;letter-spacing:.02em;margin-bottom:12px">Side by side</p>
+    <h2 style="font-size:36px;line-height:1.15;font-weight:800">The scorecard</h2>
+    <p style="font-size:18px;color:#5b6470;max-width:62ch;margin-top:14px;margin-bottom:40px">Every row of the full comparison, counted. Pencilwrench facts come from its own public pages and StoneEagle’s announcements.</p>
+    <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:40px">
+      <div style="background:#fff;border:2px solid #2A9D8F;border-radius:14px;padding:28px"><p style="font-size:15px;font-weight:700;color:#2A9D8F">TenthGear</p><p style="font-size:64px;font-weight:800;line-height:1.1;margin-top:6px">18 <span style="font-size:24px;color:#5b6470;font-weight:600">of 22</span></p></div>
+      <div style="background:#fff;border:1px solid #e3e7ec;border-radius:14px;padding:28px"><p style="font-size:15px;font-weight:700">Pencilwrench</p><p style="font-size:64px;font-weight:800;line-height:1.1;margin-top:6px">9 <span style="font-size:24px;color:#5b6470;font-weight:600">of 22</span></p></div>
+    </div>
+    <div style="background:#fff;border:1px solid #e3e7ec;border-radius:14px;padding:8px 28px">
+      <div style="display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;padding:22px 0;align-items:center">
+        <div><h3 style="font-size:18px;font-weight:700">Writing the story</h3><p style="font-size:14px;color:#5b6470;margin-top:6px">Reads like a person wrote it, separate writing for auditors and customers, every story graded A to F. Both take voice input.</p></div>
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <div style="display:grid;grid-template-columns:110px minmax(0,1fr) 56px;gap:12px;align-items:center;font-size:14px"><span style="font-weight:700;color:#2A9D8F">TenthGear</span><div style="height:14px;border-radius:7px;background:#e9edf2;overflow:hidden"><div style="height:100%;width:100%;background:#2A9D8F;border-radius:7px"></div></div><span style="font-weight:700;text-align:right">4 of 4</span></div>
+          <div style="display:grid;grid-template-columns:110px minmax(0,1fr) 56px;gap:12px;align-items:center;font-size:14px"><span style="font-weight:700">Pencilwrench</span><div style="height:14px;border-radius:7px;background:#e9edf2;overflow:hidden"><div style="height:100%;width:25%;background:#6b6769;border-radius:7px"></div></div><span style="font-weight:700;text-align:right">1 of 4</span></div>
+        </div>
+      </div>
+      <div style="border-top:1px solid #e3e7ec;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;padding:22px 0;align-items:center">
+        <div><h3 style="font-size:18px;font-weight:700">Catching problems before the claim</h3><p style="font-size:14px;color:#5b6470;margin-top:6px">Both flag required documentation and ask for what is missing. Only TenthGear catches contradicting notes, flags wear or damage causes, and leaves open gaps on the line.</p></div>
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <div style="display:grid;grid-template-columns:110px minmax(0,1fr) 56px;gap:12px;align-items:center;font-size:14px"><span style="font-weight:700;color:#2A9D8F">TenthGear</span><div style="height:14px;border-radius:7px;background:#e9edf2;overflow:hidden"><div style="height:100%;width:100%;background:#2A9D8F;border-radius:7px"></div></div><span style="font-weight:700;text-align:right">5 of 5</span></div>
+          <div style="display:grid;grid-template-columns:110px minmax(0,1fr) 56px;gap:12px;align-items:center;font-size:14px"><span style="font-weight:700">Pencilwrench</span><div style="height:14px;border-radius:7px;background:#e9edf2;overflow:hidden"><div style="height:100%;width:40%;background:#6b6769;border-radius:7px"></div></div><span style="font-weight:700;text-align:right">2 of 5</span></div>
+        </div>
+      </div>
+      <div style="border-top:1px solid #e3e7ec;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;padding:22px 0;align-items:center">
+        <div><h3 style="font-size:18px;font-weight:700">Bulletins, printouts and parts</h3><p style="font-size:14px;color:#5b6470;margin-top:6px">Bulletin suggestions for any make, bulletin steps into the notes, printout photos, one-time-use hardware reminders.</p></div>
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <div style="display:grid;grid-template-columns:110px minmax(0,1fr) 56px;gap:12px;align-items:center;font-size:14px"><span style="font-weight:700;color:#2A9D8F">TenthGear</span><div style="height:14px;border-radius:7px;background:#e9edf2;overflow:hidden"><div style="height:100%;width:100%;background:#2A9D8F;border-radius:7px"></div></div><span style="font-weight:700;text-align:right">4 of 4</span></div>
+          <div style="display:grid;grid-template-columns:110px minmax(0,1fr) 56px;gap:12px;align-items:center;font-size:14px"><span style="font-weight:700">Pencilwrench</span><div style="height:14px;border-radius:7px;background:#e9edf2;overflow:hidden"><div style="height:100%;width:0%;background:#6b6769;border-radius:7px"></div></div><span style="font-weight:700;text-align:right">0 of 4</span></div>
+        </div>
+      </div>
+      <div style="border-top:1px solid #e3e7ec;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;padding:22px 0;align-items:center">
+        <div><h3 style="font-size:18px;font-weight:700">Where it runs</h3><p style="font-size:14px;color:#5b6470;margin-top:6px">Both work in a laptop browser and alongside your DMS. Only TenthGear has iPhone and Android apps.</p></div>
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <div style="display:grid;grid-template-columns:110px minmax(0,1fr) 56px;gap:12px;align-items:center;font-size:14px"><span style="font-weight:700;color:#2A9D8F">TenthGear</span><div style="height:14px;border-radius:7px;background:#e9edf2;overflow:hidden"><div style="height:100%;width:100%;background:#2A9D8F;border-radius:7px"></div></div><span style="font-weight:700;text-align:right">3 of 3</span></div>
+          <div style="display:grid;grid-template-columns:110px minmax(0,1fr) 56px;gap:12px;align-items:center;font-size:14px"><span style="font-weight:700">Pencilwrench</span><div style="height:14px;border-radius:7px;background:#e9edf2;overflow:hidden"><div style="height:100%;width:67%;background:#6b6769;border-radius:7px"></div></div><span style="font-weight:700;text-align:right">2 of 3</span></div>
+        </div>
+      </div>
+      <div style="border-top:1px solid #e3e7ec;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;padding:22px 0;align-items:center">
+        <div><h3 style="font-size:18px;font-weight:700">Beyond the repair story</h3><p style="font-size:14px;color:#5b6470;margin-top:6px">Voice MPI, inspection video, customer report and manager dashboards.</p></div>
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <div style="display:grid;grid-template-columns:110px minmax(0,1fr) 56px;gap:12px;align-items:center;font-size:14px"><span style="font-weight:700;color:#2A9D8F">TenthGear</span><div style="height:14px;border-radius:7px;background:#e9edf2;overflow:hidden"><div style="height:100%;width:100%;background:#2A9D8F;border-radius:7px"></div></div><span style="font-weight:700;text-align:right">2 of 2</span></div>
+          <div style="display:grid;grid-template-columns:110px minmax(0,1fr) 56px;gap:12px;align-items:center;font-size:14px"><span style="font-weight:700">Pencilwrench</span><div style="height:14px;border-radius:7px;background:#e9edf2;overflow:hidden"><div style="height:100%;width:0%;background:#6b6769;border-radius:7px"></div></div><span style="font-weight:700;text-align:right">0 of 2</span></div>
+        </div>
+      </div>
+      <div style="border-top:1px solid #e3e7ec;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;padding:22px 0;align-items:center">
+        <div><h3 style="font-size:18px;font-weight:700">Where Pencilwrench is ahead</h3><p style="font-size:14px;color:#5b6470;margin-top:6px">Since 2013, heavy-duty trucks, the West Herr audit case study, and a tool for the scheduling desk.</p></div>
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <div style="display:grid;grid-template-columns:110px minmax(0,1fr) 56px;gap:12px;align-items:center;font-size:14px"><span style="font-weight:700;color:#2A9D8F">TenthGear</span><div style="height:14px;border-radius:7px;background:#e9edf2;overflow:hidden"><div style="height:100%;width:0%;background:#2A9D8F;border-radius:7px"></div></div><span style="font-weight:700;text-align:right">0 of 4</span></div>
+          <div style="display:grid;grid-template-columns:110px minmax(0,1fr) 56px;gap:12px;align-items:center;font-size:14px"><span style="font-weight:700">Pencilwrench</span><div style="height:14px;border-radius:7px;background:#e9edf2;overflow:hidden"><div style="height:100%;width:100%;background:#6b6769;border-radius:7px"></div></div><span style="font-weight:700;text-align:right">4 of 4</span></div>
+        </div>
+      </div>
+    </div>
+    <p style="font-size:13px;color:#5b6470;margin-top:14px;max-width:90ch">Counts follow the full feature table below. A Pencilwrench feature counts as missing when it is not listed on pencilwrench.com, its Digital Writing Assistant page, StoneEagle's Pencilwrench page, or the January 2026 Flex Story announcement, checked December 7, 2026. If Pencilwrench offers it, email hello@tenthgear.ai and we will correct this page.</p>
+  </div>
+</section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1500}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
