@@ -38,6 +38,13 @@
    "h": 2900,
    "expand": "fill",
    "title": "Page v2, part 2: One app, FAQ, closing offer, sources"
+  },
+  "ShortAnswer-Treatments.dc.html": {
+   "x": 1400,
+   "y": 5140,
+   "w": 1280,
+   "h": 2500,
+   "title": "Short answer: S1, S2, S3 (your words, three layouts)"
   }
  },
  "createdOnFiles": {
@@ -54,7 +61,9 @@
   "n2",
   "n3",
   "n4",
-  "n5"
+  "n5",
+  "n6",
+  "n7"
  ],
  "notes": {
   "n1": {
@@ -99,6 +108,20 @@
    "w": 240,
    "x": 1400,
    "y": -300
+  },
+  "n6": {
+   "x": 2760,
+   "y": 5140,
+   "w": 380,
+   "fill": "blue",
+   "text": "Pick S1, S2 or S3 for the short answer. Your words are unchanged in all three; only the layout differs. S1 is my pick: it folds the two \"Choose\" cards into the comparison, so the section reads in one glance."
+  },
+  "n7": {
+   "x": 2760,
+   "y": 5700,
+   "w": 380,
+   "fill": "orange",
+   "text": "Accuracy check on your new TenthGear sentence:\n1. Order: Guide me asks its questions (bulletins, contradictions, gaps) BEFORE the story is written, not after a draft.\n2. \"fills gaps\": the tech fills them; TenthGear never adds a fact the tech didn't give. As written, it reads as if the AI fills them in.\n3. Product name is \"AI Story Writer\".\nSuggested: \"the tech shares voice notes, TenthGear finds relevant bulletins, settles contradictions and asks for what's missing, then AI Story Writer writes the story and grades it.\""
   }
  },
  "order": [
@@ -106,7 +129,8 @@
   "Main-2.dc.html",
   "LayoutA-Venn.dc.html",
   "LayoutB-Scorecard.dc.html",
-  "LayoutC-OneJob.dc.html"
+  "LayoutC-OneJob.dc.html",
+  "ShortAnswer-Treatments.dc.html"
  ],
  "pages": [],
  "title": "TenthGear vs Pencilwrench page"
