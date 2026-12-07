@@ -1,0 +1,335 @@
+---
+// /tenthgear-vs-pencilwrench/ comparison page (SEO plan P6). Every claim about Pencilwrench is
+// sourced from its own public pages, listed in SOURCES below with the date checked. A cross
+// marked with * means "not listed in those sources", never "we tested it and it is missing".
+// Re-check the sources (and bump CHECKED) before each NADA show or when Pencilwrench ships news.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import '../styles/vs.css';
+
+const CHECKED = 'December 7, 2026';
+const CHECKED_ISO = '2026-12-07';
+
+type Cell = { v: 'yes' | 'no' | 'text'; t?: string; star?: boolean };
+type Row = { label: string; tg: Cell; pw: Cell };
+type Group = { title: string; rows: Row[] };
+
+const yes = (t?: string): Cell => ({ v: 'yes', t });
+const no = (t?: string, star = true): Cell => ({ v: 'no', t, star });
+const txt = (t: string): Cell => ({ v: 'text', t });
+
+const groups: Group[] = [
+  {
+    title: 'Writing the story',
+    rows: [
+      { label: 'How the story gets written', tg: txt('The tech talks. TenthGear writes the cause and correction.'), pw: txt('The tech points and clicks through a phrase library.') },
+      { label: 'Reads like a person wrote it, not stitched from stock phrases', tg: yes(), pw: no('Built from "over 46,000 repair phrases"', false) },
+      { label: 'Voice input', tg: yes('Voice notes feed a guided chat'), pw: yes('Voice-to-text, announced January 2026') },
+      { label: 'Separate writing for warranty auditors and for customers', tg: yes(), pw: no() },
+      { label: 'Every story graded A to F before it is sent', tg: yes('6 criteria on warranty stories'), pw: no() },
+    ],
+  },
+  {
+    title: 'Catching problems before the claim',
+    rows: [
+      { label: 'Flags required warranty documentation', tg: yes(), pw: yes('Red warning indicators') },
+      { label: 'Asks for what is missing', tg: yes('One question at a time, built from the tech’s own notes'), pw: yes('A guided checklist') },
+      { label: 'Catches notes that contradict each other', tg: yes(), pw: no() },
+      { label: 'Flags a cause that reads as wear or outside damage', tg: yes(), pw: no() },
+      { label: 'Leaves open gaps on the line for the advisor and warranty admin', tg: yes(), pw: no() },
+    ],
+  },
+  {
+    title: 'Bulletins, printouts and parts',
+    rows: [
+      { label: 'Suggests service bulletins that match the job, any make', tg: yes(), pw: no() },
+      { label: 'Adds the bulletin’s steps to the tech’s notes', tg: yes(), pw: no() },
+      { label: 'Reads a photo of a test printout or a bulletin', tg: yes(), pw: no() },
+      { label: 'Reminds the parts counter to bill one-time-use hardware', tg: yes(), pw: no() },
+    ],
+  },
+  {
+    title: 'Where it runs',
+    rows: [
+      { label: 'iPhone and Android apps', tg: yes(), pw: no() },
+      { label: 'Laptop browser', tg: yes(), pw: yes('Browser extension for web-based DMSs') },
+      { label: 'DMS connection', tg: yes('10 DMS platforms'), pw: txt('Works alongside your DMS') },
+    ],
+  },
+  {
+    title: 'Beyond the repair story',
+    rows: [
+      { label: 'Voice MPI, inspection video and customer report', tg: yes(), pw: no() },
+      { label: 'Manager dashboards for each tech’s stories', tg: yes(), pw: no() },
+    ],
+  },
+  {
+    title: 'Where Pencilwrench is ahead',
+    rows: [
+      { label: 'Years on the market', tg: txt('Newer'), pw: yes('Since 2013') },
+      { label: 'Heavy-duty truck coverage (DTNA, Kenworth, Peterbilt, Freightliner, Mitsubishi Fuso)', tg: no('Not our focus', false), pw: yes() },
+      { label: 'Published OEM warranty audit case study', tg: no('Not yet', false), pw: yes('West Herr, 150 ROs') },
+      { label: 'Tool for the scheduling and BDC team', tg: no(undefined, false), pw: yes('Complaints by Pencilwrench') },
+    ],
+  },
+];
+
+const sources = [
+  { name: 'Pencilwrench homepage', url: 'https://www.pencilwrench.com/' },
+  { name: 'Pencilwrench Digital Writing Assistant', url: 'https://www.pencilwrench.com/digital-writing-assistant' },
+  { name: 'Pencilwrench at NADA 2025 (browser extension)', url: 'https://www.pencilwrench.com/nada2025' },
+  { name: 'StoneEagle: Pencilwrench product page', url: 'https://www.se-fi.com/pencilwrench' },
+  { name: 'StoneEagle: West Herr case study', url: 'https://www.se-fi.com/case-study-west-herr' },
+  { name: 'StoneEagle: Flex Story announcement (NADA 2026)', url: 'https://www.se-fi.com/post/stoneeagle-to-debut-new-pencilwrench-repair-story-experience-at-nada-2026' },
+  { name: 'StoneEagle: acquisition of Pencilwrench (June 2023)', url: 'https://www.se-fi.com/post/pencilwrench-joins-the-stoneeagle-family' },
+];
+
+const faqs = [
+  {
+    q: 'What is the difference between TenthGear and Pencilwrench?',
+    a: 'Both help dealership technicians write warranty repair stories (complaint, cause, correction). Pencilwrench is a point-and-click tool: the tech builds the story from a library of over 46,000 repair phrases. TenthGear is voice-first: the tech talks, a guided chat asks for the facts a warranty auditor looks for, and TenthGear writes the story and grades it A to F before it is sent.',
+  },
+  {
+    q: 'Is TenthGear a good Pencilwrench alternative?',
+    a: 'Yes, for a service department that wants techs talking instead of clicking. TenthGear also catches notes that contradict each other, suggests service bulletins that match the job, reads photos of test printouts, and reminds the parts counter to bill one-time-use hardware. Pencilwrench is the better fit for heavy-duty truck dealers, and for a store that wants every story built from a fixed phrase list.',
+  },
+  {
+    q: 'Does Pencilwrench use AI?',
+    a: `Pencilwrench describes itself as "Automotive's premier point & click tool" with a knowledge base of repair phrases. Its public pages and its January 2026 Flex Story announcement do not mention AI (checked ${CHECKED}).`,
+  },
+  {
+    q: 'Does Pencilwrench have voice input?',
+    a: 'StoneEagle announced voice-to-text for Pencilwrench in January 2026, as part of the Flex Story release, "simplifying the capture of diagnostic findings." In TenthGear, voice is the main way in: the tech’s voice notes feed a guided chat that asks only for what is still missing, then TenthGear writes the story.',
+  },
+  {
+    q: 'Can TenthGear make up details in a story?',
+    a: 'No. TenthGear never adds a fault code, part number or reading the tech did not give. When a guided question needs a number, the tech says it or answers "Did not measure." Three settings control how much professional phrasing the writer adds: Strict, Standard and Enhanced. Strict states only what the tech said.',
+  },
+  {
+    q: 'Does TenthGear work with our DMS?',
+    a: 'TenthGear integrates with ten DMS platforms: Auto/Mate, Tekion, CDK, Reynolds, Dealertrack, PBS, Quorum, Autosoft, DealerBuilt and Dominion. AI Story Writer can be up and running in about 10 minutes with no DMS integration, so techs can start today.',
+  },
+  {
+    q: 'Can we try TenthGear next to Pencilwrench?',
+    a: 'Yes. AI Story Writer runs on the tech’s phone or laptop and needs no DMS integration to start, so a store can run both on the same repair orders and compare the stories side by side.',
+  },
+  {
+    q: 'Who owns Pencilwrench?',
+    a: 'StoneEagle acquired Pencilwrench in June 2023. Pencilwrench was created in 2013 by Joe McCue, a former technician turned general manager.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
+
+const pageSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: 'TenthGear vs Pencilwrench',
+  url: 'https://tenthgear.ai/tenthgear-vs-pencilwrench/',
+  dateModified: CHECKED_ISO,
+  description: 'A sourced comparison of TenthGear and Pencilwrench for dealership warranty repair stories.',
+  about: [
+    { '@type': 'SoftwareApplication', name: 'TenthGear', applicationCategory: 'BusinessApplication', operatingSystem: 'iOS, Android, Web', url: 'https://tenthgear.ai/' },
+    { '@type': 'SoftwareApplication', name: 'Pencilwrench', applicationCategory: 'BusinessApplication', url: 'https://www.pencilwrench.com/' },
+  ],
+  publisher: { '@type': 'Organization', name: 'TenthGear', url: 'https://tenthgear.ai' },
+};
+
+const ahead = [
+  {
+    img: '/compare/pencilwrench/voice-notes.webp', w: 538, h: 415,
+    alt: 'Three technician voice notes on a TenthGear repair line: road tested, CV boot torn, axle shaft and axle nut replaced',
+    h: 'Techs talk. They don’t click.',
+    p: 'A tech fires off what they found as voice notes, in their own words, between jobs. Guide me reads those notes first and asks only about what is still missing.',
+    vs: 'Pencilwrench: the tech points and clicks through phrases. Voice-to-text was announced in January 2026.',
+  },
+  {
+    img: '/compare/pencilwrench/contradiction-question.webp', w: 559, h: 317,
+    alt: 'TenthGear quoting two technician notes, a cylinder 3 misfire code and a coil replaced on cylinder 4, and asking which cylinder it was',
+    h: 'Catches notes that contradict each other',
+    p: 'A code for cylinder 3 and a coil replaced on cylinder 4. TenthGear quotes both notes back and asks which is right, before the story is written. An auditor would have caught it after.',
+    vs: 'Pencilwrench: red indicators flag required documentation. Checking notes against each other is not listed.',
+  },
+  {
+    img: '/compare/pencilwrench/bulletin-suggestion.webp', w: 596, h: 320,
+    alt: 'TenthGear asking whether service bulletin 25-2112, naming fault code P0456, applies to the job',
+    h: 'Finds the bulletin for you',
+    p: 'Once the notes say what the tech found, TenthGear checks the bulletins manufacturers file with NHTSA for that vehicle, any make, and asks if one applies. Tick it, and its steps can go straight into the notes.',
+    vs: 'Pencilwrench: bulletin search is not listed.',
+  },
+  {
+    img: '/compare/pencilwrench/printout-photo.webp', w: 590, h: 857,
+    alt: 'Lines read from a photo of a battery test printout, all ticked, with a button reading These 8 are right',
+    h: 'Snap the printout instead of typing it',
+    p: 'When the chat asks what a test showed, the tech photographs the printout. TenthGear lists every line it read, the tech unticks anything wrong, and the readings go in word for word.',
+    vs: 'Pencilwrench: photo input is not listed.',
+  },
+  {
+    img: '/compare/pencilwrench/message-to-parts.webp', w: 588, h: 396,
+    alt: 'A Message to parts card reading: One-time-use parts named on this line: axle nut. Please check they are billed.',
+    h: 'Gets one-time-use hardware billed',
+    p: 'Axle nuts, cotter pins, bolts that can’t be reused. When the job calls for them, TenthGear asks, and offers the tech a one-tap note asking the parts counter to make sure they are billed.',
+    vs: 'Pencilwrench: not listed.',
+  },
+];
+
+const icon = {
+  yes: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#78bc61"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#000" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  no: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#b9314f"/><path d="M8.5 8.5l7 7M15.5 8.5l-7 7" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg>',
+};
+---
+
+<BaseLayout
+  title="TenthGear vs Pencilwrench (2026): Repair Story Software Compared | TenthGear"
+  description="TenthGear vs Pencilwrench, side by side: how each writes warranty repair stories, what each catches before the claim, and where Pencilwrench is stronger. Sourced and dated."
+  canonicalPath="/tenthgear-vs-pencilwrench/"
+  schemaJson={[pageSchema, faqSchema]}
+>
+  <div class="vs">
+    <header class="hero">
+      <div class="wrap">
+        <div class="kicker">Comparison, checked {CHECKED}</div>
+        <h1>TenthGear vs Pencilwrench</h1>
+        <p class="sub">Pencilwrench builds a repair story from phrases the tech clicks. TenthGear builds it from what the tech says, then questions the gaps before the claim goes in.</p>
+        <div class="ctas"><a class="btn" href="/book-demo/">Book a Demo</a><a class="btn ghost" href="#compare">See the comparison</a></div>
+      </div>
+    </header>
+
+    <section class="sec short">
+      <div class="wrap narrow">
+        <h2>The short answer</h2>
+        <p class="answer">TenthGear and Pencilwrench (also written PencilWrench) both help dealership technicians write warranty repair stories: complaint, cause and correction. <b>Pencilwrench</b> is a point-and-click tool built on a library of over 46,000 repair phrases, owned by StoneEagle since 2023. <b>TenthGear</b> is voice-first: the tech talks, a guided chat asks for what a warranty auditor looks for, catches notes that contradict each other, suggests matching service bulletins, and writes the story on a phone or a laptop.</p>
+        <div class="pick">
+          <div><h3>Choose TenthGear if</h3><p>you want techs talking instead of clicking, and want problems caught before the claim is filed, not after the audit.</p></div>
+          <div><h3>Choose Pencilwrench if</h3><p>you run heavy-duty truck stores, or you want every story assembled from a fixed phrase list.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec alt" id="compare">
+      <div class="wrap">
+        <div class="head">
+          <div class="kicker">Side by side</div>
+          <h2>TenthGear vs Pencilwrench, feature by feature</h2>
+          <p class="lede">Pencilwrench facts come from its own public pages and StoneEagle's announcements, linked at the bottom of this page.</p>
+        </div>
+        <div class="tablewrap">
+          <table class="cmp">
+            <thead>
+              <tr><th scope="col"><span class="sr">Feature</span></th><th scope="col" class="tg">TenthGear</th><th scope="col">Pencilwrench</th></tr>
+            </thead>
+            {groups.map((g) => (
+              <tbody>
+                <tr class="grp"><th scope="colgroup" colspan="3">{g.title}</th></tr>
+                {g.rows.map((r) => (
+                  <tr>
+                    <th scope="row">{r.label}</th>
+                    {[r.tg, r.pw].map((c, i) => (
+                      <td class={i === 0 ? 'tg' : ''}>
+                        {c.v !== 'text' && <span class="ic" set:html={icon[c.v]} />}
+                        {c.v !== 'text' && <span class="sr">{c.v === 'yes' ? 'Yes' : 'No'}</span>}
+                        {c.t && <span class="note">{c.t}</span>}
+                        {c.star && <sup class="star">*</sup>}
+                      </td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            ))}
+          </table>
+        </div>
+        <p class="foot">* Not listed on pencilwrench.com, its Digital Writing Assistant page, StoneEagle's Pencilwrench page, or the January 2026 Flex Story announcement, checked {CHECKED}. If Pencilwrench offers it, email <a href="mailto:hello@tenthgear.ai">hello@tenthgear.ai</a> and we will correct this page.</p>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap">
+        <div class="head">
+          <div class="kicker">Credit where it's due</div>
+          <h2>Where Pencilwrench is strong</h2>
+          <p class="lede">Pencilwrench has been in dealership service departments for over a decade. Here is what it does well.</p>
+        </div>
+        <div class="cards">
+          <div class="card"><h3>A technician's tool, since 2013</h3><p>Joe McCue, a former technician turned general manager, created Pencilwrench in 2013. StoneEagle bought it in 2023 and still sells it to dealers.</p></div>
+          <div class="card"><h3>A deep OEM phrase library</h3><p>Over 46,000 repair phrases, maintenance stories "in the exact nomenclature found inside factory maintenance booklets," and recall stories that make it "easy to claim correct labor operations."</p></div>
+          <div class="card"><h3>Heavy-duty trucks</h3><p>Over 30,000 components covering DTNA, Kenworth, Peterbilt, Freightliner and Mitsubishi Fuso. TenthGear is built for franchise auto dealers.</p></div>
+          <div class="card"><h3>An audit on the record</h3><p>StoneEagle's West Herr case study: "150 repair orders reviewed. Not one story was questioned." TenthGear has no published audit case study yet.</p></div>
+          <div class="card"><h3>Predictable wording</h3><p>Every sentence comes from the phrase library, so wording is consistent from tech to tech. The trade-off: stories can read like they were assembled, because they were.</p></div>
+          <div class="card"><h3>A tool for the scheduling desk</h3><p>Complaints by Pencilwrench "extends the tool's point-and-click workflow to your service scheduling team." TenthGear has nothing like it for the BDC.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec alt">
+      <div class="wrap">
+        <div class="head">
+          <div class="kicker">Where TenthGear pulls ahead</div>
+          <h2>It catches the problems an auditor would</h2>
+          <p class="lede">Real screens from Guide me, TenthGear's guided chat on warranty lines.</p>
+        </div>
+        <div class="feats">
+          {ahead.map((f) => (
+            <div class="feat">
+              <div class="shot"><img src={f.img} width={f.w} height={f.h} alt={f.alt} loading="lazy" decoding="async" /></div>
+              <div class="fcopy">
+                <h3>{f.h}</h3>
+                <p>{f.p}</p>
+                <p class="vsline">{f.vs}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap">
+        <div class="head">
+          <div class="kicker">More than the story</div>
+          <h2>One app for the whole repair order</h2>
+          <p class="lede">Pencilwrench writes repair stories. TenthGear also runs the multi point inspection by voice, guides the inspection video, and sends the customer a report with your dealership's name on it. Buy one module or all of them.</p>
+        </div>
+        <div class="links">
+          <a href="/mpi/"><b>Voice MPI</b><span>The multi point inspection that builds itself</span></a>
+          <a href="/product/"><b>The product</b><span>Voice MPI, inspection video and AI Story Writer</span></a>
+          <a href="/warranty-story-checker/"><b>Free Warranty Story Checker</b><span>Paste a story, see it graded the way an auditor reads it</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec alt">
+      <div class="wrap narrow">
+        <h2 class="center">TenthGear vs Pencilwrench: questions</h2>
+        <div class="faq">
+          {faqs.map((f) => (
+            <details>
+              <summary>{f.q}</summary>
+              <p>{f.a}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="sec cta">
+      <div class="wrap narrow center">
+        <h2>See it on your own repair orders</h2>
+        <p class="lede">Bring a story your techs wrote in Pencilwrench. We'll run the same job through TenthGear on the call.</p>
+        <div class="ctas"><a class="btn" href="/book-demo/">Book a Demo</a></div>
+      </div>
+    </section>
+
+    <section class="sources">
+      <div class="wrap narrow">
+        <h2>Sources</h2>
+        <p>Every Pencilwrench fact on this page comes from these pages, checked {CHECKED}. Pencilwrench is a trademark of its owner. TenthGear is not affiliated with Pencilwrench or StoneEagle.</p>
+        <ul>
+          {sources.map((s) => <li><a href={s.url} rel="nofollow noopener" target="_blank">{s.name}</a></li>)}
+        </ul>
+      </div>
+    </section>
+  </div>
+</BaseLayout>

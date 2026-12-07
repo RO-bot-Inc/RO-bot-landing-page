@@ -1,0 +1,113 @@
+/* /tenthgear-vs-pencilwrench/ comparison page. Same tokens and type scale as the /mpi/ page. */
+.vs{--navy:#0F2137; --teal:#2A9D8F; --teal-l:#2DD4BF; --mutedn:#A0B3C6; --surface:#F7F9FC; --text:#1b2430; --text-2:#5b6470; --line:#e3e7ec;
+  --char:#333132; --red:#b9314f; --green:#78bc61;
+  background:#fff;color:var(--text);font-size:16px;line-height:1.55}
+.vs a{color:inherit}
+.vs .wrap{max-width:1120px;margin:0 auto;padding-inline:16px}
+.vs .wrap.narrow{max-width:780px}
+@media (min-width:760px){.vs .wrap{padding-inline:32px}}
+.vs h1,.vs h2,.vs h3{margin:0;letter-spacing:-.02em;text-wrap:balance;color:inherit}
+.vs h2{font-size:28px;line-height:1.15;font-weight:800}
+@media (min-width:760px){.vs h2{font-size:36px}}
+.vs h3{font-size:18px;line-height:1.3;font-weight:700}
+.vs p{margin:0}
+.vs .center{text-align:center}
+.vs .sec{padding:56px 0}
+@media (min-width:760px){.vs .sec{padding:88px 0}}
+.vs .sec.alt{background:var(--surface)}
+.vs .kicker{font-size:13px;font-weight:700;color:var(--teal);margin-bottom:12px;letter-spacing:.02em}
+.vs .head{margin-bottom:32px}
+.vs .lede{font-size:18px;color:var(--text-2);max-width:62ch;margin-top:14px}
+.vs .center .lede{margin-inline:auto}
+.vs .btn{display:inline-flex;align-items:center;justify-content:center;background:var(--teal);color:#fff;font-weight:700;padding:14px 24px;border-radius:8px;font-size:16px;text-decoration:none;transition:background .2s}
+.vs .btn:hover{background:#238a7e}
+.vs .btn.ghost{background:transparent;box-shadow:0 0 0 1.5px rgba(255,255,255,.35)}
+.vs .btn.ghost:hover{background:rgba(255,255,255,.08)}
+.vs .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.vs .center .ctas{justify-content:center}
+
+/* Hero */
+.vs .hero{background:var(--navy);color:#fff;padding:112px 0 60px}
+@media (min-width:760px){.vs .hero{padding:144px 0 100px}}
+.vs .hero .kicker{color:var(--teal-l)}
+.vs .hero h1{font-size:40px;line-height:1.05;font-weight:800}
+@media (min-width:760px){.vs .hero h1{font-size:60px}}
+.vs .hero .sub{color:var(--mutedn);font-size:19px;line-height:1.45;max-width:52ch;margin-top:18px}
+
+/* Short answer */
+.vs .short h2{font-size:24px}
+.vs .answer{font-size:18px;margin-top:14px}
+.vs .pick{display:grid;gap:14px;margin-top:28px}
+@media (min-width:700px){.vs .pick{grid-template-columns:1fr 1fr}}
+.vs .pick>div{border:1px solid var(--line);border-radius:12px;padding:20px}
+.vs .pick>div:first-child{border-color:var(--teal);box-shadow:0 0 0 1px var(--teal) inset}
+.vs .pick p{color:var(--text-2);margin-top:6px}
+
+/* Comparison table */
+.vs .tablewrap{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.vs table.cmp{width:100%;border-collapse:collapse;font-size:15px}
+.vs .cmp thead th{position:sticky;top:0;background:#fff;z-index:1;padding:16px 12px;font-size:15px;font-weight:800;text-align:center;border-bottom:2px solid var(--line)}
+.vs .cmp thead th.tg{color:var(--teal)}
+.vs .cmp th[scope=row]{text-align:left;font-weight:600;padding:14px 12px 14px 16px;width:46%;vertical-align:middle}
+.vs .cmp td{text-align:center;padding:14px 10px;vertical-align:middle;width:27%}
+.vs .cmp td.tg{background:rgba(42,157,143,.06)}
+.vs .cmp tbody tr+tr{border-top:1px solid var(--line)}
+.vs .cmp tr.grp th{background:var(--surface);text-align:left;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--text-2);padding:12px 16px;border-top:1px solid var(--line)}
+.vs .cmp .ic{display:inline-block;width:24px;height:24px;vertical-align:middle}
+.vs .cmp .ic svg{width:24px;height:24px;display:block}
+.vs .cmp .note{display:block;font-size:13px;line-height:1.35;color:var(--text-2);margin-top:4px}
+.vs .cmp td .note:first-child{font-size:14px;color:var(--text);margin-top:0}
+.vs .cmp .star{font-weight:700;color:var(--text-2);margin-left:2px}
+@media (max-width:560px){
+  .vs .cmp{font-size:14px}
+  .vs .cmp th[scope=row]{padding-left:12px;width:40%}
+  .vs .cmp td{width:30%;padding:12px 6px}
+}
+.vs .foot{font-size:13px;color:var(--text-2);margin-top:14px;max-width:90ch}
+.vs .foot a{text-decoration:underline}
+.vs .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Pencilwrench strengths */
+.vs .cards{display:grid;gap:16px}
+@media (min-width:700px){.vs .cards{grid-template-columns:1fr 1fr}}
+@media (min-width:1000px){.vs .cards{grid-template-columns:1fr 1fr 1fr}}
+.vs .card{border:1px solid var(--line);border-radius:12px;padding:22px}
+.vs .card p{color:var(--text-2);margin-top:8px;font-size:15px}
+
+/* TenthGear features */
+.vs .feats{display:grid;gap:28px}
+.vs .feat{display:grid;gap:20px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;align-items:center}
+@media (min-width:820px){.vs .feat{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);padding:32px;gap:40px}
+  .vs .feat:nth-child(even) .shot{order:2}}
+.vs .shot{display:flex;justify-content:center;background:var(--surface);border-radius:12px;padding:20px}
+.vs .shot img{width:100%;max-width:360px;height:auto;border-radius:10px;box-shadow:0 12px 30px -14px rgba(15,33,55,.35)}
+.vs .fcopy h3{font-size:22px}
+.vs .fcopy p{color:var(--text-2);margin-top:10px}
+.vs .fcopy .vsline{font-size:14px;border-left:3px solid var(--line);padding-left:12px;margin-top:16px}
+
+/* Links */
+.vs .links{display:grid;gap:14px}
+@media (min-width:760px){.vs .links{grid-template-columns:repeat(3,1fr)}}
+.vs .links a{display:block;border:1px solid var(--line);border-radius:12px;padding:20px;text-decoration:none;transition:border-color .2s}
+.vs .links a:hover{border-color:var(--teal)}
+.vs .links b{display:block;color:var(--teal)}
+.vs .links span{display:block;color:var(--text-2);font-size:15px;margin-top:4px}
+
+/* FAQ */
+.vs .faq{margin-top:28px}
+.vs .faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.vs .faq summary{cursor:pointer;list-style:none;font-weight:700;font-size:17px;display:flex;justify-content:space-between;gap:16px}
+.vs .faq summary::-webkit-details-marker{display:none}
+.vs .faq summary:after{content:"+";color:var(--teal);font-size:22px;line-height:1;transition:transform .2s}
+.vs .faq details[open] summary:after{transform:rotate(45deg)}
+.vs .faq p{color:var(--text-2);margin-top:10px}
+
+/* CTA and sources */
+.vs .cta{background:var(--navy);color:#fff}
+.vs .cta .lede{color:var(--mutedn)}
+.vs .sources{padding:40px 0 56px;font-size:14px;color:var(--text-2)}
+.vs .sources h2{font-size:18px;color:var(--text)}
+.vs .sources p{margin-top:8px}
+.vs .sources ul{margin:10px 0 0;padding-left:18px;list-style:disc}
+.vs .sources li{margin-top:4px}
+.vs .sources a{text-decoration:underline}
