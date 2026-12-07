@@ -21,19 +21,18 @@ name: Auto-merge Dependabot PRs
 # The arm is pinned to the evaluated head, and this job only ever DISABLES
 # an arm it made itself (enabledBy = github-actions).
 
-# `pull_request_target`, deliberately, and SAFELY: this job never checks out
-# or executes anything from the PR — it reads metadata through the API and
-# calls `gh pr merge`. Running in the base-branch context means (a) the token
-# is the base branch's write token on every Dependabot-triggered run, with no
-# dependence on how GitHub scopes a Dependabot `pull_request` token, and
-# (b) the arming logic is always MAIN's copy of this file — a Dependabot
-# `uses:` bump that touches this very workflow cannot change the rule that
-# arms it. ⛔ Never add an `actions/checkout` of the PR head (or any `run:`
-# over PR content) to this job: that is the pwn-request hole
-# pull_request_target is famous for, and the no-checkout design is what
-# makes it safe here.
+# `pull_request`, not `pull_request_target`: since 2026-12-04 GitHub refuses
+# `pull_request_target` on public repos by default, and this repo is public, so
+# the old trigger failed at startup on EVERY PR push (and emailed Dave each time).
+# `pull_request` is GitHub's documented shape for Dependabot auto-merge: on a
+# Dependabot-authored PR the `permissions:` block below grants the write token.
+# Trade-off accepted (Dave 2026-12-07): the PR's own copy of this file runs, so a
+# Dependabot `uses:` bump to this workflow runs the bumped copy; the merge still
+# waits on every required check (the Codex review included). On anyone else's PR
+# the job is skipped by the `if:` below before any step runs.
+# ⛔ Never add an `actions/checkout` of the PR head or any `run:` over PR content.
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, reopened, ready_for_review, synchronize]
 
 concurrency:
