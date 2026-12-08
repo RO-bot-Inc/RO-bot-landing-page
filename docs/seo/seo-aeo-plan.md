@@ -81,7 +81,7 @@ All link to `/3c-story-writer/` (warranty rate pieces link to the labor rate pos
 
 ### P6. Comparisons and "works alongside" pages
 
-- [x] TenthGear vs Pencilwrench, /tenthgear-vs-pencilwrench/ (shipped 2026-12-07; Pencilwrench is the main 3C competitor. Re-check its sources before each NADA)
+- [x] TenthGear vs Pencilwrench, /tenthgear-vs-pencilwrench/ (shipped 2026-12-07; Pencilwrench is the main 3C competitor. Re-check its sources before each NADA; if the 18/22 vs 9/22 score changes, regenerate the share image from mockups/vs-pencilwrench/og/)
 - [ ] TenthGear vs ChatGPT for 3C stories
 - [ ] TenthGear vs WarrantyWriter
 - [ ] TenthGear vs TruVideo (inspection video)
