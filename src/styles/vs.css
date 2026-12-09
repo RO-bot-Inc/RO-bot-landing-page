@@ -210,7 +210,7 @@
 /* CTA and sources */
 .vs .cta{background:var(--navy);color:#fff}
 .vs .cta .lede{color:var(--mutedn)}
-.vs .sources{padding:40px 0 56px;font-size:14px;color:var(--text-2)}
+.vs .sources{padding:40px 0 56px;font-size:14px;color:var(--text-2);background:var(--surface)}
 .vs .sources h2{font-size:18px;color:var(--text)}
 .vs .sources p{margin-top:8px}
 .vs .sources ul{margin:10px 0 0;padding-left:18px;list-style:disc}

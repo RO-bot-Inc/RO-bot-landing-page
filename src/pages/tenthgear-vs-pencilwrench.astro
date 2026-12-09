@@ -268,6 +268,52 @@ const icon = {
       </div>
     </section>
 
+    <section class="sec">
+      <div class="wrap">
+        <div class="kicker">Where TenthGear pulls ahead</div>
+        <h2>Why we recommend TenthGear</h2>
+        <ol class="reasons">
+          <li>It helps techs write stories faster.</li>
+          <li>It catches the problems that auditors watch for.</li>
+          <li>It helps maximize warranty revenue on each RO.</li>
+        </ol>
+        <div class="strip">
+          <p>How TenthGear assists with each repair order, before the claim goes in:</p>
+          <ol>
+            {steps.map((s, i) => <li><span>{i + 1}</span><p>{s}</p></li>)}
+          </ol>
+        </div>
+        <p class="lede screens">Real screens from TenthGear:</p>
+        <div class="feats">
+          {ahead.map((f) => (
+            <div class={`feat${f.shotLeft ? '' : ' flip'}`}>
+              <div class={`shot${f.wide ? ' wide' : ''}`}><img src={f.img} width={f.w} height={f.h} alt={f.alt} loading="lazy" decoding="async" /></div>
+              <div class="fcopy">
+                <h3>{f.title}</h3>
+                <p>{f.p}</p>
+                <p class="vsline">{f.vs}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="sec alt">
+      <div class="wrap">
+        <div class="kicker">At a glance</div>
+        <h2>What each one does, and where they overlap</h2>
+        <div class="venn">
+          <div class="c pwc" aria-hidden="true"></div>
+          <div class="c tgc" aria-hidden="true"></div>
+          <div class="set pw"><h3>Pencilwrench only</h3><ul>{venn.pw.map((x) => <li>{x}</li>)}</ul></div>
+          <div class="set both"><h3>Both</h3><ul>{venn.both.map((x) => <li>{x}</li>)}</ul></div>
+          <div class="set tg"><h3>TenthGear only</h3><ul>{venn.tg.map((x) => <li>{x}</li>)}</ul></div>
+        </div>
+        <p class="foot">"TenthGear only" means not listed on pencilwrench.com, its Digital Writing Assistant page, StoneEagle's Pencilwrench page, or the January 2026 Flex Story announcement. If you see an inaccuracy, email <a href="mailto:hello@tenthgear.ai">hello@tenthgear.ai</a> and we will correct this page. Facts come from public webpages and announcements. Sources linked below.</p>
+      </div>
+    </section>
+
     <section class="sec score">
       <div class="wrap">
         <div class="kicker">The count</div>
@@ -339,37 +385,6 @@ const icon = {
       </div>
     </section>
 
-    <section class="sec alt">
-      <div class="wrap">
-        <div class="kicker">Where TenthGear pulls ahead</div>
-        <h2>Why we recommend TenthGear</h2>
-        <ol class="reasons">
-          <li>It helps techs write stories faster.</li>
-          <li>It catches the problems that auditors watch for.</li>
-          <li>It helps maximize warranty revenue on each RO.</li>
-        </ol>
-        <div class="strip">
-          <p>How TenthGear assists with each repair order, before the claim goes in:</p>
-          <ol>
-            {steps.map((s, i) => <li><span>{i + 1}</span><p>{s}</p></li>)}
-          </ol>
-        </div>
-        <p class="lede screens">Real screens from TenthGear:</p>
-        <div class="feats">
-          {ahead.map((f) => (
-            <div class={`feat${f.shotLeft ? '' : ' flip'}`}>
-              <div class={`shot${f.wide ? ' wide' : ''}`}><img src={f.img} width={f.w} height={f.h} alt={f.alt} loading="lazy" decoding="async" /></div>
-              <div class="fcopy">
-                <h3>{f.title}</h3>
-                <p>{f.p}</p>
-                <p class="vsline">{f.vs}</p>
-              </div>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-
     <section class="sec">
       <div class="wrap">
         <div class="checker">
@@ -391,21 +406,6 @@ const icon = {
     </section>
 
     <section class="sec alt">
-      <div class="wrap">
-        <div class="kicker">At a glance</div>
-        <h2>What each one does, and where they overlap</h2>
-        <div class="venn">
-          <div class="c pwc" aria-hidden="true"></div>
-          <div class="c tgc" aria-hidden="true"></div>
-          <div class="set pw"><h3>Pencilwrench only</h3><ul>{venn.pw.map((x) => <li>{x}</li>)}</ul></div>
-          <div class="set both"><h3>Both</h3><ul>{venn.both.map((x) => <li>{x}</li>)}</ul></div>
-          <div class="set tg"><h3>TenthGear only</h3><ul>{venn.tg.map((x) => <li>{x}</li>)}</ul></div>
-        </div>
-        <p class="foot">"TenthGear only" means not listed on pencilwrench.com, its Digital Writing Assistant page, StoneEagle's Pencilwrench page, or the January 2026 Flex Story announcement. If you see an inaccuracy, email <a href="mailto:hello@tenthgear.ai">hello@tenthgear.ai</a> and we will correct this page. Facts come from public webpages and announcements. Sources linked below.</p>
-      </div>
-    </section>
-
-    <section class="sec alt">
       <div class="wrap narrow">
         <h2 class="center">TenthGear vs Pencilwrench: questions</h2>
         <div class="faq">
@@ -419,14 +419,6 @@ const icon = {
       </div>
     </section>
 
-    <section class="sec cta">
-      <div class="wrap narrow center">
-        <h2>See it on your own repair orders</h2>
-        <p class="lede">Bring a story your techs wrote (or used Pencilwrench to write). <br />We'll run the same job through TenthGear on our call.</p>
-        <div class="ctas"><a class="btn" href="/book-demo/">Book a Demo</a></div>
-      </div>
-    </section>
-
     <section class="sources">
       <div class="wrap narrow">
         <h2>Sources</h2>
@@ -434,6 +426,14 @@ const icon = {
         <ul>
           {sources.map((s) => <li><a href={s.url} rel="nofollow noopener" target="_blank">{s.name}</a></li>)}
         </ul>
+      </div>
+    </section>
+
+    <section class="sec cta">
+      <div class="wrap narrow center">
+        <h2>See it on your own repair orders</h2>
+        <p class="lede">Bring a story your techs wrote (or used Pencilwrench to write). <br />We'll run the same job through TenthGear on our call.</p>
+        <div class="ctas"><a class="btn" href="/book-demo/">Book a Demo</a></div>
       </div>
     </section>
   </div>
