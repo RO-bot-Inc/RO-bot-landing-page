@@ -93,6 +93,6 @@ The [return on better documentation](/blog/roi-digital-repair) is one of the cle
 
 Every denied warranty claim represents work your tech already performed, a repair your shop already completed, and revenue your dealership already earned. The only thing standing between you and that money is the documentation. That same documentation also sets what the work pays, because it is the basis for [raising your warranty labor rate to retail](/blog/warranty-labor-rate-reimbursement).
 
-TenthGear's voice-first 3Cs documentation helps your techs produce complete, properly structured warranty stories in seconds instead of minutes. No typing. No training techs to write differently. Just better documentation from day one.
+TenthGear's voice-first 3Cs documentation helps your techs produce complete, properly structured warranty stories in seconds instead of minutes. No typing. No training techs to write differently. Just better documentation from day one. Comparing story tools? See [TenthGear vs Pencilwrench](/tenthgear-vs-pencilwrench/).
 
 **[Book a demo](/book-demo)** and we will walk you through exactly how it works with your team's real workflow. Fifteen minutes. No pressure. Just a look at what your warranty recovery could look like when every story is complete the first time.

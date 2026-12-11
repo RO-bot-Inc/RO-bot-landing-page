@@ -77,7 +77,7 @@ Then the correction states the repair, references the procedure or TSB, and conf
 
 ## Turn examples into habits
 
-Examples help, but the biggest reason warranty stories come out short is time: technicians do not want to type paragraphs at the end of every job. When techs can speak their findings instead, stories get longer and more specific without slowing the bay down. [TenthGear turns spoken findings into complete 3C stories](/product/#3cs), and grades each one on warranty-specific criteria.
+Examples help, but the biggest reason warranty stories come out short is time: technicians do not want to type paragraphs at the end of every job. When techs can speak their findings instead, stories get longer and more specific without slowing the bay down. [TenthGear turns spoken findings into complete 3C stories](/product/#3cs), and grades each one on warranty-specific criteria. Comparing story tools? See [TenthGear vs Pencilwrench](/tenthgear-vs-pencilwrench/).
 
 Before your next submission, run a story through the [free Warranty Story Checker](/warranty-story-checker/). For the bigger picture, see [How to Reduce Warranty Claim Denials](/blog/reduce-warranty-claim-denials/) and [Who Eats Your Warranty Diagnostic Time?](/blog/warranty-diagnostic-time/)
 
