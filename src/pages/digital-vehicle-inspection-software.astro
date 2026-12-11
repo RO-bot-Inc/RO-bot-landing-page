@@ -96,6 +96,15 @@ const faqSchema = {
   mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
 };
 
+// Voiceover transcript (Whisper, Dave approved verbatim Dec 11).
+const transcript = [
+  "Most dealership software was built for a different decade. It's creaky, it's clumsy, it's slow. Sure, they bolted on some new AI stuff, but it's the same old foundation with a new coat of paint. We decided that the same old, same old isn't good enough anymore. TenthGear is a new breed of service lane software. It's modern, fast, and flexible. It's built from the ground up to support the way your team wants to work. AI is woven throughout, not bolted on. TenthGear delivers speed and consistency for your team and a wildly better experience for your customers.",
+  "It starts on the test drive. The tech just talks and TenthGear takes notes. Back in the bay, a few more voice notes, maybe a photo of a bulletin or a wiring diagram. TenthGear reviews everything and writes a spot-on cause and correction. Our AI is built specifically for automotive. It doesn't hallucinate or invent facts. We grade every story in real time. Weak points get flagged so the tech can add more details before it goes out to the customer or onto a warranty claim.",
+  "We all know the technicians didn't get into this business to be movie directors or on-screen talent. What if we can make it easier for them to shoot a great video every time? TenthGear maps out a video plan based on the RO details. Techs knock it out one shot at a time with a teleprompter to guide them on what to show and what to say. And get this, new findings noted in the video get pulled directly into the MPI report. The reds and yellows flow straight to the advisor as new recommended work.",
+  "The advisor sees exactly what the customer will see. They can curate photos and tweak explanations as necessary. Your customer gets a gorgeous branded experience right on their phone. They swipe through recommended work, mark approvals, and ask questions. This is the type of digital experience your customers have come to expect.",
+  "Managers get modern responsive dashboards that help you stay focused on what matters. You can keep track of productivity, time saved, and estimate quality, both at the store level and for each team member. TenthGear shops see higher customer experience scores, higher revenue per RO, better tech productivity, and smoother warranty claims. See for yourself at tenthgear.ai."
+];
+
 const videoSchema = {
   '@context': 'https://schema.org',
   '@type': 'VideoObject',
@@ -105,6 +114,7 @@ const videoSchema = {
   contentUrl: 'https://tenthgear.ai/dvi/this-is-tenthgear.mp4',
   uploadDate: '2026-12-10',
   duration: 'PT2M24S',
+  transcript: transcript.join(' '),
   publisher: { '@type': 'Organization', name: 'TenthGear', url: 'https://tenthgear.ai' },
 };
 ---
@@ -125,6 +135,12 @@ const videoSchema = {
       <video controls playsinline preload="metadata" poster="/dvi/poster.jpg" class="block w-full max-w-[960px] aspect-video mx-auto mt-12 rounded-2xl bg-black shadow-[0_30px_60px_-20px_rgba(0,0,0,.6)]">
         <source src="/dvi/this-is-tenthgear.mp4" type="video/mp4">
       </video>
+      <details class="dvi-transcript max-w-[960px] mx-auto mt-5 text-left">
+        <summary class="list-none cursor-pointer inline-flex items-center gap-2 font-semibold text-white/90 hover:text-white">Video transcript</summary>
+        <div class="mt-4 space-y-4 text-muted text-base leading-relaxed">
+          {transcript.map((t) => <p>{t}</p>)}
+        </div>
+      </details>
     </div>
   </header>
 
@@ -239,4 +255,7 @@ const videoSchema = {
   .dvi-faq summary::-webkit-details-marker { display: none; }
   .dvi-faq summary::after { content: '+'; font-weight: 400; font-size: 24px; line-height: 1; color: #5b6470; }
   .dvi-faq[open] summary::after { content: '\2212'; }
+  .dvi-transcript summary::-webkit-details-marker { display: none; }
+  .dvi-transcript summary::after { content: '+'; font-weight: 400; font-size: 20px; line-height: 1; }
+  .dvi-transcript[open] summary::after { content: '\2212'; }
 </style>
