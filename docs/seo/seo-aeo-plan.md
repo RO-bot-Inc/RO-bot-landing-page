@@ -38,7 +38,7 @@ Each project ships as its own PR (or PRs) and gets checked off here.
 ### P1. Two pillar product pages  ← first
 
 - [x] **`/mpi/` page** (shipped 2026-11-16, #200, `/mpi/`). Title and H1 built from searched terms ("MPI," "MPI video," "digital vehicle inspection"); "self-building" is the differentiator in the copy: the report builds itself from what the tech says in the video or voice notes; the tech reviews it. Sections: the problem (MPIs that don't get done, or get done badly), how it works (voice MPI, guided video, customer report), the time-savings and adoption benefit, dealership proof, DMS line, FAQ, Book a Demo.
-- [ ] **`/3c-story-writer/` page** (slug to confirm). Title and H1 use the 3C words ("concern, cause, correction"); covers AI Story Writer plus the real-time grader (6 criteria for diagnostic warranty stories; see product facts for other pay types), the 7 minutes per RO claim (Story Writer scope only), fewer chargebacks, FAQ, Book a Demo.
+- [ ] **`/3c-story-writer/` page** (slug confirmed). **Trigger:** Dave picks stats in the Notion Stats DB by Dec 14 (marks rows "3C page" in Notes; email reminder that morning); a cloud scheduled task builds the page as a PR Dec 18 and emails Dave the preview; ships on his "ship it", then the "Next: AI Story Writer" link returns to /mpi/. Title and H1 use the 3C words ("concern, cause, correction"); covers AI Story Writer plus the real-time grader (6 criteria for diagnostic warranty stories; see product facts for other pay types), the 7 minutes per RO claim (Story Writer scope only), fewer chargebacks, FAQ, Book a Demo.
 - [ ] **`/product/` becomes the hub** that introduces the platform and links to both pillar pages. Navbar and homepage link to both.
 - [ ] SoftwareApplication + FAQPage schema on both pages; add to sitemap; request indexing in Search Console.
 - **Process:** mockup with naming and layout options → Dave picks → build → ship.
@@ -82,7 +82,7 @@ All link to `/3c-story-writer/` (warranty rate pieces link to the labor rate pos
 ### P6. Comparisons and "works alongside" pages
 
 - [x] TenthGear vs Pencilwrench, /tenthgear-vs-pencilwrench/ (shipped 2026-12-07; Pencilwrench is the main 3C competitor. Re-check its sources before each NADA; if the 18/22 vs 9/22 score changes, regenerate the share image from mockups/vs-pencilwrench/og/)
-- [ ] **Next after the 3C story writer page ships:** "Best warranty story software" roundup (Dave, 2026-12-11; Gurinder's idea). The warranty-side twin of the Best DVI Software post; links to /tenthgear-vs-pencilwrench/ and the 3C page. Same rules as the DVI roundup: dated, sourced, fair.
+- [ ] **Next after the 3C story writer page ships:** "Best warranty story software" roundup (Dave, 2026-12-11; Gurinder's idea). The warranty-side twin of the Best DVI Software post; links to /tenthgear-vs-pencilwrench/ and the 3C page. Same rules as the DVI roundup: dated, sourced, fair. **Trigger:** a cloud scheduled task drafts it as a PR Jan 4 (held if the 3C page has not shipped) and emails Dave; target live Jan 8.
 - [ ] TenthGear vs ChatGPT for 3C stories
 - [ ] TenthGear vs WarrantyWriter
 - [ ] TenthGear vs TruVideo (inspection video)
