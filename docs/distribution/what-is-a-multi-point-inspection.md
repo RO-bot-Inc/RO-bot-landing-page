@@ -31,7 +31,7 @@ Version B, "Nobody approves a red dot", with image B4 (the post hero) above the 
 ```
 A red dot next to "Brake pads, rear" means something to your advisor. To the customer it's a guess with a price attached.
 
-Customers say yes to what they can see and understand: 2 mm of pad left, a photo of the cracked belt, a sentence in plain English about what happens if they wait. That's how they buy everything else online, and your MPI report is up against that experience whether we like it or not.
+Customers say yes to what they can see and understand: the tech explaining how a brake pad works, a photo of a cracked belt, a sentence in plain English about what happens if they wait. That's how they buy everything else online, and your MPI report is up against that experience whether we like it or not.
 
 In a DealerRater study of more than 8,800 service customers, 47% said they were never asked about additional needed work. Of the customers who were asked, 8 in 10 had it done right there at the dealership. The work is in the car. It has to be shown.
 
