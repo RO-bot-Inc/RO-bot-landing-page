@@ -41,7 +41,12 @@ When pulling code or screenshots from `../app/`, read `../app/AGENTS.md` first f
 
 **RULE #4 — Inline `<script>` tags MUST use `is:inline` if they define globals.** Astro/Vite auto-bundles inline scripts as `type="module"`, scoping `function`/`var` away from `window` and minifying identifiers. Breaks every tracking pixel/widget (GA4, GTM, Meta, Reddit, LinkedIn, Hotjar, Intercom, Segment). Symptom: `typeof window.gtag === "undefined"` in production. See `../shared/lessons-learned/INDEX.md`.
 
-**RULE #5 — New session = new branch; commit and push when done.** First action every session: `git branch --show-current`. If on `main` or a stale branch, branch (`chore/...`, `fix/...`, `feat/...`) before editing. Open a PR; let Dave merge.
+**RULE #5 — New session = new branch; commit and push when done.** First action every session: `git branch --show-current`. If on `main` or a stale branch, branch (`chore/...`, `fix/...`, `feat/...`) before editing. Open a PR and merge it on green without asking (Dave 2026-12-11). A merge to `main` IS the publish: Netlify deploys it. Ask Dave first only when the PR does one of these:
+  1. **Unseen public content:** a new page or blog post, or a new product / pricing / legal claim, that Dave has not seen (send the deploy-preview link) or that is not backed by `../shared/product-facts.md`. Fixes and edits to copy he already approved merge.
+  2. **Lead capture or tracking:** it changes a form, where a form submits, or an analytics / pixel tag. A lost lead does not come back with a revert.
+  3. **URLs and search:** it removes or renames a live URL, or changes redirects, canonicals, `robots.txt` or the sitemap rules.
+  4. **Low confidence:** a real risk remains that you couldn't close.
+  The ask is never a bare "merge?": it carries what changes, each real risk with its likelihood, what already covers it, whether a revert undoes it, and a recommendation (merge on green, or the exact extra steps first).
 
 ---
 
