@@ -79,6 +79,17 @@ const faqs = [
   ['How long does it take to get started?', "The AI story writer can be up and running in about 10 minutes. Rolling out the full platform depends on your DMS and workflow, and we'll map that out with you."],
 ];
 
+const appSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: 'TenthGear',
+  applicationCategory: 'BusinessApplication',
+  operatingSystem: 'iOS, Android, Web',
+  description: 'Digital vehicle inspection software for dealership service departments. Techs talk and film; the MPI report, inspection video, 3C stories and customer recommendations build themselves.',
+  publisher: { '@type': 'Organization', name: 'TenthGear', url: 'https://tenthgear.ai' },
+  offers: { '@type': 'Offer', category: 'Subscription' },
+};
+
 const faqSchema = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
@@ -103,7 +114,7 @@ const videoSchema = {
   description="TenthGear is digital vehicle inspection software for dealership service departments. Voice notes become 3C stories, MPI videos get easier, and approvals happen on the customer's phone."
   canonicalPath="/digital-vehicle-inspection-software/"
   ogImage="/dvi/poster.jpg"
-  schemaJson={[faqSchema, videoSchema]}
+  schemaJson={[appSchema, faqSchema, videoSchema]}
 >
   <header class="bg-navy text-white pt-28 pb-16 md:pt-36 md:pb-24">
     <div class="max-w-6xl mx-auto px-5 md:px-8 text-center">

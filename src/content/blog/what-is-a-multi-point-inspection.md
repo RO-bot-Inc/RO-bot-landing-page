@@ -80,7 +80,7 @@ The names overlap, so here is how they usually break down in a dealership:
 | Inspection | Who requires it | When it happens | Purpose |
 |---|---|---|---|
 | **Multi-point inspection (MPI)** | The dealership | Every service visit | Find needed work, inform the customer |
-| **Digital vehicle inspection (DVI)** | The dealership | Every service visit | An MPI done on a phone or tablet, with photos or video |
+| **[Digital vehicle inspection (DVI)](/digital-vehicle-inspection-software/)** | The dealership | Every service visit | An MPI done on a phone or tablet, with photos or video |
 | **State safety or emissions inspection** | The state, where required | On the state's schedule | Legal compliance |
 | **Pre-delivery inspection (PDI)** | The automaker | Before a new car is delivered | Make sure the new car is ready to sell |
 | **Used car reconditioning inspection** | The dealership | Before a trade-in goes on the lot | Decide what to fix before resale |

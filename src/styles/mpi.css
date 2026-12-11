@@ -825,3 +825,4 @@
 .mpi .vf.has-vid:after{display:none}
 .mpi .vf .v2c{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.72) saturate(.85)}
 @media (prefers-reduced-motion:reduce){.mpi .vf .v2c{display:none}.mpi .vf.has-vid{background:url(/videos/mpi/step2.jpg) center/cover}}
+.mpi details .a a{text-decoration:underline;text-underline-offset:2px}
