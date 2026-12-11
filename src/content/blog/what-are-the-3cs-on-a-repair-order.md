@@ -97,7 +97,7 @@ Most weak stories have the same cause: technicians are paid to fix cars, and typ
 - Have the shop foreman review warranty stories before they go to the warranty administrator.
 - Let technicians speak their findings instead of typing them. Voice capture removes the main reason stories come out short.
 
-That last point is what TenthGear was built for. Technicians speak their findings in the bay, and [TenthGear turns them into complete 3C repair stories](/product/#3cs), with every story graded on warranty-specific criteria so techs can see where to improve.
+That last point is what TenthGear was built for. Technicians speak their findings in the bay, and [TenthGear turns them into complete 3C repair stories](/product/#3cs), with every story graded on warranty-specific criteria so techs can see where to improve. Comparing story tools? See [TenthGear vs Pencilwrench](/tenthgear-vs-pencilwrench/).
 
 ## Check your stories for free
 
