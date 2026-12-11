@@ -82,6 +82,7 @@ All link to `/3c-story-writer/` (warranty rate pieces link to the labor rate pos
 ### P6. Comparisons and "works alongside" pages
 
 - [x] TenthGear vs Pencilwrench, /tenthgear-vs-pencilwrench/ (shipped 2026-12-07; Pencilwrench is the main 3C competitor. Re-check its sources before each NADA; if the 18/22 vs 9/22 score changes, regenerate the share image from mockups/vs-pencilwrench/og/)
+- [ ] **Next after the 3C story writer page ships:** "Best warranty story software" roundup (Dave, 2026-12-11; Gurinder's idea). The warranty-side twin of the Best DVI Software post; links to /tenthgear-vs-pencilwrench/ and the 3C page. Same rules as the DVI roundup: dated, sourced, fair.
 - [ ] TenthGear vs ChatGPT for 3C stories
 - [ ] TenthGear vs WarrantyWriter
 - [ ] TenthGear vs TruVideo (inspection video)
