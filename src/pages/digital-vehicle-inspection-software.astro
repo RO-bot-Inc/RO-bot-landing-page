@@ -1,0 +1,231 @@
+---
+// /digital-vehicle-inspection-software/ — promo video landing page.
+// Copy: Gurinder's draft (Dec 1), edited by Dave on the design board v2 (Dec 10):
+// https://claude.ai/artifact/2H3Di2suE2A6zEgKmZyzHA
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const features = [
+  {
+    img: '/dvi/3c.jpg',
+    alt: 'Voice notes, a service bulletin photo and the complaint on the RO feeding a cause and correction story',
+    h: 'Voice notes in, warranty-ready 3C stories out',
+    p: [
+      'It starts on the test drive. Technicians talk, and TenthGear takes notes. In the bay they add a few more voice notes, maybe a photo of a bulletin or a wiring diagram.',
+      "TenthGear reviews it and writes a clear warranty story (complaint, cause and correction). Our AI is built specifically for automotive service, and it doesn't make up facts. If something is missing, the story gets flagged so the tech can add details before it goes onto a warranty claim.",
+    ],
+  },
+  {
+    img: '/dvi/video.jpg',
+    alt: 'On-screen cue card while a tech films the front left stabilizer link',
+    h: 'MPI videos, one chapter at a time',
+    p: [
+      "Techs didn't get into this business to be video directors. TenthGear makes a great MPI video easy to get right every time.",
+      'It builds a video plan from the RO details. The tech records one shot at a time, with an on-screen teleprompter helping them with what to show and what to say.',
+    ],
+  },
+  {
+    img: '/dvi/advisor.jpg',
+    alt: 'Service advisor reviewing recommended work with the customer view beside it',
+    h: 'Findings go straight to the advisor',
+    p: [
+      'Everything the technician finds in the video inspection gets pulled straight onto the MPI report, with no buttons to press and no typing. Reds and yellows go to the advisor as recommended work.',
+      'The advisor sees exactly what the customer will see, and can add photos or a quick explanation before sending it.',
+    ],
+  },
+  {
+    img: '/dvi/customer.jpg',
+    alt: 'Customer approving front brakes, suspension and front tires on their phone',
+    h: 'A report your customers will want to browse',
+    p: [
+      "Your customer gets a clean, branded inspection right on their phone. They swipe through the recommended work, approve what they want, and ask questions without calling the store. It's the digital shopping experience your customers have come to expect.",
+    ],
+  },
+  {
+    img: '/dvi/dash.jpg',
+    alt: 'Service manager reviewing store and team dashboards on a tablet',
+    h: 'Dashboards that help leaders measure what matters',
+    p: [
+      'Service managers get reports and dashboards for the whole store and for each team member. Track productivity, time saved and the numbers you care about, without chasing anyone down or flipping between tabs.',
+    ],
+  },
+];
+
+const rows = [
+  ["How it's recorded", 'Pen on a form', 'Phone or tablet, with photos, video and typed notes on digital forms', 'The tech talks and films, and the findings fill in the report on their own'],
+  ['What the customer sees', 'A sheet at the counter, if anything', 'A report with pictures and video, sent to their phone', 'An interactive report they shop like an online store: swipe through the recommendations, watch the tech explain things, approve work and ask questions'],
+  ['Proof', "The tech's checkmark", 'A photo, a measurement or a video clip', "Photos, video, measurements and the tech's explanation in plain English"],
+  ['Tracking completion', 'Hard to audit', 'Visible on every RO', 'Faster and easier for techs, so a thorough inspection actually gets done'],
+  ['Declined work', 'Only if someone keeps the sheet', 'Stays on record for follow-up', 'Declined work stays on the RO for follow-up; declined dollars are tracked on every RO and across the shop'],
+];
+
+const steps = [
+  'The tech opens the RO on their phone and starts the inspection.',
+  'They talk instead of typing. Saying "Front left pad is at three millimeters" scores the item as red and records the measurement.',
+  'For the video, an on-screen teleprompter walks them through what to show and what to say, one chapter at a time.',
+  'Everything they say on video places itself on the MPI report.',
+  'The advisor sends a text or email to their customer, including a dealership-branded interactive report with videos, recommendations and the full itemized inspection.',
+  'The customer watches the video and swipes through recommendations. They approve, decline, or ask questions directly in the interactive report.',
+];
+
+const dms = ['Auto/Mate', 'Tekion', 'CDK', 'Reynolds', 'Dealertrack', 'PBS', 'Quorum', 'Autosoft', 'DealerBuilt', 'Dominion'];
+
+const outcomes = ['Higher customer experience scores', 'More revenue per RO', 'Better tech productivity', 'Smoother warranty claims'];
+
+const faqs = [
+  ['What is digital vehicle inspection software?', 'Digital vehicle inspection (DVI) software replaces the paper multi-point inspection. Techs record findings with photos, video and notes, and the customer gets the results on their phone to review and approve. TenthGear is built on AI from the ground up, so voice notes become repair stories and MPI videos follow a guided plan.'],
+  ['How is TenthGear different from other DVI software?', "Most DVI tools started as digital checklists and added AI later. TenthGear was built around AI from day one, so the 3C story, the MPI video and the advisor's recommendations all come from the same voice notes and inspection."],
+  ['Does the AI make things up?', "No. It writes from what the tech recorded and flags anything that's missing, so the tech can fill in details before the story goes out."],
+  ['Does it work with my DMS?', "TenthGear works with 10 DMS platforms, including CDK, Reynolds, Tekion and DealerBuilt. We'll walk through your setup on a demo call."],
+  ['How long does it take to get started?', "The AI story writer can be up and running in about 10 minutes. Rolling out the full platform depends on your DMS and workflow, and we'll map that out with you."],
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+};
+
+const videoSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'VideoObject',
+  name: 'This Is TenthGear',
+  description: 'How TenthGear works in a dealership service department: voice notes become 3C warranty stories, techs record guided MPI videos, and customers approve work from an interactive report on their phone.',
+  thumbnailUrl: 'https://tenthgear.ai/dvi/poster.jpg',
+  contentUrl: 'https://tenthgear.ai/dvi/this-is-tenthgear.mp4',
+  uploadDate: '2026-12-10',
+  duration: 'PT2M24S',
+  publisher: { '@type': 'Organization', name: 'TenthGear', url: 'https://tenthgear.ai' },
+};
+---
+
+<BaseLayout
+  title="Digital Vehicle Inspection Software for Dealerships | TenthGear"
+  description="TenthGear is digital vehicle inspection software for dealership service departments. Voice notes become 3C stories, MPI videos get easier, and approvals happen on the customer's phone."
+  canonicalPath="/digital-vehicle-inspection-software/"
+  ogImage="/dvi/poster.jpg"
+  schemaJson={[faqSchema, videoSchema]}
+>
+  <header class="bg-navy text-white pt-28 pb-16 md:pt-36 md:pb-24">
+    <div class="max-w-6xl mx-auto px-5 md:px-8 text-center">
+      <h1 class="text-4xl md:text-[52px] leading-[1.06] font-extrabold tracking-tight max-w-[22ch] mx-auto text-balance">Digital Vehicle Inspection Software Built for Today's Service Lane</h1>
+      <p class="text-muted text-lg md:text-[19px] leading-relaxed max-w-[60ch] mx-auto mt-6">Most dealership software was built for a different decade. It's slow, it's clunky, and adding AI on top doesn't change what's underneath.</p>
+      <p class="text-muted text-lg md:text-[19px] leading-relaxed max-w-[60ch] mx-auto mt-4">TenthGear is different. We built it from the ground up for dealership service departments, with AI throughout, not bolted on. Your team works faster and more consistently, and your customers get a far better experience.</p>
+      <div class="mt-8"><a href="/book-demo/" class="inline-block bg-teal hover:bg-teal-dark text-white font-bold px-6 py-3.5 rounded-lg transition-colors">Book a Demo</a></div>
+      <video controls playsinline preload="metadata" poster="/dvi/poster.jpg" class="block w-full max-w-[960px] aspect-video mx-auto mt-12 rounded-2xl bg-black shadow-[0_30px_60px_-20px_rgba(0,0,0,.6)]">
+        <source src="/dvi/this-is-tenthgear.mp4" type="video/mp4">
+      </video>
+    </div>
+  </header>
+
+  {features.map((f, i) => (
+    <section class={`py-16 md:py-24 ${i % 2 ? 'bg-surface' : ''}`}>
+      <div class="max-w-6xl mx-auto px-5 md:px-8 grid gap-8 md:grid-cols-2 md:gap-14 items-center">
+        <img src={f.img} alt={f.alt} width="1280" height="720" loading="lazy" class={`w-full aspect-video object-cover rounded-xl ${i % 2 ? 'md:order-2' : ''}`} />
+        <div>
+          <h2 class="text-3xl md:text-4xl leading-tight font-bold text-navy tracking-tight">{f.h}</h2>
+          {f.p.map((t, j) => <p class={`text-lg text-gray-600 ${j ? 'mt-3' : 'mt-4'}`}>{t}</p>)}
+        </div>
+      </div>
+    </section>
+  ))}
+
+  <section class="py-16 md:py-24">
+    <div class="max-w-6xl mx-auto px-5 md:px-8">
+      <h2 class="text-3xl md:text-4xl leading-tight font-bold text-navy tracking-tight text-center">Paper MPI vs. digital inspection vs. TenthGear</h2>
+      <div class="md:hidden mt-8 space-y-4">
+        {rows.map(([topic, paper, digital, tg]) => (
+          <div class="border border-gray-200 rounded-xl overflow-hidden">
+            <h3 class="px-4 pt-4 pb-2 font-bold text-navy">{topic}</h3>
+            <dl class="text-base leading-snug">
+              <div class="px-4 py-2"><dt class="text-xs uppercase tracking-wide text-gray-500">Paper MPI</dt><dd class="text-gray-500">{paper}</dd></div>
+              <div class="px-4 py-2"><dt class="text-xs uppercase tracking-wide text-gray-500">Digital vehicle inspection</dt><dd class="text-gray-800">{digital}</dd></div>
+              <div class="px-4 py-3 mt-1 bg-[#EAF6F4]"><dt class="text-xs uppercase tracking-wide font-bold text-navy">TenthGear MPI</dt><dd class="font-semibold text-navy">{tg}</dd></div>
+            </dl>
+          </div>
+        ))}
+      </div>
+      <div class="hidden md:block mt-9 overflow-x-auto border border-gray-200 rounded-xl">
+        <table class="w-full min-w-[760px] border-collapse text-base md:text-[17px] leading-snug text-left">
+          <thead>
+            <tr class="bg-surface">
+              <th class="p-4 md:px-5 border-b border-gray-200 align-top"><span class="sr-only">Topic</span></th>
+              <th scope="col" class="p-4 md:px-5 border-b border-gray-200 align-top text-gray-500">Paper MPI</th>
+              <th scope="col" class="p-4 md:px-5 border-b border-gray-200 align-top text-navy">Digital vehicle inspection</th>
+              <th scope="col" class="p-4 md:px-5 border-b border-gray-200 align-top bg-navy text-white">TenthGear MPI</th>
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map(([topic, paper, digital, tg]) => (
+              <tr>
+                <th scope="row" class="p-4 md:px-5 border-b border-gray-200 align-top font-bold text-navy">{topic}</th>
+                <td class="p-4 md:px-5 border-b border-gray-200 align-top text-gray-500">{paper}</td>
+                <td class="p-4 md:px-5 border-b border-gray-200 align-top text-gray-800">{digital}</td>
+                <td class="p-4 md:px-5 border-b border-gray-200 align-top bg-[#EAF6F4] font-semibold text-navy">{tg}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 md:py-24 bg-surface">
+    <div class="max-w-3xl mx-auto px-5 md:px-8">
+      <h2 class="text-3xl md:text-4xl leading-tight font-bold text-navy tracking-tight text-center">How TenthGear works on the service drive</h2>
+      <ol class="mt-9 border-t border-gray-200">
+        {steps.map((s, i) => (
+          <li class="flex gap-4 items-start py-[18px] border-b border-gray-200">
+            <span class="flex-none w-9 h-9 rounded-full bg-navy text-white font-bold flex items-center justify-center" aria-hidden="true">{i + 1}</span>
+            <span class="text-lg pt-1 text-gray-800">{s}</span>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="py-16 md:py-20">
+    <div class="max-w-6xl mx-auto px-5 md:px-8 text-center">
+      <h2 class="text-3xl md:text-4xl leading-tight font-bold text-navy tracking-tight">Works with your DMS</h2>
+      <p class="text-lg text-gray-600 mt-4 mx-auto max-w-[60ch]">TenthGear works with 10 DMS platforms, including CDK, Reynolds, Tekion and DealerBuilt. DMS integration isn't required to get started.</p>
+      <ul class="flex flex-wrap justify-center gap-2.5 mt-7 font-bold text-[15px] text-navy">
+        {dms.map((d) => <li class="px-4 py-2.5 border border-gray-200 rounded-lg bg-white">{d}</li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="py-16 md:py-24">
+    <div class="max-w-6xl mx-auto px-5 md:px-8">
+      <h2 class="text-3xl md:text-4xl leading-tight font-bold text-navy tracking-tight text-center">TenthGear shops get...</h2>
+      <ul class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-9">
+        {outcomes.map((o) => <li class="p-6 md:px-6 md:py-7 border border-gray-200 rounded-xl font-bold text-lg md:text-[19px] leading-tight text-center text-navy">{o}</li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="py-20 bg-navy text-white text-center">
+    <div class="max-w-6xl mx-auto px-5 md:px-8">
+      <h2 class="text-3xl md:text-4xl leading-tight font-bold tracking-tight">See it in action</h2>
+      <div class="mt-7"><a href="/book-demo/" class="inline-block bg-teal hover:bg-teal-dark text-white font-bold px-6 py-3.5 rounded-lg transition-colors">Book a Demo</a></div>
+    </div>
+  </section>
+
+  <section class="py-16 md:py-24">
+    <div class="max-w-3xl mx-auto px-5 md:px-8">
+      <h2 class="text-3xl md:text-4xl leading-tight font-bold text-navy tracking-tight">Frequently asked questions</h2>
+      <div class="mt-7 border-t border-gray-200">
+        {faqs.map(([q, a]) => (
+          <details class="dvi-faq border-b border-gray-200" open>
+            <summary class="list-none cursor-pointer py-5 font-bold text-lg text-navy flex justify-between gap-4">{q}</summary>
+            <p class="pb-5 text-gray-600">{a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .dvi-faq summary::-webkit-details-marker { display: none; }
+  .dvi-faq summary::after { content: '+'; font-weight: 400; font-size: 24px; line-height: 1; color: #5b6470; }
+  .dvi-faq[open] summary::after { content: '\2212'; }
+</style>
