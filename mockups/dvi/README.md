@@ -1,5 +1,7 @@
 # /digital-vehicle-inspection-software/ page (promo video landing page)
 
+**Shipped 2026-12-10 (#229).** The live source is `src/pages/digital-vehicle-inspection-software.astro` and `public/dvi/`; board v2 holds Dave's edits. The table and workflow below were folded in (the table became paper vs digital vs TenthGear).
+
 Source: Gurinder's "Promo Video Copy" email (2026-12-01) and his copy doc "TenthGear Promo Video Landing Page: Copy Draft".
 Board: https://claude.ai/artifact/2H3Di2suE2A6zEgKmZyzHA (board/project is the published source).
 
