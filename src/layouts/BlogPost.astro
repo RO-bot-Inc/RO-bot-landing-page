@@ -152,7 +152,7 @@ const showStoryChecker = category === 'Warranty' && !tags.includes('Warranty Rei
 
     <div class="pt-4 pb-16 bg-white">
       <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="prose prose-lg prose-gray max-w-none">
+        <div class="prose prose-lg prose-gray max-w-none max-md:[&_table]:block max-md:[&_table]:overflow-x-auto max-md:[&_table]:text-base max-md:[&_th]:min-w-[8rem] max-md:[&_td]:min-w-[8rem]">
           <slot />
         </div>
         {showStoryChecker && <StoryCheckerCTA />}
