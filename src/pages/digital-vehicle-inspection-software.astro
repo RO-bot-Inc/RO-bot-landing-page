@@ -129,18 +129,24 @@ const videoSchema = {
   <header class="bg-navy text-white pt-28 pb-16 md:pt-36 md:pb-24">
     <div class="max-w-6xl mx-auto px-5 md:px-8 text-center">
       <h1 class="text-4xl md:text-[52px] leading-[1.06] font-extrabold tracking-tight max-w-[22ch] mx-auto text-balance">Digital Vehicle Inspection Software Built for Today's Service Lane</h1>
-      <p class="text-muted text-lg md:text-[19px] leading-relaxed max-w-[60ch] mx-auto mt-6">Most dealership software was built for a different decade. It's slow, it's clunky, and adding AI on top doesn't change what's underneath.</p>
-      <p class="text-muted text-lg md:text-[19px] leading-relaxed max-w-[60ch] mx-auto mt-4">TenthGear is different. We built it from the ground up for dealership service departments, with AI throughout, not bolted on. Your team works faster and more consistently, and your customers get a far better experience.</p>
+      <div class="dvi-video relative max-w-[960px] mx-auto mt-8 md:mt-10">
+        <video muted playsinline preload="metadata" poster="/dvi/poster.jpg" class="block w-full aspect-video rounded-2xl bg-black shadow-[0_30px_60px_-20px_rgba(0,0,0,.6)]">
+          <source src="/dvi/this-is-tenthgear.mp4" type="video/mp4">
+        </video>
+        <button type="button" class="dvi-unmute absolute top-3 right-3 md:top-4 md:right-4 inline-flex items-center gap-2 rounded-full bg-black/65 hover:bg-black/80 text-white text-sm md:text-[15px] font-semibold px-3.5 py-2.5 transition-colors" aria-label="Unmute and play the video from the start with sound">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+          Click to unmute
+        </button>
+      </div>
       <div class="mt-8"><a href="/book-demo/" class="inline-block bg-teal hover:bg-teal-dark text-white font-bold px-6 py-3.5 rounded-lg transition-colors">Book a Demo</a></div>
-      <video controls playsinline preload="metadata" poster="/dvi/poster.jpg" class="block w-full max-w-[960px] aspect-video mx-auto mt-12 rounded-2xl bg-black shadow-[0_30px_60px_-20px_rgba(0,0,0,.6)]">
-        <source src="/dvi/this-is-tenthgear.mp4" type="video/mp4">
-      </video>
-      <details class="dvi-transcript max-w-[960px] mx-auto mt-5 text-left">
-        <summary class="list-none cursor-pointer inline-flex items-center gap-2 font-semibold text-white/90 hover:text-white">Video transcript</summary>
-        <div class="mt-4 space-y-4 text-muted text-base leading-relaxed">
-          {transcript.map((t) => <p>{t}</p>)}
+      <div class="grid md:grid-cols-2 gap-4 md:gap-5 max-w-[960px] mx-auto mt-12 md:mt-14 text-left">
+        <div class="rounded-2xl border border-white/10 bg-white/[0.04] p-6 md:px-[30px] md:py-7">
+          <p class="text-[17px] md:text-lg leading-relaxed text-[#8a96a6]"><span class="font-semibold text-[#c9d1dc]">Most dealership software was built for a different decade.</span> It's slow, it's clunky, and adding AI on top doesn't change what's underneath.</p>
         </div>
-      </details>
+        <div class="rounded-2xl border border-teal/55 bg-teal/10 p-6 md:px-[30px] md:py-7">
+          <p class="text-[17px] md:text-lg leading-relaxed text-[#c9d1dc]"><span class="font-bold text-white">TenthGear is different.</span> We built it from the ground up for dealership service departments, with AI throughout, not bolted on. Your team works faster and more consistently, and your customers get a far better experience.</p>
+        </div>
+      </div>
     </div>
   </header>
 
@@ -247,9 +253,50 @@ const videoSchema = {
           </details>
         ))}
       </div>
+      <details class="dvi-transcript mt-12">
+        <summary class="list-none cursor-pointer inline-flex items-center gap-2 font-bold text-lg text-navy">Video transcript</summary>
+        <div class="mt-4 space-y-4 text-gray-600 leading-relaxed">
+          {transcript.map((t) => <p>{t}</p>)}
+        </div>
+      </details>
     </div>
   </section>
 </BaseLayout>
+
+<script>
+  // Muted autoplay once half the video is on screen; "Click to unmute" restarts it from 0:00 with sound.
+  const wrap = document.querySelector<HTMLDivElement>('.dvi-video');
+  const video = wrap?.querySelector('video');
+  const unmute = wrap?.querySelector<HTMLButtonElement>('.dvi-unmute');
+  if (wrap && video && unmute) {
+    let soundOn = false;
+    const showControls = () => { video.controls = true; unmute.style.display = 'none'; };
+    const startWithSound = () => {
+      soundOn = true;
+      video.muted = false;
+      video.currentTime = 0;
+      showControls();
+      video.play().catch(() => {});
+    };
+    unmute.addEventListener('click', startWithSound);
+    video.addEventListener('click', () => { if (!soundOn) startWithSound(); });
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduceMotion || !('IntersectionObserver' in window)) {
+      unmute.style.display = 'none';
+      video.muted = false;
+      video.controls = true;
+    } else {
+      new IntersectionObserver(([entry]) => {
+        if (soundOn) return;
+        if (entry.isIntersecting) {
+          video.play().catch(() => { unmute.style.display = 'none'; video.muted = false; video.controls = true; soundOn = true; });
+        } else {
+          video.pause();
+        }
+      }, { threshold: 0.5 }).observe(video);
+    }
+  }
+</script>
 
 <style>
   .dvi-faq summary::-webkit-details-marker { display: none; }
