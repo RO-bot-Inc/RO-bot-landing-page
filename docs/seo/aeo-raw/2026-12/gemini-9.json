@@ -1,0 +1,19 @@
+{
+ "tool": "gemini",
+ "n": 9,
+ "q": "How do I write a warranty 3C story (concern, cause, correction)?",
+ "date": "2026-12-15T21:58:59.813Z",
+ "challenge": false,
+ "body": "Gemini\nNew chat\nImages\nSign in to save activity\nSettings\nSign in\nGet App\nConversation with Gemini\nYou said How do I write a warranty 3C story (concern, cause, correction)?\n\nHow do I write a warranty 3C story (concern, cause, correction)?\n\nGemini said\n\nA warranty 3C story (Concern, Cause, Correction) documents a repair clearly enough that a manufacturer's warranty auditor can verify the defect and approve the claim without kicking it back for more information.\n\n1. Concern (The Customer's Complaint)\n\nState what the customer reported—not your diagnosis. Keep it objective, specific, and focused on the symptom and the conditions under which it occurs.\n\nInclude: The exact symptom, when it happens (cold start, at highway speed, under load), and any active warning lights.\n\nAvoid: Guessing the failed part (\"Customer states alternator is bad\") or vague phrasing (\"Check noise\").\n\nExample: \"Customer states the check engine light is illuminated and the engine runs rough at idle after reaching operating temperature.\"\n\n2. Cause (The Technician's Diagnosis)\n\nProve why the concern happened and verify that it is a warrantable defect (material or workmanship) rather than outside influence or normal wear.\n\nInclude: Diagnostic trouble codes (DTCs), test steps performed, actual measurements vs. manufacturer specifications, and the exact failed component.\n\nAvoid: Unverified shortcuts (\"Scanned codes and replaced sensor\") or stating a part failed without explaining how you confirmed it.\n\nExample: \"Connected scan tool and retrieved DTC P0302 (Cylinder 2 Misfire). Swapped #2 and #3 ignition coils; misfire moved to Cylinder 3 (P0303). Measured #2 coil primary resistance at 14.2 ohms (spec: 0.5–1.5 ohms), confirming an internal open circuit in the #2 ignition coil.\"\n\n3. Correction (The Repair & Verification)\n\nDetail every action taken to fix the root cause and confirm the concern is resolved.\n\nInclude: Removed and replaced/repaired parts (referencing the causal part), required resets/relearns/calibrations, and final verification (road test, re-scan).\n\nAvoid: Leaving out verification or listing repairs that do not tie back to the Cause.\n\nExample: \"Replaced #2 ignition coil with new OEM unit. Cleared DTCs, performed idle relearn procedure, and road-tested vehicle for 10 miles at operating temperature. Verified smooth idle and confirmed no pending or active DTCs returned.\"\n\nQuick Checklist Before Submitting\n\nAlignment: Does the Correction directly fix the Cause, and does the Cause directly explain the Concern?\n\nNumbers over adjectives: Replace words like \"low,\" \"bad,\" or \"leaking\" with exact readings (e.g., 0.2V, 3 psi, 2 drops per minute).\n\nNo outside influence: Note that wiring, connectors, and surrounding components were inspected and showed no signs of physical, rodent, or water damage.\n\nWant to tailor this to your specific repair?\nDraft a 3C story from my repair notes\nSee examples for electrical, mechanical, and NVH claims\nSign in to connect to Google apps, create images, and more\nSign in\n\n\n\n\nAuto\n\nGemini is AI and can make mistakes.\n\nAbout Gemini\nSubscriptions\nFor Business\nSign in",
+ "links": [
+  "https://www.google.com/intl/en/about/products",
+  "https://accounts.google.com/ServiceLogin?passive=1209600&osid=1&continue=https://gemini.google.com/app&followup=https://gemini.google.com/app&ec=GAZAkgU",
+  "https://gemini.google.com/",
+  "https://gemini.google.com/app",
+  "https://gemini.google.com/image",
+  "https://gemini.google.com/#",
+  "https://gemini.google/about/?utm_source=gemini&utm_medium=web&utm_campaign=gemini_zero_state_link_to_marketing_microsite",
+  "https://one.google.com/ai",
+  "http://g.co/cloud/gemini-for-business"
+ ]
+}

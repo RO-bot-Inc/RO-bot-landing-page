@@ -1,0 +1,27 @@
+{
+ "tool": "chatgpt",
+ "n": 8,
+ "q": "Which companies make DVI software for franchise dealerships?",
+ "date": "2026-12-15T21:57:51.411Z",
+ "challenge": false,
+ "body": "Which companies make DVI software for franchise dealerships?\n\nSeveral companies offer Digital Vehicle Inspection (DVI) / Multi-Point Inspection (MPI) software specifically for automotive dealerships, including franchised new-car dealerships and dealer groups.\n\nThe market generally breaks into two categories: standalone DVI platforms that integrate with a dealership's DMS, and broader fixed-operations platforms that include DVI as part of their service-lane software.\n\nLeading DVI vendors for franchise dealerships\n\nCompany\n\n\t\n\nProduct / platform\n\n\t\n\nPrimary focus\n\n\n\n\nXtime\n\n\t\n\nXtime Inspect\n\n\t\n\nFranchise dealership service lanes\n\n\n\n\nTruVideo\n\n\t\n\nTruVideo\n\n\t\n\nVideo inspections, customer communication\n\n\n\n\nDealer-FX\n\n\t\n\nOnePlatform\n\n\t\n\nDealership fixed operations and inspections\n\n\n\n\nmyKaarma\n\n\t\n\nmyKaarma\n\n\t\n\nService-lane workflow, video and inspections\n\n\n\n\nKimoby\n\n\t\n\nService Lane OS\n\n\t\n\nDigital MPI, estimates and approvals\n\n\n\n\nAutoServe1\n\n\t\n\nAutoServe1\n\n\t\n\nDigital inspections and customer messaging\n\n\n\n\nQuik\n\n\t\n\nQuik\n\n\t\n\nService-lane communication and MPI\n\n\n\n\nUpdatePromise**\n\n\t\n\nUpdatePromise\n\n\t\n\nFixed-ops customer experience and communication\n\nAdditional companies worth evaluating\n\nThese companies also operate in the inspection, vehicle-condition documentation, or automated inspection space:\n\nUVeye – Automated drive-through vehicle inspections.\n\nClaim Genius – AI-assisted vehicle damage inspection.\n\nRavin AI – Computer-vision vehicle inspections.\n\nBOLT ON Technology – Digital inspections, workflow and customer communication.\n\nAutoVitals – Digital inspections and shop workflow, with a stronger independent-repair-shop focus.\n\nThese aren't all direct competitors to dealership-focused DVI platforms; some specialize in automated vehicle scanning or damage assessment. \nVendorMotive\n+1\n\nMy shortlist for a franchise dealership\n\nIf I were building a competitive landscape or evaluating vendors for a multi-rooftop dealer group, I'd start with these five:\n\nXtime – Established dealership service-lane ecosystem.\n\nTruVideo – Strong video-centric inspection and customer engagement offering.\n\nDealer-FX – Broader fixed-operations platform with dealership workflow integration.\n\nmyKaarma – Combines service-lane operations, communication and payments.\n\nKimoby – Particularly interesting for connecting technician MPI findings directly to estimates and customer approvals. \nKimoby\n+2\n\nUseful vendor websites\n\nXtime \n\nTruVideo \n\nDealer-FX \n\nmyKaarma \n\nKimoby Digital Inspections \n\nOne important distinction: If you're researching this market competitively, I'd separate traditional photo/video MPI software from AI-powered automated vehicle inspection systems like UVeye. They solve related but different problems.\n\nI can also put together a competitive analysis of the DVI vendors, comparing DMS integrations (CDK, Reynolds, Tekion, Dealertrack), features, pricing models, OEM relationships, and target dealership size.\n\nChatGPT is AI and can make mistakes.",
+ "links": [
+  "https://www.xtime.com/?utm_source=chatgpt.com",
+  "https://truvideo.com/?utm_source=chatgpt.com",
+  "https://www.dealer-fx.com/?utm_source=chatgpt.com",
+  "https://mykaarma.com/?utm_source=chatgpt.com",
+  "https://www.kimoby.com/products/inspection?utm_source=chatgpt.com",
+  "https://chatgpt.com/",
+  "https://chatgpt.com/?noauth_recent_chat_failed=1",
+  "https://chatgpt.com/images",
+  "https://chatgpt.com/plugins?plugins_landing=1",
+  "https://openai.com/chatgpt/pricing/",
+  "https://help.openai.com/",
+  "https://chatgpt.com/settings",
+  "https://chatgpt.com/?mode=voice",
+  "https://chatgpt.com/auth/login",
+  "https://chatgpt.com/auth/login_with?callback_path=%2F&connection=google-oauth2&screen_hint=login_or_signup&ext-web-mobile-direct-social-login=true",
+  "https://chatgpt.com/auth/login_with?callback_path=%2F&connection=windowslive&screen_hint=login_or_signup&ext-web-mobile-direct-social-login=true",
+  "https://chatgpt.com/auth/login_with?callback_path=%2F&connection=apple&screen_hint=login_or_signup&ext-web-mobile-direct-social-login=true"
+ ]
+}

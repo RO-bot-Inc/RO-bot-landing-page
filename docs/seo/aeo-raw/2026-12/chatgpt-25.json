@@ -1,0 +1,24 @@
+{
+ "tool": "chatgpt",
+ "n": 25,
+ "q": "What is TenthGear?",
+ "date": "2026-12-15T22:05:44.675Z",
+ "challenge": false,
+ "body": "What is TenthGear?\n\nTenthGear is a voice-powered AI software platform designed to help automotive dealerships improve their service department operations.\n\nWebsite: tenthgear.ai \n\n \ntekion.com\nWhat does TenthGear do?\n\nIt allows automotive technicians to speak naturally while working on vehicles, while AI handles much of the documentation.\n\nIts main features include:\n\nAI repair documentation: Converts technicians' voice notes into professional repair descriptions.\n\nMulti-point inspections (MPI): Technicians verbally report vehicle conditions, and the system documents their findings.\n\nAI video inspections: Helps technicians create professional videos explaining recommended repairs to customers.\n\nWarranty documentation: Evaluates repair stories against warranty documentation requirements to help reduce rejected claims.\n\nService department management: Helps advisors and managers track repair orders, parts, customer approvals, and technician communications.\n\nWho owns it?\n\nFounder and CEO: Dave Sonders.\n\nLegal company: RO-bot, Inc.\n\nFormer name: RO-bot.\n\nRebranded as TenthGear on July 30, 2026.\n\nBased in Chapel Hill, North Carolina.\n\nTenthGear\n+1\nHow does it make money?\n\nTenthGear uses a subscription model priced per dealership location, per month. Pricing depends on the dealership's size and selected features. \nTenthGear\n\nWhy is it interesting?\n\nThe business addresses a real problem in automotive dealerships: technicians spend too much time documenting repairs instead of working on vehicles.\n\nBy using voice AI, TenthGear aims to:\n\nIncrease technician productivity.\n\nImprove customer approval rates for recommended repairs.\n\nReduce warranty claim documentation errors.\n\nIncrease revenue per repair order.\n\nOne question: Are you looking at TenthGear as a potential business investment, a competitor in automotive technology, or as software for a dealership? I can dig deeper into whichever angle matters.\n\nChatGPT is AI and can make mistakes.",
+ "links": [
+  "https://tenthgear.ai/?utm_source=chatgpt.com",
+  "https://tekion.com/resources/tekion-ai-agents-service?utm_source=chatgpt.com",
+  "https://chatgpt.com/",
+  "https://chatgpt.com/?noauth_recent_chat_failed=1",
+  "https://chatgpt.com/images",
+  "https://chatgpt.com/plugins?plugins_landing=1",
+  "https://openai.com/chatgpt/pricing/",
+  "https://help.openai.com/",
+  "https://chatgpt.com/settings",
+  "https://chatgpt.com/?mode=voice",
+  "https://chatgpt.com/auth/login",
+  "https://chatgpt.com/auth/login_with?callback_path=%2F&connection=google-oauth2&screen_hint=login_or_signup&ext-web-mobile-direct-social-login=true",
+  "https://chatgpt.com/auth/login_with?callback_path=%2F&connection=windowslive&screen_hint=login_or_signup&ext-web-mobile-direct-social-login=true",
+  "https://chatgpt.com/auth/login_with?callback_path=%2F&connection=apple&screen_hint=login_or_signup&ext-web-mobile-direct-social-login=true"
+ ]
+}

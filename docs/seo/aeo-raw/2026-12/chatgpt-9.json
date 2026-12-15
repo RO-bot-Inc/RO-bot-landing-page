@@ -1,0 +1,23 @@
+{
+ "tool": "chatgpt",
+ "n": 9,
+ "q": "How do I write a warranty 3C story (concern, cause, correction)?",
+ "date": "2026-12-15T21:58:15.957Z",
+ "challenge": false,
+ "body": "How do I write a warranty 3C story (concern, cause, correction)?\n\nA warranty 3C story is a clear, concise explanation of a repair written in three parts:\n\nConcern – What problem did the customer report?\n\nCause – What did you find that caused the problem?\n\nCorrection – What did you do to fix the problem?\n\nThe goal is to document the customer's complaint, your diagnostic findings, and the repair performed in a way that supports warranty approval.\n\nHow to write each C\n1. Concern (Customer complaint)\n\nDescribe the issue from the customer's perspective.\n\nWhat is the customer experiencing?\n\nWhen does it happen?\n\nWhat symptoms are present?\n\nExample:\n\"Customer states vehicle has a vibration while accelerating between 40–60 MPH.\"\n\n2. Cause (Diagnosis)\n\nExplain what you found during your inspection or diagnosis.\n\nWhat component failed?\n\nWhat test confirmed the failure?\n\nWhat was the root cause?\n\nExample:\n\"Verified customer concern during road test. Inspected drivetrain and found excessive play in the right front CV axle joint, causing vibration under acceleration.\"\n\n3. Correction (Repair performed)\n\nDocument exactly what you did to correct the issue.\n\nWhat parts were replaced or repaired?\n\nWhat procedures were performed?\n\nWas the repair verified?\n\nExample:\n\"Removed and replaced right front CV axle assembly. Road tested vehicle after repair and confirmed vibration was no longer present.\"\n\nComplete warranty 3C example\n\nCONCERN\n\nCustomer states vehicle has a vibration while accelerating between 40–60 MPH.\n\nCAUSE\n\nVerified customer concern during road test. Inspected drivetrain and found excessive play in the right front CV axle joint, causing vibration under acceleration.\n\nCORRECTION\n\nRemoved and replaced right front CV axle assembly following manufacturer repair procedures. Road tested vehicle and confirmed vibration was no longer present.\n\nTips for getting warranty claims approved\n\nBe specific: Avoid vague statements like \"part bad\" or \"not working.\"\n\nDocument your diagnosis: Include measurements, fault codes, test results, or inspection findings when applicable.\n\nConnect the cause to the failure: Explain why the component caused the customer's concern.\n\nDocument the actual repair: State what was replaced, adjusted, or repaired.\n\nVerify the repair: Include post-repair testing when performed.\n\nBe honest: Never document tests, findings, or repairs that weren't actually performed.\n\nEasy 3C writing template\n\nYou can use this format for almost any automotive warranty repair:\n\nCONCERN: Customer states __________________________.\n\nCAUSE: Verified concern by __________________________. Found __________________________, which caused __________________________.\n\nCORRECTION: Performed __________________________. Replaced/repaired __________________________. Verified repair by __________________________.\n\nMy biggest tip: Write the 3Cs so that someone who has never seen the vehicle can understand exactly what went wrong, how you proved it, and how you fixed it.\n\nI can also show you how to write professional dealership-level warranty stories that are detailed enough for manufacturer warranty auditors without being unnecessarily wordy.\n\nLog in for personalized, step-by-step guidance.\nContinue with Google\nLog in\n\nLog in or sign up to keep this chat.\n\nChatGPT is AI and can make mistakes.",
+ "links": [
+  "https://chatgpt.com/",
+  "https://chatgpt.com/?noauth_recent_chat_failed=1",
+  "https://chatgpt.com/images",
+  "https://chatgpt.com/?shopping=1&noauth_recent_chat_failed=1",
+  "https://chatgpt.com/plugins?plugins_landing=1",
+  "https://openai.com/chatgpt/pricing/",
+  "https://help.openai.com/",
+  "https://chatgpt.com/settings",
+  "https://chatgpt.com/?mode=voice",
+  "https://chatgpt.com/auth/login",
+  "https://chatgpt.com/auth/login_with?callback_path=%2F&connection=google-oauth2&screen_hint=login_or_signup&ext-web-mobile-direct-social-login=true",
+  "https://chatgpt.com/auth/login_with?callback_path=%2F&connection=windowslive&screen_hint=login_or_signup&ext-web-mobile-direct-social-login=true",
+  "https://chatgpt.com/auth/login_with?callback_path=%2F&connection=apple&screen_hint=login_or_signup&ext-web-mobile-direct-social-login=true"
+ ]
+}

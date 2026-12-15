@@ -1,0 +1,20 @@
+{
+ "tool": "gemini",
+ "n": 5,
+ "q": "Is there inspection software technicians can use by voice?",
+ "date": "2026-12-15T21:57:09.827Z",
+ "challenge": false,
+ "body": "Gemini\nNew chat\nScheduled\nImages\nSign in to save activity\nSettings\nSign in\nGet App\nConversation with Gemini\nYou said Is there inspection software technicians can use by voice?\n\nIs there inspection software technicians can use by voice?\n\nGemini said\n\nYes, several voice-controlled and voice-to-form inspection platforms exist, falling into two main categories depending on your technicians' work environment:\n\nAI Voice-to-Form Mobile Apps: Technicians speak naturally while walking around an asset or recording video on a phone or tablet, and AI transcribes, categorizes, and auto-fills the checklist fields.\n   \nInspectWrk\n\nEyes-Free / Headset-Guided Systems: Two-way voice systems where a headset reads each inspection step aloud and the technician responds with specific verbal commands or measurements without looking at a screen.\n   \nData Capture Systems\n\nNotable Platforms by Industry\nSoftware\tPrimary Industry\tHow Voice Works\nTenthGear\tAutomotive / Dealerships\tTechnicians walk the vehicle while narrating findings; AI listens, populates the multi-point inspection (MPI) fields, and builds repair recommendations.\nAutoLeap / ProViewIQ\tAutomotive Repair\tAI voice assistants capture spoken notes and status calls (e.g., pass/fail) during video walkarounds and convert them into structured customer reports.\nTekion\tAutomotive Dealerships\tCaptures technician voice narration during a single walkaround video, auto-fills DMS inspection forms, and automatically clips video segments for flagged concerns.\nInspectWrk\tFacilities, Manufacturing & Field Service\t\"Speak to Fill\" Voice AI interprets spoken observations on a mobile device (even offline) and routes data into matching checklist fields alongside photo evidence.\neFieldData\tConstruction Materials Testing (CMT) & Geotech\tVoice recognition logs repetitive numeric readings (e.g., soil density, slump tests, boring logs) hands-free and supports speaking in Spanish while generating English reports.\nHoneywell Voice (Maintenance & Inspection)\tAviation, Fleet & Heavy Manufacturing\tTrue \"hands-free, eyes-free\" workflow via industrial headsets; the system prompts each checklist step aloud, validates spoken responses, and syncs directly to ERP/EAM systems.\nKey Factors When Choosing\n\nNoise & Connectivity: In loud shop floors or basements without cell service, look for noise-canceling headset support (like Honeywell Voice) and offline-first caching (like InspectWrk).\n\nStructured Data vs. Dictation: Standard phone voice-to-text dumps raw text into a single box, whereas purpose-built voice inspection AI parses values (e.g., \"front brake pads at 3 millimeters\") into the exact numeric field and triggers red/yellow severity flags automatically.\n   \nTekion\n\nSystem Integration: Verify whether the tool writes directly into your existing Shop Management System, DMS, or CMMS so technicians or service advisors do not have to re-enter data.\n   \nTekion\n\nIf you'd like recommendations tailored to your setup, let me know your industry or workflow:\nAutomotive / Fleet\nFacilities / Field Service\nManufacturing / Aviation\nSign in to connect to Google apps, create images, and more\nSign in\n\n\n\n\nAuto\n\nGemini is AI and can make mistakes.\n\nAbout Gemini\nSubscriptions\nFor Business\nSign in",
+ "links": [
+  "https://www.google.com/intl/en/about/products",
+  "https://accounts.google.com/ServiceLogin?passive=1209600&osid=1&continue=https://gemini.google.com/app&followup=https://gemini.google.com/app&ec=GAZAkgU",
+  "https://gemini.google.com/",
+  "https://gemini.google.com/app",
+  "https://gemini.google.com/scheduled",
+  "https://gemini.google.com/image",
+  "https://gemini.google.com/#",
+  "https://gemini.google/about/?utm_source=gemini&utm_medium=web&utm_campaign=gemini_zero_state_link_to_marketing_microsite",
+  "https://one.google.com/ai",
+  "http://g.co/cloud/gemini-for-business"
+ ]
+}
