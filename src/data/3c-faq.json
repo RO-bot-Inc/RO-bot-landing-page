@@ -39,7 +39,7 @@
    "name": "Does the AI make anything up?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "It writes only from the tech's notes and the complaint already on the RO. Each line can be set to one of three modes: Strict states only what the tech said, Standard (the default) adds professional phrasing without adding claims, and Enhanced writes out the steps behind what the tech said, within strict bounds, and never adds a test, reading or part they didn't mention. Guide me never guesses a fault code, reading or part number. Every section stays editable before it's copied."
+    "text": "It writes only from the tech's notes and the complaint already on the RO. Each line can be set to one of three modes: Strict states only what the tech said, Standard (the default) adds professional phrasing without adding claims, and Enhanced writes out the steps behind what the tech said, within strict bounds, and never adds a test, reading or part they didn't mention. The guided chat never guesses a fault code, reading or part number. Every section stays editable before it's copied."
    }
   },
   {
@@ -52,10 +52,10 @@
   },
   {
    "@type": "Question",
-   "name": "What is Guide me?",
+   "name": "What is the guided chat?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "On a phone, a diagnostic warranty line has a Guide me button beside Write Story. It checks the notes first, then asks one short question at a time about what's missing, with answers to tap, or the tech can say or type their own. Each answer is saved as a story note, and when the six warranty criteria are covered, Write Story runs as usual. Customer-pay lines have their own Guide me, on a phone or a laptop: one screen of choices built from the vehicle and the complaint, where the tech taps what is true."
+    "text": "On a phone, a diagnostic warranty line has a button beside Write Story that starts a guided chat. It checks the notes first, then asks one short question at a time about what's missing, with answers to tap, or the tech can say or type their own. Each answer is saved as a story note, and when the six warranty criteria are covered, Write Story runs as usual. Customer-pay lines get a guided checklist instead, on a phone or a laptop: one screen of choices built from the vehicle and the complaint, where the tech taps what is true."
    }
   },
   {
