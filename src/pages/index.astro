@@ -10,6 +10,7 @@ import CTA from '../components/CTA.astro';
 import BrandLogos from '../components/BrandLogos.astro';
 import FAQ from '../components/FAQ.astro';
 import NewsletterCTA from '../components/NewsletterCTA.astro';
+import { pillars } from '../data/product-pillars';
 
 const organizationSchema = {
   "@context": "https://schema.org",
@@ -115,6 +116,24 @@ const faqSchema = {
   <Hero />
   <Problem />
   <Solution />
+  <!-- The two pillar pages (Dave 2026-12-15, design decisions 2 C) -->
+  <section class="py-14 md:py-16 bg-surface">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl md:text-3xl font-bold text-navy text-center mb-8">See how each one works</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        {pillars.map((p) => (
+          <a href={p.href} class="group flex items-center gap-5 bg-white rounded-2xl ring-1 ring-black/5 p-4 hover:shadow-lg transition-shadow">
+            <img src={p.thumb} alt="" width="144" height="96" class="w-28 h-20 sm:w-36 sm:h-24 rounded-xl object-cover shrink-0" loading="lazy" decoding="async" />
+            <div>
+              <span class="text-teal font-bold text-xs uppercase tracking-wider leading-snug">{p.levers}</span>
+              <h3 class="text-xl font-bold text-navy mt-1">{p.name}</h3>
+              <p class="text-gray-600 text-sm mt-1">{p.title}</p>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
   <HowItWorks />
   <DmsIntegrations />
   <Testimonial />

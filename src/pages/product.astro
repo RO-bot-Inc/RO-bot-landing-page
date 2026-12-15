@@ -1,5 +1,17 @@
 ---
+// /product/ is the hub (Dave 2026-12-15, design decisions 1 A): two cards route to the pillar pages,
+// then one RO start to finish. The detail lives on /mpi/ and /3c-story-writer/.
 import BaseLayout from '../layouts/BaseLayout.astro';
+import DmsIntegrations from '../components/DmsIntegrations.astro';
+import { pillars } from '../data/product-pillars';
+
+const steps = [
+  { h: 'Inspect', p: 'The tech calls out each point as they go. Findings land on the MPI report.' },
+  { h: 'Show', p: 'A guided video with cue cards. Each finding the tech says places itself on the report.' },
+  { h: 'Send', p: 'The advisor sends the customer report, with the video, by email or text.' },
+  { h: 'Write', p: 'The tech says what they found and did. The cause and correction write themselves.' },
+  { h: 'Grade', p: 'The grader checks the story before it goes on the claim, so gaps get fixed first.' },
+];
 
 const productSchema = {
   "@context": "https://schema.org",
@@ -7,255 +19,79 @@ const productSchema = {
   "name": "TenthGear",
   "applicationCategory": "BusinessApplication",
   "operatingSystem": "iOS, Android, Web",
-  "description": "Voice-first AI platform for automotive service departments. Three tools that help technicians find more work, sell more work, and get paid for more work.",
-  "offers": {
-    "@type": "Offer",
-    "category": "Subscription"
-  }
+  "description": "Voice-first software for dealership service departments: Voice MPI builds the multi point inspection report from what the tech says, and 3C Story Writer writes and grades concern, cause, correction stories.",
+  "offers": { "@type": "Offer", "category": "Subscription" }
 };
 ---
 
 <BaseLayout
-  title="Product - TenthGear | Voice-First AI Tools for Service Departments"
-  description="Three voice-first AI tools for automotive service departments: AI-powered 3Cs documentation, AI-guided video inspections, and voice-first multi-point inspections."
+  title="Product: Voice MPI and 3C Story Writer | TenthGear"
+  description="Voice-first software for dealership service departments. Voice MPI builds the inspection report from what the tech says; 3C Story Writer writes and grades the warranty story."
   canonicalPath="/product/"
   schemaJson={productSchema}
 >
-
-  <!-- Hero -->
-  <section class="bg-navy pt-28 pb-16 md:pt-36 md:pb-20">
+  <section class="bg-navy pt-28 pb-14 md:pt-36 md:pb-16">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
       <h1 class="text-3xl md:text-5xl font-extrabold text-white leading-tight mb-6">
-        Voice-First AI Tools for the Entire Service Workflow
+        Voice-First Software for Dealership Service Departments
       </h1>
       <p class="text-lg text-muted leading-relaxed max-w-2xl mx-auto mb-8">
-        TenthGear gives your technicians three tools that replace typing with talking. They find more work, sell more work, and get paid for more work.
+        Your techs talk instead of type. The MPI report and the warranty story build themselves, so the inspection gets done and the story is ready for the claim.
       </p>
-      <a href="/book-demo/" class="inline-block bg-teal hover:bg-teal-dark text-white font-semibold px-8 py-4 rounded-lg text-lg transition-colors">
-        Book Your Demo
-      </a>
+      <a href="/book-demo/" class="inline-block bg-teal hover:bg-teal-dark text-white font-semibold px-8 py-4 rounded-lg text-lg transition-colors">Book Your Demo</a>
     </div>
   </section>
 
-  <!-- Pillar 1: 3Cs Documentation -->
-  <section id="3cs" class="py-20 md:py-28 bg-white scroll-mt-20">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid md:grid-cols-2 gap-12 items-center">
-        <div>
-          <span class="text-teal font-bold text-sm uppercase tracking-wider">Get Paid for More Work</span>
-          <h2 class="text-3xl md:text-4xl font-bold text-navy mt-3 mb-5">
-            AI-Powered 3Cs Documentation
-          </h2>
-          <p class="text-xl text-gray-600 leading-relaxed mb-6">
-            Techs talk, TenthGear writes. Voice notes become professional, warranty-compliant repair stories in seconds. Every story gets graded against line-specific criteria so techs know exactly where to improve.
-          </p>
-
-          <div class="space-y-4 mb-8">
-            <div class="flex items-start gap-3">
-              <svg class="w-5 h-5 text-teal mt-1 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
-              <div>
-                <p class="font-semibold text-navy">Save 5-35+ minutes per RO</p>
-                <p class="text-gray-600 text-sm">No more hunting-and-pecking on a keyboard. Techs record a voice note and TenthGear generates a complete Complaint, Cause, and Correction story.</p>
-              </div>
+  <section class="py-16 md:py-24 bg-surface">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl md:text-4xl font-bold text-navy text-center mb-12">Two ways TenthGear pays for itself</h2>
+      <div class="grid md:grid-cols-2 gap-8">
+        {pillars.map((p) => (
+          <a id={p.id} href={p.href} class="group flex flex-col bg-white rounded-2xl shadow-sm ring-1 ring-black/5 overflow-hidden hover:shadow-lg transition-shadow scroll-mt-24">
+            {p.id === 'mpi' && <span id="video" class="block scroll-mt-24" aria-hidden="true"></span>}
+            <img src={p.img} alt={p.alt} width="1152" height="648" class="w-full aspect-[16/9] object-cover" loading="lazy" decoding="async" />
+            <div class="flex flex-col flex-1 p-7">
+              <span class="text-teal font-bold text-sm uppercase tracking-wider">{p.levers}</span>
+              <h3 class="text-2xl font-bold text-navy mt-2 mb-1">{p.name}</h3>
+              <p class="text-lg text-gray-700 font-medium mb-3">{p.title}</p>
+              <p class="text-gray-600 leading-relaxed mb-5">{p.body}</p>
+              <ul class="space-y-2 mb-6 text-sm text-gray-700">
+                {p.parts.map((x) => <li class="flex gap-2"><span class="text-teal" aria-hidden="true">&#10003;</span>{x}</li>)}
+              </ul>
+              <span class="mt-auto inline-flex items-center gap-2 text-teal font-semibold group-hover:text-teal-dark">
+                {p.link}
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+              </span>
             </div>
-            <div class="flex items-start gap-3">
-              <svg class="w-5 h-5 text-teal mt-1 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
-              <div>
-                <p class="font-semibold text-navy">Warranty-specific AI grading</p>
-                <p class="text-gray-600 text-sm">Every warranty story is scored against criteria specific to warranty lines. Customer pay and recall lines get their own grading criteria too. The grader flags missing information before it becomes a denial.</p>
-              </div>
-            </div>
-            <div class="flex items-start gap-3">
-              <svg class="w-5 h-5 text-teal mt-1 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
-              <div>
-                <p class="font-semibold text-navy">Fewer warranty denials</p>
-                <p class="text-gray-600 text-sm">12% of warranty claims get denied industry-wide. The #1 cause is bad documentation. TenthGear catches those gaps before submission.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="bg-teal/10 rounded-xl p-5 mb-6">
-            <p class="text-sm text-gray-600 mb-1">Industry stat</p>
-            <p class="text-lg font-bold text-navy">Dealerships lose 5-10% of warranty revenue due to documentation issues alone.</p>
-          </div>
-
-          <div class="flex flex-wrap items-center gap-x-6 gap-y-2">
-            <a href="/3c-story-writer/" class="inline-flex items-center gap-2 text-teal font-semibold hover:text-teal-dark transition-colors">
-              How 3C Story Writer works
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-            </a>
-            <a href="/book-demo/" class="inline-flex items-center gap-2 text-teal font-semibold hover:text-teal-dark transition-colors">
-              See it in action
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-            </a>
-            <a href="/blog/why-auto-techs-hate-paperwork/" class="inline-flex items-center gap-2 text-gray-500 hover:text-navy font-medium transition-colors text-sm">
-              Why techs hate paperwork
-              <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-            </a>
-            <a href="/tenthgear-vs-pencilwrench/" class="inline-flex items-center gap-2 text-gray-500 hover:text-navy font-medium transition-colors text-sm">
-              TenthGear vs Pencilwrench
-              <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-            </a>
-          </div>
-        </div>
-        <div class="flex justify-center">
-          <img src="/report-card-screens/story-grade-desktop.webp" width="1600" height="972" alt="A warranty story in TenthGear: complaint, cause and correction, graded A on the six warranty criteria" class="rounded-2xl shadow-lg max-w-full" loading="lazy">
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Pillar 2: Video Inspections -->
-  <section id="video" class="py-20 md:py-28 bg-surface scroll-mt-20">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid md:grid-cols-2 gap-12 items-center">
-        <div class="order-2 md:order-1 flex justify-center">
-          <img src="/hero/inspection.webp" alt="TenthGear AI-guided video inspection on mobile device" width="1600" height="915" class="rounded-2xl shadow-lg max-w-full" loading="lazy" decoding="async">
-        </div>
-        <div class="order-1 md:order-2">
-          <span class="text-teal font-bold text-sm uppercase tracking-wider">Sell More Work</span>
-          <h2 class="text-3xl md:text-4xl font-bold text-navy mt-3 mb-5">
-            AI-Guided Video Inspections
-          </h2>
-          <p class="text-xl text-gray-600 leading-relaxed mb-6">
-            An on-screen teleprompter guides technicians through recording vehicle inspection videos. It tells them what to show and what to say, so every video is clear, professional, and persuasive.
-          </p>
-
-          <div class="space-y-4 mb-8">
-            <div class="flex items-start gap-3">
-              <svg class="w-5 h-5 text-teal mt-1 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
-              <div>
-                <p class="font-semibold text-navy">Higher customer approval rates</p>
-                <p class="text-gray-600 text-sm">When customers can see the problem clearly and hear a confident explanation, they approve more recommended work.</p>
-              </div>
-            </div>
-            <div class="flex items-start gap-3">
-              <svg class="w-5 h-5 text-teal mt-1 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
-              <div>
-                <p class="font-semibold text-navy">No guessing what to say</p>
-                <p class="text-gray-600 text-sm">The teleprompter provides a shot list and talking points. Even newer techs create professional videos on their first try.</p>
-              </div>
-            </div>
-            <div class="flex items-start gap-3">
-              <svg class="w-5 h-5 text-teal mt-1 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
-              <div>
-                <p class="font-semibold text-navy">Consistent quality across the team</p>
-                <p class="text-gray-600 text-sm">Every tech follows the same guided process, so video quality doesn't depend on who's behind the camera.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="bg-teal/10 rounded-xl p-5 mb-6">
-            <p class="text-sm text-gray-600 mb-1">Industry stat</p>
-            <p class="text-lg font-bold text-navy">30-40% of recommended work gets declined by customers, often because they don't understand the repair.</p>
-          </div>
-
-          <a href="/book-demo/" class="inline-flex items-center gap-2 text-teal font-semibold hover:text-teal-dark transition-colors">
-            See video inspections in action
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
           </a>
-        </div>
+        ))}
       </div>
     </div>
   </section>
 
-  <!-- Pillar 3: Multi-Point Inspections -->
-  <section id="mpi" class="py-20 md:py-28 bg-white scroll-mt-20">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid md:grid-cols-2 gap-12 items-center">
-        <div>
-          <span class="text-teal font-bold text-sm uppercase tracking-wider">Find More Work</span>
-          <h2 class="text-3xl md:text-4xl font-bold text-navy mt-3 mb-5">
-            Voice-First Multi-Point Inspections
-          </h2>
-          <p class="text-xl text-gray-600 leading-relaxed mb-6">
-            Techs call out findings as they go. No clipboard, no buttons, no stopping work to tap a screen. Voice-first MPI means higher completion rates and more issues discovered on every vehicle.
-          </p>
-
-          <div class="space-y-4 mb-8">
-            <div class="flex items-start gap-3">
-              <svg class="w-5 h-5 text-teal mt-1 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
-              <div>
-                <p class="font-semibold text-navy">More findings per inspection</p>
-                <p class="text-gray-600 text-sm">When the inspection doesn't interrupt the workflow, techs are more thorough. More findings means more opportunities for customer-pay and warranty work.</p>
-              </div>
-            </div>
-            <div class="flex items-start gap-3">
-              <svg class="w-5 h-5 text-teal mt-1 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
-              <div>
-                <p class="font-semibold text-navy">Higher completion rates</p>
-                <p class="text-gray-600 text-sm">Voice-first means no reason to skip points. Techs complete the full inspection because it doesn't slow them down.</p>
-              </div>
-            </div>
-            <div class="flex items-start gap-3">
-              <svg class="w-5 h-5 text-teal mt-1 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
-              <div>
-                <p class="font-semibold text-navy">Zero clipboard</p>
-                <p class="text-gray-600 text-sm">No paper forms, no tablet apps with tiny buttons. Just a tech, their voice, and the vehicle in front of them.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="bg-teal/10 rounded-xl p-5 mb-6">
-            <p class="text-sm text-gray-600 mb-1">Industry stat</p>
-            <p class="text-lg font-bold text-navy">61 out of 100 vehicles leave with zero additional service recommendations. Most of those had findings that were never captured.</p>
-          </div>
-
-          <div class="flex flex-wrap gap-x-8 gap-y-3">
-            <a href="/mpi/" class="inline-flex items-center gap-2 text-teal font-semibold hover:text-teal-dark transition-colors">
-              How Voice MPI works
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-            </a>
-            <a href="/digital-vehicle-inspection-software/" class="inline-flex items-center gap-2 text-teal font-semibold hover:text-teal-dark transition-colors">
-              DVI software
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-            </a>
-          </div>
-        </div>
-        <div class="flex justify-center">
-          <img src="/product3d/left-phone-only.webp" alt="TenthGear multi-point inspection on mobile phone" width="640" height="1185" class="max-w-xs" loading="lazy" decoding="async">
-        </div>
-      </div>
+  <section class="py-16 md:py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-bold text-navy text-center mb-3">One RO, start to finish</h2>
+      <p class="text-lg text-gray-600 text-center mb-10 max-w-2xl mx-auto">Use one or both. They share the same RO, so the inspection, the video and the story stay together.</p>
+      <ol class="grid sm:grid-cols-5 gap-6">
+        {steps.map((s, i) => (
+          <li class="text-center">
+            <div class="w-11 h-11 rounded-full bg-teal/10 text-teal font-extrabold flex items-center justify-center mx-auto mb-3">{i + 1}</div>
+            <h3 class="font-bold text-navy mb-1">{s.h}</h3>
+            <p class="text-gray-600 text-sm leading-relaxed">{s.p}</p>
+          </li>
+        ))}
+      </ol>
     </div>
   </section>
 
-  <!-- How it works -->
-  <section class="py-20 md:py-28 bg-surface">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="text-3xl md:text-4xl font-bold text-navy text-center mb-4">Works With Your Existing Setup</h2>
-      <p class="text-xl text-gray-600 text-center mb-12 max-w-2xl mx-auto">
-        TenthGear works alongside your current DMS. No integration project, no IT involvement, no waiting.
-      </p>
+  <DmsIntegrations />
 
-      <div class="grid md:grid-cols-3 gap-8">
-        <div class="text-center">
-          <div class="w-14 h-14 rounded-full bg-teal/10 text-teal font-extrabold text-xl flex items-center justify-center mx-auto mb-5">1</div>
-          <h3 class="font-bold text-navy text-lg mb-2">Sign Up</h3>
-          <p class="text-gray-600 text-sm leading-relaxed">TenthGear works on any phone, tablet, or computer. Your team can be using it today.</p>
-        </div>
-        <div class="text-center">
-          <div class="w-14 h-14 rounded-full bg-teal/10 text-teal font-extrabold text-xl flex items-center justify-center mx-auto mb-5">2</div>
-          <h3 class="font-bold text-navy text-lg mb-2">Techs Record Voice Notes</h3>
-          <p class="text-gray-600 text-sm leading-relaxed">As they work, techs describe what they find and what they did. Natural conversation, not forms.</p>
-        </div>
-        <div class="text-center">
-          <div class="w-14 h-14 rounded-full bg-teal/10 text-teal font-extrabold text-xl flex items-center justify-center mx-auto mb-5">3</div>
-          <h3 class="font-bold text-navy text-lg mb-2">TenthGear Handles the Rest</h3>
-          <p class="text-gray-600 text-sm leading-relaxed">AI generates graded 3Cs stories, inspection reports, and video walkthroughs. Copy into your DMS and move on.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA -->
   <section class="py-20 bg-navy text-center">
     <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
       <h2 class="text-3xl font-extrabold text-white mb-4">Every RO Has More Revenue In It</h2>
       <p class="text-muted text-lg mb-8">Book a 15-minute demo and see how TenthGear works with your team's real workflow.</p>
-      <a href="/book-demo/" class="inline-block bg-teal hover:bg-teal-dark text-white font-semibold px-8 py-4 rounded-lg text-lg transition-colors">
-        Book Your Demo
-      </a>
+      <a href="/book-demo/" class="inline-block bg-teal hover:bg-teal-dark text-white font-semibold px-8 py-4 rounded-lg text-lg transition-colors">Book Your Demo</a>
     </div>
   </section>
-
 </BaseLayout>
