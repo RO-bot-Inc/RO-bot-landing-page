@@ -40,7 +40,7 @@ Each project ships as its own PR (or PRs) and gets checked off here.
 - [x] **`/mpi/` page** (shipped 2026-11-16, #200, `/mpi/`). Title and H1 built from searched terms ("MPI," "MPI video," "digital vehicle inspection"); "self-building" is the differentiator in the copy: the report builds itself from what the tech says in the video or voice notes; the tech reviews it. Sections: the problem (MPIs that don't get done, or get done badly), how it works (voice MPI, guided video, customer report), the time-savings and adoption benefit, dealership proof, DMS line, FAQ, Book a Demo.
 - [x] **`/3c-story-writer/` page** (shipped 2026-12-15, #244, `/3c-story-writer/`). Built from board v7 with Dave's three stat picks from the Notion Stats DB (rows marked "3C page": NADA $1.9M per store, APQC 10% median rejection, attorney Criado on chargebacks); unsourced 12%, 1 hr and $200K tiles dropped. "Next: AI Story Writer" link restored on /mpi/. The Dec 18 build trigger is no longer needed. Title and H1 use the 3C words ("concern, cause, correction"); covers AI Story Writer plus the real-time grader (6 criteria for diagnostic warranty stories; see product facts for other pay types), the 7 minutes per RO claim (Story Writer scope only), fewer chargebacks, FAQ, Book a Demo.
 - [ ] **`/product/` becomes the hub** that introduces the platform and links to both pillar pages. Navbar and homepage link to both.
-- [ ] SoftwareApplication + FAQPage schema on both pages; add to sitemap; request indexing in Search Console.
+- [x] SoftwareApplication + FAQPage schema on both pages; add to sitemap; request indexing in Search Console. Done: /mpi/ (#200), /3c-story-writer/ (#244, 13 FAQ answers); both in the sitemap; indexing requested 2026-12-15. Checked live 2026-12-15.
 - **Process:** mockup with naming and layout options → Dave picks → build → ship.
 - **Dave inputs:** naming pick; product screenshots or short clips; any customer quote or result we can use on each page.
 - **Done when:** both pages live, indexed, linked from nav, home and /product/.
@@ -50,7 +50,7 @@ Each project ships as its own PR (or PRs) and gets checked off here.
 - [x] Bing Webmaster Tools: verify the site, submit the sitemap (ChatGPT search runs on Bing's index). Done 2026-12-15: tenthgear.ai imported from Search Console (dave@tenthgear.ai, Bing has view-only GSC access), `sitemap-index.xml` submitted, 10 key pages sent through URL Submission.
 - [x] IndexNow on deploy, so Bing and others hear about new pages immediately. Done 2026-12-15: local build plugin `plugins/indexnow/` diffs each production build against the live `/indexnow-manifest.json` and pings api.indexnow.org with new, changed and removed URLs after the deploy goes live (previews never ping). Key file `/622cbb069e4d8be799f6c03d820fcb3e.txt`. The first production deploy sends all pages once. Results show in the Netlify deploy log (`indexnow:` lines) and in Bing Webmaster Tools > IndexNow.
 - [x] `llms.txt` with the category sentences and links to the best guides (2026-11-11, `public/llms.txt`). Add the two pillar pages when P1 ships; add each new guide when it publishes. Its product facts come from `shared/product-facts.md`, so update it when those change.
-- [ ] Organization schema check (done 2026-10-07: alternateName, legalName) plus SoftwareApplication on the pillar pages from P1.
+- [x] Organization schema check (done 2026-10-07: alternateName, legalName) plus SoftwareApplication on the pillar pages from P1. Both pillar pages carry Organization + SoftwareApplication (checked live 2026-12-15).
 - [ ] **AEO baseline:** about 25 buyer questions run through ChatGPT, Perplexity and Gemini; log who gets named and cited in `docs/seo/aeo-tracker.md`. Repeat monthly.
 - [ ] GA4: confirm referrals from chatgpt.com, perplexity.ai and gemini.google.com are visible, and that organic demo requests are attributable.
 - **Dave inputs:** Bing Webmaster login (Dave logs in, Claude drives).
@@ -75,7 +75,7 @@ All link to `/3c-story-writer/` (warranty rate pieces link to the labor rate pos
 
 ### P5. Free tools (link magnets)
 
-- [ ] **Warranty Story Checker:** paste a story, get a basic grade. Decision needed: cost and abuse limits of calling the grader from the public site.
+- [x] **Warranty Story Checker:** paste a story, get a basic grade. Live at `/warranty-story-checker/` since 2026-11-12 (#172); cost and abuse limits settled in that build. Promotion parked by Dave 2026-11-19.
 - [ ] **Effective labor rate calculator** on or beside the ELR post ("calculate effective labor rate" ranks 18 to 28 today).
 - [x] Printable MPI checklist (shipped with the checklist post, #153).
 
