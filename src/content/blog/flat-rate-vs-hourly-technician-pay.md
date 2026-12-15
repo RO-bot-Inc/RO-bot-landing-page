@@ -82,4 +82,4 @@ Whatever you choose, explain it clearly, show techs how to track their own hours
 
 ## Give techs their time back
 
-TenthGear lets technicians speak their findings instead of typing them, producing [3C stories](/product/#3cs), [inspections](/product/#mpi), and [videos](/product/#video) in less time. On flat rate, that time goes back into billable work. [Book a demo](/book-demo/).
+TenthGear lets technicians speak their findings instead of typing them, producing [3C stories](/3c-story-writer/), [inspections](/product/#mpi), and [videos](/product/#video) in less time. On flat rate, that time goes back into billable work. [Book a demo](/book-demo/).

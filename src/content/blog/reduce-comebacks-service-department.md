@@ -73,4 +73,4 @@ Policies vary. Many flat rate shops have the original technician redo the work w
 
 ## Better documentation, fewer repeat visits
 
-Many of the steps above come down to writing things down, which is the step technicians skip when they're busy. With TenthGear, technicians [speak their findings and get a complete 3C story](/product/#3cs), including verification, tests, and the road test, without stopping to type. [Book a demo](/book-demo/) to see it in your shop.
+Many of the steps above come down to writing things down, which is the step technicians skip when they're busy. With TenthGear, technicians [speak their findings and get a complete 3C story](/3c-story-writer/), including verification, tests, and the road test, without stopping to type. [Book a demo](/book-demo/) to see it in your shop.

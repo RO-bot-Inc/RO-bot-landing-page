@@ -69,7 +69,7 @@ Record every chargeback with the reason, labor operation, technician, and dollar
 
 ## Fix the paperwork at the source
 
-Most chargebacks trace back to one moment: a technician finishing a job and typing a short story because the next car is waiting. Changing that moment changes the outcome. With TenthGear, [technicians speak their findings and get a complete 3C story](/product/#3cs), graded against warranty criteria before it ever reaches the warranty administrator.
+Most chargebacks trace back to one moment: a technician finishing a job and typing a short story because the next car is waiting. Changing that moment changes the outcome. With TenthGear, [technicians speak their findings and get a complete 3C story](/3c-story-writer/), graded against warranty criteria before it ever reaches the warranty administrator.
 
 Test a recent story with the [free Warranty Story Checker](/warranty-story-checker/), and read [The Warranty Audit Playbook](/blog/warranty-audit-playbook/) to see what auditors focus on. When you are ready, [book a demo](/book-demo/).
 
