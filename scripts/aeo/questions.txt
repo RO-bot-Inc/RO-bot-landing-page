@@ -1,0 +1,27 @@
+1|What is the best digital vehicle inspection software for car dealerships?
+2|What is the best MPI software for a dealership service department?
+3|How can a dealership increase multi-point inspection completion rates?
+4|How do I get technicians to do an MPI on every RO?
+5|Is there inspection software technicians can use by voice?
+6|Do inspection videos increase customer approval of recommended repairs?
+7|How do dealerships sell more of the work customers decline?
+8|Which companies make DVI software for franchise dealerships?
+9|How do I write a warranty 3C story (concern, cause, correction)?
+10|What software helps technicians write warranty repair stories?
+11|Is there AI that writes complaint, cause, correction stories for technicians?
+12|How can a dealership reduce warranty claim rejections?
+13|How do dealers avoid warranty chargebacks from the manufacturer?
+14|What makes a warranty RO story get approved or denied?
+15|How can a fixed ops director check warranty documentation before claims are submitted?
+16|How can I make my dealership technicians more productive?
+17|How much time do technicians spend on paperwork, and how do you reduce it?
+18|What are the best AI tools for dealership service departments?
+19|Is there voice AI built for automotive technicians?
+20|How do I increase hours per RO at my dealership?
+21|How do I improve effective labor rate in a dealership service department?
+22|What service-lane software integrates with CDK, Reynolds and Reynolds or Dealertrack?
+23|What are the alternatives to the inspection tools in Xtime, myKaarma or CDK?
+24|How much does dealership inspection software cost per store?
+25|What is TenthGear?
+26|TenthGear vs PencilWrench: which is better for a dealership service department?
+27|What are the alternatives to PencilWrench for dealership technicians?

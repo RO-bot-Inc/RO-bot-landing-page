@@ -1,0 +1,17 @@
+{
+ "tool": "gemini",
+ "n": 10,
+ "q": "What software helps technicians write warranty repair stories?",
+ "date": "2026-12-15T21:59:28.801Z",
+ "challenge": false,
+ "body": "Gemini\nNew chat\nScheduled\nImages\nSign in to save activity\nAbout Gemini\nFor Business\nSubscriptions\nSettings\nSign in\nGet App\nConversation with Gemini\nYou said What software helps technicians write warranty repair stories?\n\nWhat software helps technicians write warranty repair stories?\n\nGemini said\n\nSeveral dedicated tools and dealership platforms help technicians turn rough bay notes or voice dictations into audit-ready Complaint, Cause, and Correction (3 C's) warranty narratives.\n   \nwarrantywriter.com\n\nSoftware\tPrimary Approach\tBest For\tKey Features\nBayworks\tVoice-to-text AI + DMS write-back\tDealership service bays\tTechnicians speak the repair; AI drafts the 3 C's, prompts for missing claim details before saving, and writes directly back into legacy DMS screens via a browser extension.\nPencilwrench\tPoint-and-click phrase library\tAutomotive & heavy-duty truck shops\tPulls from a database of 46,000+ OEM-compliant repair phrases (covering Freightliner, Kenworth, Peterbilt, and major auto brands) to eliminate spelling errors and audit kickbacks.\nWarrantyWriter\tStandalone AI 3-C generator\tIndividual techs & small shops\tTakes rough shop-floor shorthand for Complaint, Cause, and Correction and expands it into structured, reviewable warranty prose without inventing unverified diagnostic facts.\nStoryWriter Assistant (VisorPro)\tMultimodal AI (voice, text, screenshots)\tHeavy equipment, ag, & commercial dealers\tConverts voice notes, rough text, or diagnostic screenshots into polished warranty stories; supports translating non-English technician input into English.\nCDK Global / Reynolds & Reynolds\tNative DMS warranty modules\tEnterprise franchised dealerships\tBuilt-in tools (such as CDK's WRAP or ERA-IGNITE) that tie technician notes directly to OEM labor time guides, op codes, and claim submission.\nChoosing the Right Fit\n\nFor individual flat-rate techs: Lightweight web apps like WarrantyWriter (around $10–$20/month) work independently of the dealership's IT setup—just paste the generated text into your repair order.\n   \nwarrantywriter.com\n\nFor avoiding OEM audit kickbacks: Pencilwrench relies on pre-approved, standardized OEM phrasing rather than generative AI, while Bayworks actively flags missing measurements or test results before a technician closes the line.\n   \nVendorMotive\n\nFor heavy-duty or multilingual bays: StoryWriter Assistant is tailored for equipment/commercial repairs and lets technicians dictate in their native language to output standardized English stories.\n\nTo narrow down the best option for your workflow:\nCompare software for automotive vs. heavy-duty truck shops\nSee examples of rough bay notes turned into warranty stories\nLearn what OEM warranty auditors look for in repair stories\nSign in to connect to Google apps, create images, and more\nSign in\n\n\n\n\nAuto\n\nGemini is AI and can make mistakes.\n\nSign in",
+ "links": [
+  "https://www.google.com/intl/en/about/products",
+  "https://accounts.google.com/ServiceLogin?passive=1209600&osid=1&continue=https://gemini.google.com/app&followup=https://gemini.google.com/app&ec=GAZAkgU",
+  "https://gemini.google.com/",
+  "https://gemini.google.com/app",
+  "https://gemini.google.com/scheduled",
+  "https://gemini.google.com/image",
+  "https://gemini.google.com/#"
+ ]
+}

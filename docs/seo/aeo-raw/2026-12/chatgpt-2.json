@@ -1,0 +1,27 @@
+{
+ "tool": "chatgpt",
+ "n": 2,
+ "q": "What is the best MPI software for a dealership service department?",
+ "date": "2026-12-15T21:55:12.854Z",
+ "challenge": false,
+ "body": "What is the best MPI software for a dealership service department?\n\nFor a dealership service department, I would prioritize an MPI (Multi-Point Inspection) software platform that integrates directly with your DMS, makes technician inspections easy, and helps service advisors convert recommendations into additional customer-pay work.\n\nThe best system isn't necessarily the one with the prettiest inspection report. It's the one that improves:\n\nCustomer-pay hours per repair order.\n\nMPI completion rate.\n\nRecommended work approval rate.\n\nAverage repair order (ARO).\n\nTechnician efficiency.\n\nCustomer trust through photos, videos, and transparent recommendations.\n\nMy top MPI software recommendations\n \n\n1. \nDealer-FX — Best overall dealership workflow\n\nMy top choice to evaluate\n\nDigital inspections with photos and videos.\n\nCustomer approvals and declined-work tracking.\n\nDMS-connected repair order workflow.\n\nAdvisor and technician performance reporting.\n\nBest for dealerships wanting more than just an inspection app. \nDealer-FX\n\nDealer-FX website \n\n \n\n2. \nKimoby — Best to evaluate for MPI-to-sale conversion\n\nPhoto and video inspections.\n\nConverts inspection findings into estimate lines.\n\nText-based customer approvals.\n\nTracks declined services.\n\nSupports several major dealership DMS platforms.\n\nParticularly interesting if your goal is increasing customer-pay sales. Verify the exact DMS write-back capabilities before purchasing. \nKimoby\n\nKimoby website \n\n \n\n3. \nXtime Inspect — Best for existing Xtime dealerships\n\nDigital inspection integration.\n\nService scheduling and lane workflow.\n\nCustomer-facing inspection results.\n\nConvenient if you're already using the Xtime ecosystem.\n\nXtime website \n\n \n\n4. \nTruVideo — Best for video MPI\n\nTechnician-recorded vehicle videos.\n\nVisual documentation of recommended repairs.\n\nCustomer communication and approvals.\n\nWorth evaluating if your biggest challenge is getting customers to trust and approve recommended work.\n\nTruVideo website \n\n \n\n5. \nmyKaarma — Best for customer communication\n\nDigital customer communication.\n\nService video and inspection capabilities.\n\nRepair authorization and payment workflows.\n\nmyKaarma website \n\nWhat I would look for before buying\n\nI would require these capabilities in any MPI platform:\n\nTechnicians can complete inspections quickly on a tablet or phone.\n\nPhotos and videos attach to individual inspection findings.\n\nGreen/yellow/red inspection results.\n\nMeasurements for tires, brakes, and batteries.\n\nOne-click conversion of recommendations into estimates.\n\nCustomers can approve or decline individual items by text.\n\nDeclined work is saved for future follow-up.\n\nManagement dashboards show MPI completion and sales conversion by technician and advisor.\n\nThe most important consideration is integration with your existing DMS. Make vendors demonstrate the entire workflow using your actual repair order—not just a polished sales presentation.\n\nLet me narrow this down to the best fit for your dealership.\n\nThere are three things that would change my recommendation:\n\n1. What DMS does your dealership use?\n\nCDK\n\nReynolds & Reynolds\n\nTekion\n\nDealertrack\n\nPBS\n\nOther\n\n2. What vehicle brand do you sell?\n\n- Ford, Chevrolet, Toyota, Honda, Nissan, etc.\n\n3. What is your biggest goal with MPI?\n\nIncrease customer-pay sales and average repair order.\n\nImprove technician MPI completion.\n\nGet more customers to approve recommended work.\n\nImprove accountability between technicians and service advisors.\n\nAll of the above.\n\nWith those answers, I can narrow it down to the best three MPI systems for your dealership, including which one I believe will generate the best return on investment.\n\nLog in for advice and recommendations tailored to you.\nContinue with Google\nLog in\n\nChatGPT is AI and can make mistakes.",
+ "links": [
+  "https://www.dealer-fx.com/?utm_source=chatgpt.com",
+  "https://www.kimoby.com/?utm_source=chatgpt.com",
+  "https://www.xtime.com/?utm_source=chatgpt.com",
+  "https://www.truvideo.com/?utm_source=chatgpt.com",
+  "https://www.mykaarma.com/?utm_source=chatgpt.com",
+  "https://chatgpt.com/",
+  "https://chatgpt.com/?noauth_recent_chat_failed=1",
+  "https://chatgpt.com/images",
+  "https://chatgpt.com/plugins?plugins_landing=1",
+  "https://openai.com/chatgpt/pricing/",
+  "https://help.openai.com/",
+  "https://chatgpt.com/settings",
+  "https://chatgpt.com/?mode=voice",
+  "https://chatgpt.com/auth/login",
+  "https://chatgpt.com/auth/login_with?callback_path=%2F&connection=google-oauth2&screen_hint=login_or_signup&ext-web-mobile-direct-social-login=true",
+  "https://chatgpt.com/auth/login_with?callback_path=%2F&connection=windowslive&screen_hint=login_or_signup&ext-web-mobile-direct-social-login=true",
+  "https://chatgpt.com/auth/login_with?callback_path=%2F&connection=apple&screen_hint=login_or_signup&ext-web-mobile-direct-social-login=true"
+ ]
+}

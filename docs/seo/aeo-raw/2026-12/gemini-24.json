@@ -1,0 +1,19 @@
+{
+ "tool": "gemini",
+ "n": 24,
+ "q": "How much does dealership inspection software cost per store?",
+ "date": "2026-12-15T22:06:57.333Z",
+ "challenge": false,
+ "body": "Gemini\nNew chat\nImages\nSign in to save activity\nSettings\nSign in\nGet App\nConversation with Gemini\nYou said How much does dealership inspection software cost per store?\n\nHow much does dealership inspection software cost per store?\n\nGemini said\n\nDealership inspection software typically costs $100 to $800+ per store (rooftop) per month, depending on whether you need basic service-lane DVI? tools, deep DMS? integration, or full used-car reconditioning workflows.\n   \nVercel\n\nTypical Pricing by Store Tier\nTier / Use Case\tMonthly Cost / Store\tWhat Is Typically Included\tExamples\nIndependent / Entry-Level DVI\t$50 – $220 / mo\tDigital inspection forms, photo/video capture, SMS/email customer approvals, basic reporting.\tAutoVitals, Tekmetric, ProField\nFranchise Service-Lane MPI\t$110 – $500+ / mo\tMPI? workflows, OEM compliance reporting, two-way DMS writebacks (CDK, Reynolds, Tekion, Dealertrack).\tXtime Inspect (starts ~$110/mo standalone; higher when bundled with texting/scheduling), AutoLoop, TruVideo\nUsed-Car Reconditioning & Inspection\t$400 – $800+ / mo\tVIN-level inventory tracking, technician/vendor task routing, parts approvals, and holding-cost analytics.\tCartuul, Rapid Recon, iPacket\nCommon Hidden or Extra Costs to Budget For\n\nSetup & Onboarding: $0 to $2,000 one-time per rooftop for custom inspection templates, workflow mapping, and staff training.\n   \nAZ Big Media\n\nDMS Integration & Add-Ons: Two-way DMS writebacks, OEM subsidized pricing tiers, or high-volume SMS/video hosting can add $50 to $300/month or incur usage overage tiers.\n   \nVendorMotive\n\nHardware: Ruggedized tablets or smartphones for technicians run $100 to $600 per device if your store does not use a BYOD? policy.\n   \nAZ Big Media\n\nMulti-Rooftop Discounts: Dealer groups rolling out across 5 or more stores typically negotiate 10% to 25% off standard per-rooftop list pricing, and OEM co-op funds often reimburse part of the monthly fee for franchise stores.\n   \nVendorMotive\n\nTo narrow down exact pricing for your setup:\nCompare top franchise service-lane MPI vendors\nCalculate potential ROI from faster inspection approvals\nSign in to connect to Google apps, create images, and more\nSign in\n\n\n\n\nAuto\n\nGemini is AI and can make mistakes.\n\nAbout Gemini\nSubscriptions\nFor Business\nSign in",
+ "links": [
+  "https://www.google.com/intl/en/about/products",
+  "https://accounts.google.com/ServiceLogin?passive=1209600&osid=1&continue=https://gemini.google.com/app&followup=https://gemini.google.com/app&ec=GAZAkgU",
+  "https://gemini.google.com/",
+  "https://gemini.google.com/app",
+  "https://gemini.google.com/image",
+  "https://gemini.google.com/#",
+  "https://gemini.google/about/?utm_source=gemini&utm_medium=web&utm_campaign=gemini_zero_state_link_to_marketing_microsite",
+  "https://one.google.com/ai",
+  "http://g.co/cloud/gemini-for-business"
+ ]
+}

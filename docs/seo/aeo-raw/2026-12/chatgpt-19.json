@@ -1,0 +1,27 @@
+{
+ "tool": "chatgpt",
+ "n": 19,
+ "q": "Is there voice AI built for automotive technicians?",
+ "date": "2026-12-15T22:02:55.497Z",
+ "challenge": false,
+ "body": "Is there voice AI built for automotive technicians?\n\nYes. There is a growing category of voice AI built specifically for automotive technicians, although it's still an emerging market.\n\nThe idea is to give mechanics a hands-free AI assistant that they can talk to while working on a vehicle, rather than having to stop, wash their hands, pick up a phone, and search for information.\n\nThere are several different types of solutions:\n\nWhat automotive voice AI can do\n\nDiagnostic assistance: Describe a symptom verbally and get help identifying likely causes.\n\nRepair information: Ask for torque specifications, wiring diagrams, service procedures, and technical bulletins.\n\nLive troubleshooting: Explain diagnostic trouble codes (DTCs) and work through possible causes.\n\nVoice-to-text documentation: Dictate inspection findings, repair notes, and recommendations.\n\nShop workflow: Update repair orders, communicate with service advisors, and document completed work.\n\nKnowledge assistant: Ask questions about vehicle systems and get answers from technical documentation.\n\nCompanies worth looking at\n\nHere are some actual products in this space:\n\n \n\n1. \nONRAMP\n\nClosest match to a voice mechanic assistant\n\nHands-free diagnostic assistance.\n\nSpoken repair instructions and specifications.\n\nCreates repair order documentation.\n\nBluetooth headset and physical talk button.\n\nONRAMP website \nONRAMP\n+1\n \n\n2. \nOtto\n\nWearable AI assistant.\n\nListens to vehicle noises.\n\nReads diagnostic codes.\n\nUses a camera to inspect components.\n\nAnswers spoken technical questions.\n\nCurrently promoting early-access workshop pilots.\n\nOtto website \nThe AI cap for car workshops\n \n\n3. \nTenthGear\n\nVoice-to-text technician notes.\n\nAutomated inspection documentation.\n\nGenerates 3C repair narratives.\n\nIntegrates with several dealership management systems.\n\nTenthGear website \nTenthGear\n \n\n4. \nLugnutAI\n\nCaptures technician findings by voice.\n\nConverts speech into clean repair notes.\n\nDesigned to preserve the technician's own diagnostic judgment.\n\nBuilt around a Tekmetric integration.\n\nLugnutAI website \nlugnutai.com\nMy take: There's still room for a much more capable product\n\nI think the biggest opportunity is an actual AI master technician in your ear.\n\nImagine a technician wearing a Bluetooth headset and saying:\n\n\"I'm working on a 2019 Ford F-150 with a 3.5 EcoBoost.\"\n\n\"I'm getting a P0304. What should I check first?\"\n\n\"I tested cylinder four. Here's what I found.\"\n\n\"What's the next diagnostic step?\"\n\n\"What's the torque specification?\"\n\n\"Document everything we've done on this repair order.\"\n\nThe AI would remember the vehicle, repair history, diagnostic tests, and findings throughout the job.\n\nIt would be more than speech-to-text. It would be a conversational automotive expert.\n\nOne question\n\nAre you researching this because:\n\nYou want to use voice AI in an automotive repair shop.\n\nYou want to build a voice AI product specifically for automotive technicians.\n\nYou want to see whether an existing product can be improved or whether there's a business opportunity.\n\nThe distinction matters because I see a potentially interesting gap between today's voice documentation tools and a truly capable hands-free diagnostic assistant.\n\nLog in to talk with ChatGPT using voice.\nContinue with Google\nLog in\n\nChatGPT is AI and can make mistakes.",
+ "links": [
+  "https://getonramp.io/technicians?utm_source=chatgpt.com",
+  "https://ottocopilot.com/?utm_source=chatgpt.com",
+  "https://tenthgear.ai/?utm_source=chatgpt.com",
+  "https://lugnutai.com/?utm_source=chatgpt.com",
+  "https://chatgpt.com/",
+  "https://chatgpt.com/?noauth_recent_chat_failed=1",
+  "https://chatgpt.com/images",
+  "https://chatgpt.com/?shopping=1&noauth_recent_chat_failed=1",
+  "https://chatgpt.com/plugins?plugins_landing=1",
+  "https://openai.com/chatgpt/pricing/",
+  "https://help.openai.com/",
+  "https://chatgpt.com/settings",
+  "https://chatgpt.com/?mode=voice",
+  "https://chatgpt.com/auth/login",
+  "https://chatgpt.com/auth/login_with?callback_path=%2F&connection=google-oauth2&screen_hint=login_or_signup&ext-web-mobile-direct-social-login=true",
+  "https://chatgpt.com/auth/login_with?callback_path=%2F&connection=windowslive&screen_hint=login_or_signup&ext-web-mobile-direct-social-login=true",
+  "https://chatgpt.com/auth/login_with?callback_path=%2F&connection=apple&screen_hint=login_or_signup&ext-web-mobile-direct-social-login=true"
+ ]
+}
