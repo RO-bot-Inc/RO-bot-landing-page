@@ -1,0 +1,110 @@
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What is a 3C story?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A 3C story, also called the 3Cs, is the write-up a technician adds to each repair line: the concern (what the customer reported, also called the complaint), the cause (what the tech found and how they confirmed it) and the correction (what was repaired or replaced, and how the fix was verified). Warranty administrators submit it with the claim, and the manufacturer uses it to decide whether to pay."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Complaint or concern: which is it?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Both mean the same thing. Some automakers say complaint, some say concern. TenthGear labels the sections complaint, cause and correction."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What does a good 3C story look like?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Complaint (concern): Customer states coolant smell after driving. Cause: Verified concern. Coolant low in reservoir. Pressure tested cooling system at 16 psi and found the water pump dripping from the weep hole, with coolant trailing down the block. Failed water pump seal. Correction: Replaced water pump and gasket. Refilled and bled cooling system. System holds 16 psi. Road tested, no leaks."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What does a warranty reviewer look for in a 3C story?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A reviewer wants to see that the concern was verified, how it was diagnosed, the specific part, the root cause, the repair, and proof the repair worked. For diagnostic warranty work, TenthGear's grader checks for exactly those six things."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does the AI make anything up?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It writes only from the tech's notes and the complaint already on the RO. Each line can be set to one of three modes: Strict states only what the tech said, Standard (the default) adds professional phrasing without adding claims, and Enhanced writes out the steps behind what the tech said, within strict bounds, and never adds a test, reading or part they didn't mention. Guide me never guesses a fault code, reading or part number. Every section stays editable before it's copied."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How is a story graded?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Each criterion gets a letter grade, and the story gets an overall grade. A missing item shows as a dash with a suggestion for what to add. The tech adds it, taps Re-Grade, and the grade updates."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is Guide me?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "On a phone, a diagnostic warranty line has a Guide me button beside Write Story. It checks the notes first, then asks one short question at a time about what's missing, with answers to tap, or the tech can say or type their own. Each answer is saved as a story note, and when the six warranty criteria are covered, Write Story runs as usual. Customer-pay lines have their own Guide me, on a phone or a laptop: one screen of choices built from the vehicle and the complaint, where the tech taps what is true."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How much time does it save?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "AI Story Writer alone saves about 7 minutes per repair order. Pilot shops report saving 30+ minutes a day on story writing."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does it work in a loud shop?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The tech holds the mic button and talks with the phone close, the way they would on a call. Every note shows on the line before the story is written, so a misheard word gets fixed in seconds, and every section stays editable."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does it write customer-pay stories too?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Customer-pay stories are graded on five criteria, including plain language and a professional tone, because the customer reads them. Warranty scheduled maintenance lines are graded on four."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does it work with our DMS?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Each story section has a Copy button, so the tech or the warranty admin pastes complaint, cause and correction straight into the DMS. On Reynolds, turn on blue-screen formatting in your profile and each section gets Copy to CC Screen and Copy to M# Screen buttons. TenthGear currently integrates with Auto/Mate, Tekion, CDK, Reynolds, Dealertrack, PBS, Quorum, Autosoft, DealerBuilt and Dominion, and DMS integration isn't required for all implementations."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "We run several stores. Does it work across all of them?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. One login covers all your stores, and you switch between them without logging out."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Why not just use ChatGPT?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A chatbot writes from whatever is pasted in and doesn't know what a warranty reviewer checks. TenthGear writes from the tech's notes and the complaint on the RO, never adds a repair the tech didn't describe, and grades the story on six warranty criteria before it goes on the claim."
+   }
+  }
+ ]
+}

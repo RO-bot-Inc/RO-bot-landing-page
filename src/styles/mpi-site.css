@@ -34,3 +34,7 @@
   .mpi .photo .laptop{transform:scale(.58);right:-10px;bottom:-44px}
   .mpi .photo .laptop.s3i{transform:scale(.72);bottom:-52px}
 }
+
+/* "Next: AI Story Writer" links (restored when /3c-story-writer/ shipped; rules removed from mpi.css in 25dcc8c). */
+.mpi .cta-band .more{display:block;margin-top:32px;color:var(--teal-l);font-weight:600}
+.mpi .midcta .more{color:var(--teal-l);font-weight:600;white-space:nowrap}

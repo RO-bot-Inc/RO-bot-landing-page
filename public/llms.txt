@@ -23,6 +23,7 @@ Key facts:
 - [TenthGear home](https://tenthgear.ai/): Overview, customer quotes and frequently asked questions.
 - [Product](https://tenthgear.ai/product/): How voice-first MPI, guided inspection video and AI Story Writer work.
 - [Voice MPI](https://tenthgear.ai/mpi/): The multi point inspection that builds itself: the tech talks, the MPI report, inspection video and customer recommendations follow, and the tech reviews the findings before they are saved.
+- [3C Story Writer](https://tenthgear.ai/3c-story-writer/): Concern, cause, correction stories that write themselves: the tech talks through the repair, TenthGear writes the warranty story and grades it on the six things a warranty reviewer checks before it goes on the claim.
 - [Pricing](https://tenthgear.ai/pricing/): How TenthGear is priced and what is included.
 - [TenthGear vs Pencilwrench](https://tenthgear.ai/tenthgear-vs-pencilwrench/): A sourced, dated side-by-side of the two warranty repair story tools, including where Pencilwrench is stronger.
 - [Book a demo](https://tenthgear.ai/book-demo/): Request a 15-minute demo.
