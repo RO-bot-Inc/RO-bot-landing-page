@@ -1,0 +1,19 @@
+/* /3c-story-writer/ adjustments for the live site. 3c.css is generated from the design board; edit this file instead. */
+
+/* The board renders without a CSS reset (content-box); Tailwind preflight makes everything border-box. Match the board. */
+.c3,.c3 *,.c3 *::before,.c3 *::after{box-sizing:content-box}
+.c3{overflow-x:clip}
+
+/* The site navbar is fixed and 64px tall. */
+.c3 .hero{padding-top:120px}
+@media (min-width:760px){.c3 .hero{padding-top:152px}}
+.c3 #how{scroll-margin-top:80px}
+
+/* Tailwind's preflight resets heading colours and weights; the board relied on browser defaults. */
+.c3 h1,.c3 h2,.c3 h3{color:inherit}
+.c3 h2,.c3 h3{font-weight:700}
+
+/* Source lines under each stat (new on the live page; the board had "source to confirm" notes). */
+.c3 .src{display:block;margin-top:8px;font-size:12px;color:var(--text-2);text-decoration:underline;text-underline-offset:2px}
+.c3 .why .src{display:inline;font-size:inherit;color:inherit}
+.c3 .stat.qs .n{font-size:22px;line-height:1.25;letter-spacing:-.01em}

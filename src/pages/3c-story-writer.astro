@@ -1,0 +1,32 @@
+---
+// /3c-story-writer/ pillar page (AI Story Writer). Generated once from the design board v7
+// (https://claude.ai/artifact/5C5Z3yY8omtTDtXVt9Gqdc, mirror on branch feat/3c-page-design) by
+// mockups/3c/build-astro.py. From here the files on main are the source of truth, edited by hand:
+// src/data/3c-body.html, src/styles/3c.css, src/styles/3c-site.css. Never re-run the generator over them.
+// Stats: Dave's picks in the Notion Stats DB (Notes "3C page", 2026-12-15).
+import BaseLayout from '../layouts/BaseLayout.astro';
+import body from '../data/3c-body.html?raw';
+import faqSchema from '../data/3c-faq.json';
+import '../styles/3c.css';
+import '../styles/3c-site.css';
+
+const appSchema = {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "TenthGear AI Story Writer",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "iOS, Android, Web",
+  "description": "A voice-first 3C story writer for dealership service departments. Techs talk through the repair; TenthGear writes the complaint, cause and correction story and grades it on the six things a warranty reviewer checks.",
+  "publisher": { "@type": "Organization", "name": "TenthGear", "url": "https://tenthgear.ai" },
+  "offers": { "@type": "Offer", "category": "Subscription" }
+};
+---
+
+<BaseLayout
+  title="3C Story Writer: Concern, Cause, Correction Stories | TenthGear"
+  description="Techs talk through the repair. TenthGear writes the complaint, cause and correction story and grades it on the six things warranty looks for."
+  canonicalPath="/3c-story-writer/"
+  schemaJson={[appSchema, faqSchema]}
+>
+  <div class="c3" set:html={body} />
+</BaseLayout>
