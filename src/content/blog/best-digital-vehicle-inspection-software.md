@@ -5,7 +5,7 @@ category: "Multi-Point Inspections"
 tags: ["Digital Vehicle Inspection", "MPI", "Video Inspections", "Service Software", "Fixed Ops"]
 excerpt: "Compare digital vehicle inspection software for dealerships, including Xtime, CDK, myKaarma, TruVideo, and TenthGear, plus 8 buying criteria."
 metaDescription: "Compare digital vehicle inspection software for dealerships, including Xtime, CDK, myKaarma, TruVideo, and TenthGear, plus 8 buying criteria."
-primaryKeyword: "digital vehicle inspection software"
+primaryKeyword: "best digital vehicle inspection software"
 ---
 
 The best digital vehicle inspection (DVI) software for a dealership is the one your technicians will use on every repair order. Feature lists matter less than completion rate: a tool with every option that techs skip on busy days produces less revenue than a simple one they use on every car. This guide covers what DVI software does, the main tools franchise dealers compare, and the criteria that separate a good fit from software nobody uses.
@@ -55,7 +55,7 @@ Inspection-to-approval is AutoVitals' core product. It is used mostly by indepen
 
 ### TenthGear
 
-A voice-first platform built around the technician. Instead of tapping through screens with gloves on, techs speak their findings and [TenthGear](/product/) produces the [multi-point inspection](/product/#mpi), an [AI-guided inspection video](/product/#video) with an on-screen teleprompter, and the [3C warranty story](/product/#3cs), graded on warranty criteria. It integrates with ten DMS platforms, including CDK, Reynolds, Tekion, Dealertrack, PBS, and DealerBuilt.
+A voice-first platform built around the technician. Instead of tapping through screens with gloves on, techs speak their findings and [TenthGear](/product/) produces the [multi-point inspection](/digital-vehicle-inspection-software/), an [AI-guided inspection video](/product/#video) with an on-screen teleprompter, and the [3C warranty story](/product/#3cs), graded on warranty criteria. It integrates with ten DMS platforms, including CDK, Reynolds, Tekion, Dealertrack, PBS, and DealerBuilt.
 
 ## How the tools differ
 
