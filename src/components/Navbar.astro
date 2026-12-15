@@ -1,11 +1,13 @@
 ---
 const currentPath = Astro.url.pathname;
+// variant (prototype switch): 'dropdown' = Product menu; 'top' = the two pillar pages as top-level links.
+const { variant = 'dropdown' } = Astro.props as { variant?: 'dropdown' | 'top' };
 // Free Tools menu: the Story Checker first, then utilities that live inside blog posts.
 // Product menu: the overview hub, then each pillar page.
 const products = [
   { href: '/product/', name: 'Overview', note: 'Find more work, sell more work, get paid for it' },
   { href: '/mpi/', name: 'Voice MPI', note: 'The multi point inspection that builds itself' },
-  { href: '/3c-story-writer/', name: '3C Stories', note: 'Concern, cause, correction, written while the tech talks' },
+  { href: '/3c-story-writer/', name: '3C Story Writer', note: 'Concern, cause, correction, written while the tech talks' },
 ];
 const tools = [
   { href: '/warranty-story-checker/', name: 'Warranty Story Checker', note: 'Grade a story the way the auditor will' },
@@ -27,6 +29,11 @@ const tools = [
 
       <!-- Desktop nav -->
       <div class="hidden md:flex items-center gap-8">
+{variant === 'top' ? (<>
+        <a href="/product/" class="text-sm text-white/70 hover:text-white transition-colors">Product</a>
+        <a href="/mpi/" class="text-sm text-white/70 hover:text-white transition-colors">Voice MPI</a>
+        <a href="/3c-story-writer/" class="text-sm text-white/70 hover:text-white transition-colors">3C Story Writer</a>
+        </>) : (
         <div class="relative group" id="product-menu" data-menu>
           <button type="button" id="product-btn" aria-expanded="false" aria-controls="product-panel" data-menu-btn class="flex items-center gap-1 text-sm text-white/70 hover:text-white group-hover:text-white transition-colors">
             Product
@@ -45,6 +52,7 @@ const tools = [
             </ul>
           </div>
         </div>
+        )}
         <a href="/pricing/" class="text-sm text-white/70 hover:text-white transition-colors">Pricing</a>
         <div class="relative group" id="tools-menu" data-menu>
           <button type="button" id="tools-btn" aria-expanded="false" aria-controls="tools-panel" data-menu-btn class="flex items-center gap-1 text-sm text-white/70 hover:text-white group-hover:text-white transition-colors">

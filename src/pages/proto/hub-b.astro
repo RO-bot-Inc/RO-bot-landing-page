@@ -1,0 +1,41 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import HubHero from "../../components/hub/HubHero.astro";
+import HubTail from "../../components/hub/HubTail.astro";
+import Arrow from "../../components/hub/Arrow.astro";
+import { pillars } from "../../components/hub/pillars";
+const steps = [
+  { n: 1, h: "Inspect", p: "The tech calls out each point as they go. Findings land on the MPI report.", img: "/images/mpi/how-1-walk-and-talk.jpg", pillar: 0 },
+  { n: 2, h: "Show", p: "A guided video with cue cards. Each finding the tech says places itself on the report.", img: "/images/mpi/how-2-shoot-video.jpg", pillar: 0 },
+  { n: 3, h: "Send", p: "The advisor sends the customer report, with the video, by email or text.", img: "/images/mpi/how-4-customer-report-ui.jpg", pillar: 0 },
+  { n: 4, h: "Write", p: "The tech says what they found and did. The cause and correction write themselves.", img: "/images/3c/step-1-talk.jpg", pillar: 1 },
+  { n: 5, h: "Grade", p: "The grader checks the story before it goes on the claim, so gaps get fixed first.", img: "/images/3c/step-3-warranty-admin.jpg", pillar: 1 },
+];
+---
+<BaseLayout title="Product: Voice MPI and 3C Story Writer | TenthGear" description="proto" canonicalPath="/product/">
+  <HubHero />
+  {pillars.map((p, i) => (
+    <section class={`py-20 md:py-28 ${i % 2 ? 'bg-surface' : 'bg-white'}`}>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <div class={i % 2 ? 'md:order-2' : ''}>
+            <span class="text-teal font-bold text-sm uppercase tracking-wider">{p.levers}</span>
+            <h2 class="text-3xl md:text-4xl font-bold text-navy mt-3 mb-2">{p.name}</h2>
+            <p class="text-xl text-gray-700 font-medium mb-4">{p.title}</p>
+            <p class="text-lg text-gray-600 leading-relaxed mb-6">{p.body}</p>
+            <ul class="space-y-3 mb-7 text-gray-700">
+              {p.parts.map((x) => <li class="flex gap-3"><span class="text-teal">&#10003;</span>{x}</li>)}
+            </ul>
+            <blockquote class="border-l-4 border-teal/40 pl-4 mb-8">
+              <p class="text-gray-700 italic">"{p.quote}"</p>
+              <p class="text-sm text-gray-500 mt-2">{p.who}</p>
+            </blockquote>
+            <a href={p.href} class="inline-flex items-center gap-2 bg-navy hover:bg-navy/90 text-white font-semibold px-6 py-3 rounded-lg">{p.link} <Arrow /></a>
+          </div>
+          <img src={p.img} alt={p.alt} class={`rounded-2xl shadow-lg w-full ${i % 2 ? 'md:order-1' : ''}`} loading="lazy" />
+        </div>
+      </div>
+    </section>
+  ))}
+  <HubTail />
+</BaseLayout>

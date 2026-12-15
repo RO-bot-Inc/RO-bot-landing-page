@@ -1,3 +1,7 @@
+---
+// links (prototype switch): 'beside' adds a pillar-page link next to each demo link; 'replace' swaps the demo link for it.
+const { links = 'none' } = Astro.props as { links?: 'none' | 'beside' | 'replace' };
+---
 <section id="solution" class="relative overflow-hidden py-20 md:py-28 bg-navy scroll-mt-20" style="background-image: linear-gradient(170deg, #142A41 0%, #0F2137 45%, #0A1728 100%);">
   <!-- Teal seam at top -->
   <div class="absolute inset-x-0 top-0 h-[3px] bg-gradient-to-r from-transparent via-teal-light to-transparent" aria-hidden="true"></div>
@@ -62,12 +66,31 @@
           </div>
 
           <!-- CTA link -->
+          {links === 'replace' ? (
+          <a href="/3c-story-writer/" class="inline-flex items-center gap-2 text-teal-light font-semibold hover:text-white transition-colors">
+            How 3C Story Writer works
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+            </svg>
+          </a>
+          ) : (
+          <div class="flex flex-wrap items-center gap-x-8 gap-y-3">
           <a href="/book-demo/" class="inline-flex items-center gap-2 text-teal-light font-semibold hover:text-white transition-colors">
             See AI-enhanced 3Cs in action
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
             </svg>
           </a>
+          {links === 'beside' && (
+          <a href="/3c-story-writer/" class="inline-flex items-center gap-2 text-white/70 font-medium hover:text-white transition-colors">
+            How 3C Story Writer works
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+            </svg>
+          </a>
+          )}
+          </div>
+          )}
         </div>
         <div class="flex justify-center animate-scale-in stagger-2" id="robo-demo">
           <!-- Fixed-size container for stacked cards with 20px offsets -->
@@ -244,12 +267,31 @@
           </div>
 
           <!-- CTA link -->
+          {links === 'replace' ? (
+          <a href="/mpi/" class="inline-flex items-center gap-2 text-teal-light font-semibold hover:text-white transition-colors">
+            How Voice MPI works
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+            </svg>
+          </a>
+          ) : (
+          <div class="flex flex-wrap items-center gap-x-8 gap-y-3">
           <a href="/book-demo/" class="inline-flex items-center gap-2 text-teal-light font-semibold hover:text-white transition-colors">
             See video inspections in action
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
             </svg>
           </a>
+          {links === 'beside' && (
+          <a href="/mpi/" class="inline-flex items-center gap-2 text-white/70 font-medium hover:text-white transition-colors">
+            How Voice MPI works
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+            </svg>
+          </a>
+          )}
+          </div>
+          )}
         </div>
       </div>
     </div>
@@ -303,12 +345,31 @@
           </div>
 
           <!-- CTA link -->
+          {links === 'replace' ? (
+          <a href="/mpi/" class="inline-flex items-center gap-2 text-teal-light font-semibold hover:text-white transition-colors">
+            How Voice MPI works
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+            </svg>
+          </a>
+          ) : (
+          <div class="flex flex-wrap items-center gap-x-8 gap-y-3">
           <a href="/book-demo/" class="inline-flex items-center gap-2 text-teal-light font-semibold hover:text-white transition-colors">
             See MPI in action
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
             </svg>
           </a>
+          {links === 'beside' && (
+          <a href="/mpi/" class="inline-flex items-center gap-2 text-white/70 font-medium hover:text-white transition-colors">
+            How Voice MPI works
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+            </svg>
+          </a>
+          )}
+          </div>
+          )}
         </div>
         <!-- MPI Animation -->
         <div class="flex justify-center animate-scale-in stagger-2">

@@ -1,0 +1,64 @@
+{
+  "title": "/product/ as the hub: choices to make",
+  "pageTitle": "Product hub: design decisions",
+  "description": "Layout choices for the product overview page and its links to the two product pages",
+  "intro": [
+    "Every frame is a real build of the site from a branch, with today's homepage and nav around it. Copy on the hub comes from product facts; the hero text is a draft you can reword.",
+    "Already true: the Product menu links to both pages, and the footer links to both. Missing: the homepage never links to either page, and /product/ still tells the old three-tool story with unsourced stats (12%, 5 to 10%, 30 to 40%, 61 of 100)."
+  ],
+  "groups": [
+    { "group": "The /product/ page",
+      "questions": [
+        { "id": "1", "short": "Hub layout",
+          "title": "What does /product/ look like below the hero?",
+          "situation": "A Fixed Ops Director lands on /product/ from the Product menu or a search. Its job is now to explain TenthGear in one screen and send them to Voice MPI or 3C Story Writer, which hold the full detail. Video moves under Voice MPI, because the video feeds the MPI report. Same hero, DMS strip and Book a Demo band on all three. Shown at 1536 × 730.",
+          "why": "A shows both products side by side in one screen, then how they fit on one RO, and leaves the detail to the two pages. B repeats each product page's content, which competes with them in search. C splits each product into steps, so the two names are easy to miss.",
+          "options": [
+            { "label": "A · Two cards, then the RO flow", "pick": true, "img": "Q1-A.png", "crop": [0, 470, 1536, 1480], "width": 520, "tag": "1536 × 730",
+              "note": "Both products side by side with a photo, three parts each and a link. Then a 5-step strip: one RO from inspection to graded story." },
+            { "label": "B · Two long sections", "img": "Q1-B.png", "crop": [0, 470, 1536, 1700], "width": 520, "tag": "1536 × 730",
+              "note": "Today's layout, cut from three sections to two, each with a customer quote and a button. Longer, and it says much of what the product pages say." },
+            { "label": "C · One RO, step by step", "img": "Q1-C.png", "crop": [0, 470, 1536, 2000], "width": 520, "tag": "1536 × 730",
+              "note": "Five steps with photos, each tagged with the product it belongs to. Tells the workflow story, but the products are only small tags." }
+          ] }
+      ] },
+    { "group": "Homepage",
+      "questions": [
+        { "id": "2", "short": "Homepage links",
+          "title": "How does the homepage link to Voice MPI and 3C Story Writer?",
+          "situation": "The homepage has three product sections (stories, video, MPI). Each ends in a link to Book a Demo, and none links to the product pages. Video links to Voice MPI. Frames show the stories section at 1536 × 730; the other two sections get the same treatment.",
+          "why": "A keeps the demo link every section ends on (one CTA per section) and adds the way to learn more beside it in a quieter white. B drops three demo links from the page. C adds a band that splits the page and repeats the three sections above it.",
+          "options": [
+            { "label": "A · Second link beside the demo link", "pick": true, "img": "Q2-beside.png", "crop": [140, 2385, 1000, 185], "width": 760, "tag": "1536 × 730",
+              "note": "Teal demo link stays first; a white 'How 3C Story Writer works' link sits beside it." },
+            { "label": "B · Replace the demo link", "img": "Q2-replace.png", "crop": [140, 2385, 1000, 185], "width": 760, "tag": "1536 × 730",
+              "note": "Each section ends on the product page link only. The demo button stays in the hero, nav and the band near the end." },
+            { "label": "C · A two-card band after the sections", "img": "Q2-band.png", "crop": [0, 4230, 1536, 420], "width": 760, "tag": "1536 × 730",
+              "note": "Section links stay as they are; one band of two cards follows all three sections." }
+          ] }
+      ] },
+    { "group": "Navbar",
+      "questions": [
+        { "id": "3", "short": "Nav",
+          "title": "Do the two product pages stay in the Product menu or get their own nav links?",
+          "situation": "Today the Product menu opens on hover or tap and lists Overview, Voice MPI and 3C Story Writer. Search engines read the links either way. Shown at 1366 × 650, the narrowest desktop size.",
+          "why": "A already links both pages and keeps the nav short. B adds two words to a full bar and puts names that are still working names in front of every visitor.",
+          "options": [
+            { "label": "A · Keep the Product menu", "pick": true, "img": "Q3-dropdown.png", "crop": [0, 0, 1366, 280], "width": 760, "tag": "1366 × 650",
+              "note": "One hover or tap to reach either page. Menu shown open." },
+            { "label": "B · Both pages as top-level links", "img": "Q3-top.png", "crop": [0, 0, 1366, 280], "width": 760, "tag": "1366 × 650",
+              "note": "Product, Voice MPI and 3C Story Writer side by side. Fits at 1366, no room left for another item." }
+          ] }
+      ] },
+    { "group": "My pick for 1 at the other screen sizes (for reference, nothing to answer)", "applied": true,
+      "questions": [
+        { "id": "1A", "short": "1 A sizes", "title": "1 A at 1920 × 911, 1366 × 650 and on a phone",
+          "situation": "Same page, cards and strip, at the other customer screen sizes. On a phone the cards and the five steps stack.",
+          "options": [
+            { "label": "1920 × 911", "img": "Q1-A-1920.png", "crop": [0, 470, 1920, 1480], "width": 420 },
+            { "label": "1366 × 650", "img": "Q1-A-1366.png", "crop": [0, 470, 1366, 1480], "width": 380 },
+            { "label": "Phone", "img": "Q1-A-phone.png", "crop": [0, 0, 780, 7400], "width": 200 }
+          ] }
+      ] }
+  ]
+}
