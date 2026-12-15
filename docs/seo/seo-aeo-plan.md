@@ -48,7 +48,7 @@ Each project ships as its own PR (or PRs) and gets checked off here.
 ### P2. AI answer and indexing groundwork
 
 - [x] Bing Webmaster Tools: verify the site, submit the sitemap (ChatGPT search runs on Bing's index). Done 2026-12-15: tenthgear.ai imported from Search Console (dave@tenthgear.ai, Bing has view-only GSC access), `sitemap-index.xml` submitted, 10 key pages sent through URL Submission.
-- [ ] IndexNow on deploy, so Bing and others hear about new pages immediately.
+- [x] IndexNow on deploy, so Bing and others hear about new pages immediately. Done 2026-12-15: local build plugin `plugins/indexnow/` diffs each production build against the live `/indexnow-manifest.json` and pings api.indexnow.org with new, changed and removed URLs after the deploy goes live (previews never ping). Key file `/622cbb069e4d8be799f6c03d820fcb3e.txt`. The first production deploy sends all pages once. Results show in the Netlify deploy log (`indexnow:` lines) and in Bing Webmaster Tools > IndexNow.
 - [x] `llms.txt` with the category sentences and links to the best guides (2026-11-11, `public/llms.txt`). Add the two pillar pages when P1 ships; add each new guide when it publishes. Its product facts come from `shared/product-facts.md`, so update it when those change.
 - [ ] Organization schema check (done 2026-10-07: alternateName, legalName) plus SoftwareApplication on the pillar pages from P1.
 - [ ] **AEO baseline:** about 25 buyer questions run through ChatGPT, Perplexity and Gemini; log who gets named and cited in `docs/seo/aeo-tracker.md`. Repeat monthly.

@@ -9,7 +9,7 @@
     "preview": "astro preview",
     "newsletter:sync": "node --env-file=.env scripts/newsletter.mjs sync",
     "newsletter:announce": "node --env-file=.env scripts/newsletter.mjs announce",
-    "test": "tsx --test netlify/lib/story-check/__tests__/*.test.ts"
+    "test": "tsx --test netlify/lib/story-check/__tests__/*.test.ts plugins/indexnow/__tests__/*.test.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.137.0",

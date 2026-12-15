@@ -6,6 +6,11 @@
   # Astro 7 requires Node >= 22.12. Node 20 fails the build immediately.
   NODE_VERSION = "22"
 
+# IndexNow on deploy: production deploys tell Bing and other engines which pages
+# are new, changed or removed. Previews never ping. See plugins/indexnow/index.js.
+[[plugins]]
+  package = "/plugins/indexnow"
+
 # Hashed Astro build assets — safe to cache forever
 [[headers]]
   for = "/_astro/*"
