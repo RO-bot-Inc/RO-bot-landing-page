@@ -56,4 +56,4 @@ See [The Cheapest Revenue in Your Store Is Sitting in Declined Work](/blog/recov
 
 ## Better scripts start in the bay
 
-Advisors sell what technicians document. When inspections include clear findings, measurements, and a short video, the advisor's call is mostly explaining. TenthGear's [AI-guided video inspections](/product/#video) use an on-screen teleprompter so technicians show and say the right things every time, and the free [MPI Video guide](/blog/mpi-video-guide/) covers what to film. [Book a demo](/book-demo/) to see it.
+Advisors sell what technicians document. When inspections include clear findings, measurements, and a short video, the advisor's call is mostly explaining. TenthGear's [AI-guided video inspections](/mpi/#how) use an on-screen teleprompter so technicians show and say the right things every time, and the free [MPI Video guide](/blog/mpi-video-guide/) covers what to film. [Book a demo](/book-demo/) to see it.

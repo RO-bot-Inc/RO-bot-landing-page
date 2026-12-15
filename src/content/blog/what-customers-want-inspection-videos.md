@@ -66,7 +66,7 @@ This is where the process usually breaks down. You train the team on video best 
 
 ## How AI-Guided Video Inspections Change the Math
 
-TenthGear's [AI-guided video inspection tool](/product#video) puts an on-screen teleprompter directly in the tech's recording view. Instead of guessing what to say or trying to remember a five-step framework while lying on a creeper, the tech sees prompts in real time: show the problem, explain what it is, compare to good condition, explain the consequence, state your recommendation.
+TenthGear's [AI-guided video inspection tool](/mpi/#how) puts an on-screen teleprompter directly in the tech's recording view. Instead of guessing what to say or trying to remember a five-step framework while lying on a creeper, the tech sees prompts in real time: show the problem, explain what it is, compare to good condition, explain the consequence, state your recommendation.
 
 ![TenthGear recording view with teleprompter prompts for brake caliper inspection](/blog-assets/5-what-customers-want-inspection-videos/recording-view.png)
 

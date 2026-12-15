@@ -13,7 +13,6 @@ interface Props {
   canonicalPath?: string;
   schemaJson?: object | object[];
   preloadImage?: string;
-  navVariant?: 'dropdown' | 'top';
 }
 
 const {
@@ -24,7 +23,6 @@ const {
   canonicalPath,
   schemaJson,
   preloadImage,
-  navVariant,
 } = Astro.props;
 
 const siteUrl = 'https://tenthgear.ai';
@@ -100,7 +98,7 @@ const schemaScripts = schemaJson
   height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
 
-  <Navbar variant={navVariant} />
+  <Navbar />
   <main>
     <slot />
   </main>
