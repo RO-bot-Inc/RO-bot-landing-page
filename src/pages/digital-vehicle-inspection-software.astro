@@ -141,12 +141,6 @@ const videoSchema = {
       <div class="mt-8"><a href="/book-demo/" class="inline-block bg-teal hover:bg-teal-dark text-white font-bold px-6 py-3.5 rounded-lg transition-colors">Book a Demo</a></div>
       <p class="text-muted text-lg md:text-[19px] leading-relaxed max-w-[60ch] mx-auto mt-10">Most dealership software was built for a different decade. It's slow, it's clunky, and adding AI on top doesn't change what's underneath.</p>
       <p class="text-muted text-lg md:text-[19px] leading-relaxed max-w-[60ch] mx-auto mt-4">TenthGear is different. We built it from the ground up for dealership service departments, with AI throughout, not bolted on. Your team works faster and more consistently, and your customers get a far better experience.</p>
-      <details class="dvi-transcript max-w-[960px] mx-auto mt-10 text-left">
-        <summary class="list-none cursor-pointer inline-flex items-center gap-2 font-semibold text-white/90 hover:text-white">Video transcript</summary>
-        <div class="mt-4 space-y-4 text-muted text-base leading-relaxed">
-          {transcript.map((t) => <p>{t}</p>)}
-        </div>
-      </details>
     </div>
   </header>
 
@@ -253,6 +247,12 @@ const videoSchema = {
           </details>
         ))}
       </div>
+      <details class="dvi-transcript mt-12">
+        <summary class="list-none cursor-pointer inline-flex items-center gap-2 font-bold text-lg text-navy">Video transcript</summary>
+        <div class="mt-4 space-y-4 text-gray-600 leading-relaxed">
+          {transcript.map((t) => <p>{t}</p>)}
+        </div>
+      </details>
     </div>
   </section>
 </BaseLayout>
