@@ -74,6 +74,18 @@ The teleprompter adapts to the specific concern the tech is recording. A brake v
 
 The result is a video that covers every element customers need to make a decision. Every time. Not just when your best communicator happens to be on that RO.
 
+<a href="/digital-vehicle-inspection-software/" class="not-prose group my-8 flex flex-col overflow-hidden rounded-xl border border-gray-200 bg-surface transition-colors hover:border-teal sm:flex-row sm:items-center">
+  <span class="relative block shrink-0 sm:w-72">
+    <img src="/dvi/poster-640.jpg" alt="" width="640" height="360" loading="lazy" class="block aspect-video w-full object-cover" />
+    <span class="absolute inset-0 flex items-center justify-center" aria-hidden="true"><span class="flex h-14 w-14 items-center justify-center rounded-full bg-black/70 text-white"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></span>
+  </span>
+  <span class="block p-5 sm:px-6">
+    <span class="block text-lg font-bold text-navy">This Is TenthGear</span>
+    <span class="mt-1 block text-base text-gray-700">See it work, from the test drive to customer approval.</span>
+    <span class="mt-3 block font-semibold text-teal group-hover:text-teal-dark">Watch the video (2:24)</span>
+  </span>
+</a>
+
 This is the "Sell More Work" piece of the [TenthGear value framework](/blog/roi-digital-repair). Finding work matters. Getting paid for work matters. But if the customer declines the work because the video did not communicate the problem clearly, none of that matters. Better videos are the bridge between discovered work and approved work.
 
 ## The Bottom Line for Service Managers

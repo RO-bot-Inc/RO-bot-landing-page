@@ -1,0 +1,202 @@
+1
+00:00:01,600 --> 00:00:04,640
+Most dealership software was
+built for a different decade.
+
+2
+00:00:05,480 --> 00:00:07,940
+It's creaky, it's clumsy, it's slow.
+
+3
+00:00:08,900 --> 00:00:11,000
+Sure, they bolted on some new AI stuff,
+
+4
+00:00:11,000 --> 00:00:13,760
+but it's the same old foundation
+with a new coat of paint.
+
+5
+00:00:14,440 --> 00:00:17,860
+We decided that the same old, same
+old isn't good enough anymore.
+
+6
+00:00:19,560 --> 00:00:21,960
+TenthGear is a new breed
+of service lane software.
+
+7
+00:00:22,600 --> 00:00:24,680
+It's modern, fast, and flexible.
+
+8
+00:00:25,780 --> 00:00:28,900
+It's built from the ground up to support
+the way your team wants to work.
+
+9
+00:00:28,900 --> 00:00:32,540
+AI is woven throughout, not bolted on.
+
+10
+00:00:32,940 --> 00:00:35,580
+TenthGear delivers speed and
+consistency for your team
+
+11
+00:00:36,100 --> 00:00:39,060
+and a wildly better experience
+for your customers.
+
+12
+00:00:39,580 --> 00:00:41,360
+It starts on the test drive.
+
+13
+00:00:41,360 --> 00:00:44,280
+The tech just talks and
+TenthGear takes notes.
+
+14
+00:00:44,700 --> 00:00:46,500
+Back in the bay, a few more voice notes,
+
+15
+00:00:46,500 --> 00:00:49,360
+maybe a photo of a bulletin
+or a wiring diagram.
+
+16
+00:00:50,400 --> 00:00:54,320
+TenthGear reviews everything and
+writes a spot-on cause and correction.
+
+17
+00:00:54,320 --> 00:00:56,420
+Our AI is built specifically
+for automotive.
+
+18
+00:00:56,420 --> 00:00:59,260
+It doesn't hallucinate or invent facts.
+
+19
+00:01:00,300 --> 00:01:02,160
+We grade every story in real time.
+
+20
+00:01:02,180 --> 00:01:04,600
+Weak points get flagged so
+the tech can add more details
+
+21
+00:01:04,600 --> 00:01:07,680
+before it goes out to the customer
+or onto a warranty claim.
+
+22
+00:01:08,480 --> 00:01:10,240
+We all know that technicians
+didn't get into this
+
+23
+00:01:10,240 --> 00:01:12,880
+business to be movie directors
+or on-screen talent.
+
+24
+00:01:12,880 --> 00:01:16,120
+What if we could make it easier for
+them to shoot a great video every time?
+
+25
+00:01:17,080 --> 00:01:20,320
+TenthGear maps out a video
+plan based on the RO details.
+
+26
+00:01:21,340 --> 00:01:24,160
+Techs knock it out one shot
+at a time with a teleprompter
+
+27
+00:01:24,160 --> 00:01:26,940
+to guide them on what to
+show and what to say.
+
+28
+00:01:28,160 --> 00:01:30,560
+And get this, new findings
+noted in the video
+
+29
+00:01:30,560 --> 00:01:33,320
+get pulled directly into the MPI report.
+
+30
+00:01:34,060 --> 00:01:38,100
+The reds and yellows flow straight to
+the advisor as new recommended work.
+
+31
+00:01:38,860 --> 00:01:41,900
+The advisor sees exactly
+what the customer will see.
+
+32
+00:01:41,900 --> 00:01:44,960
+They can curate photos and tweak
+explanations as necessary.
+
+33
+00:01:45,440 --> 00:01:48,740
+Your customer gets a gorgeous branded
+experience right on their phone.
+
+34
+00:01:48,860 --> 00:01:52,680
+They swipe through recommended work,
+mark approvals, and ask questions.
+
+35
+00:01:53,820 --> 00:01:57,860
+This is the type of digital experience
+your customers have come to expect.
+
+36
+00:01:58,980 --> 00:02:00,560
+Managers get modern responsive dashboards
+
+37
+00:02:00,560 --> 00:02:02,880
+that help you stay
+focused on what matters.
+
+38
+00:02:03,700 --> 00:02:07,020
+You can keep track of productivity,
+time saved, and estimate quality,
+
+39
+00:02:07,020 --> 00:02:09,440
+both at the store level
+and for each team member.
+
+40
+00:02:10,280 --> 00:02:13,120
+TenthGear shops see higher
+customer experience scores,
+
+41
+00:02:13,300 --> 00:02:14,700
+higher revenue per RO,
+
+42
+00:02:14,700 --> 00:02:17,660
+better tech productivity, and
+smoother warranty claims.
+
+43
+00:02:18,420 --> 00:02:21,080
+See for yourself at tenthgear.ai.

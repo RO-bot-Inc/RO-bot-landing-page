@@ -131,6 +131,18 @@ With TenthGear, the video builds the [MPI report](/product/). The shot list come
 
 The customer gets a video with named chapters they can jump between, with English and Spanish captions. The tech gets an inspection that is already filled out. That is how the video stops being a second job and starts [closing the gap between work found and work sold](/blog/mpi-completion-rate-revenue/).
 
+<a href="/digital-vehicle-inspection-software/" class="not-prose group my-8 flex flex-col overflow-hidden rounded-xl border border-gray-200 bg-surface transition-colors hover:border-teal sm:flex-row sm:items-center">
+  <span class="relative block shrink-0 sm:w-72">
+    <img src="/dvi/poster-640.jpg" alt="" width="640" height="360" loading="lazy" class="block aspect-video w-full object-cover" />
+    <span class="absolute inset-0 flex items-center justify-center" aria-hidden="true"><span class="flex h-14 w-14 items-center justify-center rounded-full bg-black/70 text-white"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></span>
+  </span>
+  <span class="block p-5 sm:px-6">
+    <span class="block text-lg font-bold text-navy">This Is TenthGear</span>
+    <span class="mt-1 block text-base text-gray-700">See it work, from the test drive to customer approval.</span>
+    <span class="mt-3 block font-semibold text-teal group-hover:text-teal-dark">Watch the video (2:24)</span>
+  </span>
+</a>
+
 ## Start with one week of videos
 
 Pull last week's MPI videos for three techs. Time them, check them against the shot list above, and compare their approval rates. You will see the pattern fast, and you will know which tech to have walk the rest of the team through it.
