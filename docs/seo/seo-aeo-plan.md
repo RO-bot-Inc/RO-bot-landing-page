@@ -67,10 +67,10 @@ All link to `/mpi/`. Roughly one a week, alternating with P4.
 ### P4. 3C stories and warranty content cluster
 
 All link to `/3c-story-writer/` (warranty rate pieces link to the labor rate post).
-- [ ] **Concern, cause, correction: how to write a 3C story,** with examples by repair type. Targets "concern cause correction," "complaint cause correction," "3cs automotive."
+- [x] **Concern, cause, correction: how to write a 3C story,** (shipped 2026-11-20, #210, as `/blog/what-are-the-3cs-on-a-repair-order/` plus `/blog/how-to-write-a-warranty-story-examples/`) with examples by repair type. Targets "concern cause correction," "complaint cause correction," "3cs automotive."
 - [ ] **3C example library:** anonymized real stories, before and after, with grades. Our strongest proof asset; needs Dave's OK on which customer data can be used.
-- [ ] **Warranty chargebacks: why they happen and how documentation prevents them.** Refresh `reduce-warranty-claim-denials` (position 26) into this cluster.
-- [ ] **Labor rate cluster follow-ups** (existing traction): a "labor rate submission" section or page (position 8 to 10 today); a warranty parts markup increase page (position 48 today).
+- [x] **Warranty chargebacks: why they happen and how documentation prevents them.** Refresh `reduce-warranty-claim-denials` (position 26) into this cluster. (Post shipped 2026-11-20, #210, `/blog/warranty-chargebacks/`; denials post linked to chargebacks, 3Cs, story examples and the audit playbook 2026-12-15.)
+- [x] **Labor rate cluster follow-ups** (existing traction; submission section and checklist in `/blog/warranty-labor-rate-reimbursement/`, parts markup page shipped 2026-11-09 as `/blog/warranty-parts-markup-increase/`): a "labor rate submission" section or page (position 8 to 10 today); a warranty parts markup increase page (position 48 today).
 - [ ] **Automaker-specific story guides** (Ford, GM, Stellantis, Toyota, Honda, Hyundai/Kia), one at a time, each verified against primary sources like the state lookup.
 
 ### P5. Free tools (link magnets)

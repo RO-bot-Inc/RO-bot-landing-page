@@ -32,7 +32,7 @@ The customer said "it makes a noise." That is what the advisor wrote. That is wh
 "Replaced part per TSB" might seem sufficient, but the OEM wants to know what was actually done. Was the old part inspected? What did the tech find when they removed it? Does the repair match the diagnostic conclusion?
 
 **4. No connection between the three.**
-This is the big one. Even if all three sections have content, the story falls apart if the complaint does not logically lead to the cause, and the cause does not logically lead to the correction. OEM reviewers are trained to look for that thread. When it is missing, they flag the claim.
+This is the big one. Even if all three sections have content, the story falls apart if the complaint does not logically lead to the cause, and the cause does not logically lead to the correction. OEM reviewers are trained to look for that thread. When it is missing, they flag the claim. Here is [what warranty auditors look for](/blog/warranty-audit-playbook/) when they pull your ROs.
 
 If you have been in Fixed Ops long enough, none of this is news. The question is: why does it keep happening?
 
@@ -60,7 +60,7 @@ Before we talk about fixing the process, it helps to understand what OEMs actual
 
 **A clear thread connecting all three.** The complaint led to the inspection. The inspection revealed the cause. The cause dictated the correction. It reads like a story because it is one.
 
-When you lay it out like that, it is obvious why short, vague stories get denied. They skip the connective tissue that makes a claim make sense.
+When you lay it out like that, it is obvious why short, vague stories get denied. They skip the connective tissue that makes a claim make sense. For the basics, see [the 3Cs explained](/blog/what-are-the-3cs-on-a-repair-order/); for real stories by repair type, see [20 warranty story examples](/blog/how-to-write-a-warranty-story-examples/).
 
 ## Voice-First Documentation Changes the Equation
 
@@ -83,7 +83,7 @@ You can see how shops are putting this into practice in our [beta feedback round
 
 ## The Math on Getting This Right
 
-Consider a dealership doing $150,000 a month in warranty work. At a 12% denial rate, that is $18,000 a month in denied claims. Even if half of those eventually get recovered through rework and resubmission (which is generous), that is $9,000 a month in lost revenue. Plus the advisor and admin hours spent chasing those denials instead of writing new ROs.
+Consider a dealership doing $150,000 a month in warranty work. At a 12% denial rate, that is $18,000 a month in denied claims. Even if half of those eventually get recovered through rework and resubmission (which is generous), that is $9,000 a month in lost revenue. Plus the advisor and admin hours spent chasing those denials instead of writing new ROs. And a paid claim is not safe yet: weak stories also drive [warranty chargebacks](/blog/warranty-chargebacks/), when the OEM takes the money back months later at audit.
 
 Now consider what happens if you cut your first-submission failure rate in half. Not by hiring a warranty admin. Not by running another training session that everyone forgets in two weeks. Just by capturing the information your techs already have in a format that OEMs accept.
 
