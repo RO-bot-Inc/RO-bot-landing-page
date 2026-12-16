@@ -1,21 +1,23 @@
 // AEO baseline runner (docs/seo/aeo-tracker.md). Logged out, one fresh browser context per question,
 // so answers are not personalized. Stops on any human check; never solve one.
-// usage (from the website repo root): node scripts/aeo/run.mjs <chatgpt|gemini|perplexity> [from] [to]
+// usage (from the website repo root): [AEO_HEADLESS=1] node scripts/aeo/run.mjs <chatgpt|gemini|perplexity> [from] [to]
 // writes docs/seo/aeo-raw/<YYYY-MM>/<tool>-<n>.json; playwright comes from the app repo.
-import { chromium } from '/Users/davidsonders/ro-bot/app/node_modules/playwright/index.mjs';
 import fs from 'node:fs';
+// playwright: the app repo's copy on Dave's Mac, else a local install (cloud: npm i --no-save playwright && npx playwright install --with-deps chromium)
+const APP_PW = '/Users/davidsonders/ro-bot/app/node_modules/playwright/index.mjs';
+const { chromium } = await import(fs.existsSync(APP_PW) ? APP_PW : 'playwright');
 const HERE = new URL('.', import.meta.url).pathname;
 const OUT = `docs/seo/aeo-raw/${new Date().toISOString().slice(0, 7)}`; fs.mkdirSync(OUT, { recursive: true });
 const [tool, from = 1, to = 27] = process.argv.slice(2);
 const URLS = { chatgpt: 'https://chatgpt.com/', perplexity: 'https://www.perplexity.ai/', gemini: 'https://gemini.google.com/app' };
 const qs = fs.readFileSync(HERE + 'questions.txt', 'utf8').trim().split('\n').map(l => l.split('|')).filter(([n]) => +n >= +from && +n <= +to);
-const b = await chromium.launch({ headless: false });
+const b = await chromium.launch({ headless: process.env.AEO_HEADLESS === '1' }); // AEO_HEADLESS=1 where there is no screen
 for (const [n, q] of qs) {
   const ctx = await b.newContext({ viewport: { width: 1366, height: 900 } });
   const p = await ctx.newPage();
   try {
     await p.goto(URLS[tool], { timeout: 90000, waitUntil: 'domcontentloaded' }); await p.waitForTimeout(4000);
-    const before = (await p.innerText('body')).length;
+    if (/verify you are human|captcha|unusual activity|are you a robot|challenges\.cloudflare\.com|cf-turnstile|just a moment/i.test(await p.innerText('body') + await p.content() + await p.title())) { console.log(tool, n, 'CHALLENGE on load'); await p.screenshot({ path: `${OUT}/${tool}-${n}-challenge.png` }); break; }
     const box = p.locator('[contenteditable="true"], textarea').filter({ visible: true }).first();
     await box.click(); await p.keyboard.type(q, { delay: 5 }); await p.waitForTimeout(500); await p.keyboard.press('Enter');
     await p.waitForTimeout(10000);
