@@ -1,0 +1,110 @@
+{
+ "1": {
+  "tenthgear": "varies: cited in run 1 (/blog/best-digital-vehicle-inspection-software/), named in run 2, neither in runs 3-4",
+  "others": "Xtime"
+ },
+ "2": {
+  "tenthgear": "cited (/blog/best-digital-vehicle-inspection-software/)",
+  "others": "Xtime, Dealer-FX, myKaarma, Kimoby, TruVideo, Dealerlogix, AutoVitals, AutoPoint, Affinitiv, CDK, Tekion"
+ },
+ "3": {
+  "tenthgear": "-",
+  "others": "(none)"
+ },
+ "4": {
+  "tenthgear": "-",
+  "others": "Xtime"
+ },
+ "5": {
+  "tenthgear": "-",
+  "others": "Kimoby, Tekion"
+ },
+ "6": {
+  "tenthgear": "-",
+  "others": "Tekmetric, Mitchell 1, Bolt On"
+ },
+ "7": {
+  "tenthgear": "-",
+  "others": "Affinitiv, Numa"
+ },
+ "8": {
+  "tenthgear": "named + cited (/blog/best-digital-vehicle-inspection-software/)",
+  "others": "Xtime, Dealer-FX, myKaarma, Kimoby, TruVideo, AutoVitals, Affinitiv, CDK, Reynolds, Dealertrack, Tekion"
+ },
+ "9": {
+  "tenthgear": "cited (/blog/what-are-the-3cs-on-a-repair-order/)",
+  "others": "WarrantyWriter"
+ },
+ "10": {
+  "tenthgear": "-",
+  "others": "Tekmetric, Shopmonkey, Mitchell 1, WarrantyWriter"
+ },
+ "11": {
+  "tenthgear": "named + cited (/3c-story-writer/)",
+  "others": "Xtime, WarrantyWriter, Flyntlok"
+ },
+ "12": {
+  "tenthgear": "cited (/blog/reduce-warranty-claim-denials/)",
+  "others": "(none)"
+ },
+ "13": {
+  "tenthgear": "cited (/blog/warranty-chargebacks/)",
+  "others": "(none)"
+ },
+ "14": {
+  "tenthgear": "-",
+  "others": "(none)"
+ },
+ "15": {
+  "tenthgear": "-",
+  "others": "(none)"
+ },
+ "16": {
+  "tenthgear": "-",
+  "others": "Flyntlok"
+ },
+ "17": {
+  "tenthgear": "-",
+  "others": "(none)"
+ },
+ "18": {
+  "tenthgear": "-",
+  "others": "myKaarma, CDK, Reynolds, Dealertrack, Tekion, Podium, Numa, Impel"
+ },
+ "19": {
+  "tenthgear": "named + cited (tenthgear.ai/)",
+  "others": "Impel, Onramp"
+ },
+ "20": {
+  "tenthgear": "-",
+  "others": "(none)"
+ },
+ "21": {
+  "tenthgear": "-",
+  "others": "Numa"
+ },
+ "22": {
+  "tenthgear": "-",
+  "others": "Xtime, Dealer-FX, myKaarma, Kimoby, CDK, Reynolds, Dealertrack, Tekion, Podium, Updatepromise"
+ },
+ "23": {
+  "tenthgear": "-",
+  "others": "Xtime, myKaarma, AutoPoint, Affinitiv, CDK, Tekmetric"
+ },
+ "24": {
+  "tenthgear": "-",
+  "others": "Tekmetric, Shopmonkey"
+ },
+ "25": {
+  "tenthgear": "named + cited (/, /mpi/, /product/)",
+  "others": "Xtime, myKaarma, TruVideo, CDK"
+ },
+ "26": {
+  "tenthgear": "named + cited (/tenthgear-vs-pencilwrench/, /product/, /pricing/ and others)",
+  "others": "CDK, Reynolds, Dealertrack, Tekion, PencilWrench"
+ },
+ "27": {
+  "tenthgear": "named + cited (/3c-story-writer/, /tenthgear-vs-pencilwrench/)",
+  "others": "Tekmetric, Shopmonkey, PencilWrench, ProScribe, WarrantyWriter, Bayworks, Armatus, Flyntlok"
+ }
+}
