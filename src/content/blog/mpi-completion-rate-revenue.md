@@ -57,7 +57,7 @@ The problem is not that your techs are lazy. The problem is that every MPI tool 
 
 Tablet-based inspection forms were an improvement over paper checklists, but they still interrupt the workflow. A tech cannot hold a flashlight in one hand, point at a worn brake pad, and tap a tablet with the other. So they wait. They batch their findings. They try to remember what they saw 20 minutes ago. And details get lost.
 
-This is the same [interface problem that plagues every screen-based tool](/blog/voice-technology-service-bay) in the service bay. Techs work with their hands. Any tool that requires them to stop using their hands is fighting against the fundamental nature of the job.
+This is the same [interface problem that plagues every screen-based tool](/blog/voice-technology-service-bay) in the service bay. Techs work with their hands. Any tool that requires them to stop using their hands is fighting against the fundamental nature of the job. Here is [what a DVI should do](/digital-vehicle-inspection-software/) at a dealership.
 
 ## Voice-First MPI Changes the Equation
 
@@ -73,7 +73,7 @@ This matters for three reasons.
 
 **Completeness.** When capturing a finding takes two seconds of speech instead of 30 seconds of tapping, techs capture more. The marginal cost of documenting one more item drops to nearly zero. Items that would have been skipped on a tablet get called out by voice because it takes almost no effort.
 
-**Quality.** Voice captures detail that checkboxes cannot. Instead of "brakes: yellow," you get a tech describing exactly what they see, with measurements, context, and professional judgment. That gives your advisors real information to present to the customer and real documentation for your records.
+**Quality.** Voice captures detail that checkboxes cannot. Instead of "brakes: yellow," you get a tech describing exactly what they see, with measurements, context, and professional judgment. That gives your advisors real information to present to the customer and real documentation for your records. The same goes for an inspection video: what the tech says on camera fills in the report, and the customer sees the worn part for themselves. The [MPI video guide](/blog/mpi-video-guide/) covers what to say and show.
 
 The shops that have moved to voice-first inspections are seeing completion rates climb 20 to 30 points within the first month. Not because they hired better techs or added inspection bonuses. Because they removed the friction that was preventing good techs from doing thorough inspections in the first place.
 

@@ -61,8 +61,8 @@ All link to `/mpi/`. Roughly one a week, alternating with P4.
 - [x] **Multi point inspection checklist for dealerships** (shipped 2026-10-23, #153, `/blog/multi-point-inspection-checklist/`), with a printable version. Targets "multi point inspection checklist" (100 to 1K) and "mpi checklist."
 - [x] **MPI video guide** (shipped 2026-10-15, #148, `/blog/mpi-video-guide/`): what to say and show, shot list, customer approval angle. Targets "mpi video" (100 to 1K), "vehicle inspection video." Builds on the existing inspection-video post.
 - [x] **Digital vehicle inspection for dealerships:** (shipped 2026-12-10 as `/digital-vehicle-inspection-software/`, #229) what a DVI should do, how dealership needs differ from independent shops. Targets "digital vehicle inspection," "DVI software."
-- [ ] **What is a multi point inspection** (definition page for the 1K to 10K head term and for AI answers).
-- [ ] Refresh `mpi-completion-rate-revenue` to link into the cluster.
+- [x] **What is a multi point inspection** (shipped 2026-12-05, #216, `/blog/what-is-a-multi-point-inspection/`; definition page for the 1K to 10K head term and for AI answers).
+- [x] Refresh `mpi-completion-rate-revenue` to link into the cluster (2026-12-15: now links to `/mpi/`, the checklist, the definition page, the MPI video guide and the DVI page).
 
 ### P4. 3C stories and warranty content cluster
 
