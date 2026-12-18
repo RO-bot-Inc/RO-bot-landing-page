@@ -42,6 +42,7 @@ Each project ships as its own PR (or PRs) and gets checked off here.
 - [x] **`/product/` becomes the hub** (2026-12-15). Rulings from the design decisions page (Dave 2026-12-15, "1 A, 2 A and C, 3 A"): /product/ is two cards (Voice MPI, 3C Story Writer) then a five-step "One RO, start to finish" strip; video sits under Voice MPI; the old three-section copy and its unsourced stats are gone. Homepage: each product section keeps its demo link with a "How ... works" link beside it, plus a two-card band after the sections. Navbar: both pages stay in the Product menu (renamed "3C Stories" to "3C Story Writer"). Old `/product/#mpi` and `#video` links in blog posts and the footer now go to `/mpi/#how`.
 - [x] SoftwareApplication + FAQPage schema on both pages; add to sitemap; request indexing in Search Console. Done: /mpi/ (#200), /3c-story-writer/ (#244, 13 FAQ answers); both in the sitemap; indexing requested 2026-12-15. Checked live 2026-12-15.
 - **Process:** mockup with naming and layout options → Dave picks → build → ship.
+- **Status 2026-11-16:** `/mpi/` mockup approved on the design board except the step 4 device screen; see `mpi-page-design-brief.md` for locked decisions, assets and open items. 3C page mockup not started.
 - **Dave inputs:** naming pick; product screenshots or short clips; any customer quote or result we can use on each page.
 - **Done when:** both pages live, indexed, linked from nav, home and /product/.
 
