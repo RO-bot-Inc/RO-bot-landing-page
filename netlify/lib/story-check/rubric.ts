@@ -4,7 +4,9 @@
 // never log it.
 //
 // Source: app/server/services/grading-rubrics.ts, the warrantyPrompt block,
-// copied 2026-11-11 at app commit 898677441. To re-sync after the app changes:
+// copied 2026-12-19 at app commit baf603ca6 (after app PR #3200:
+// the prompt dropped the DTC-clearing and test-drive-mileage checks, which
+// ./warranty-suggestion-rules.ts decides in code). To re-sync after the app changes:
 //   sed -n '/^const warrantyPrompt/,/^};/p' ../app/server/services/grading-rubrics.ts
 // and paste it over the block below (keep the `export`).
 
@@ -98,15 +100,14 @@ DTC PATTERNS TO RECOGNIZE:
 - Also recognize: "no DTCs", "no codes", "no faults", "no diagnostic codes", "scan revealed no"
 
 1. DTCs/scan tool codes: Search CAUSE for DTC patterns above. If NO codes found AND no "no DTCs/codes" statement, suggest: "Consider adding DTCs to Cause, or stating 'no DTCs present' if none were found."
-2. DTC resolution: If DTCs ARE found in CAUSE (P, B, C, or U codes), check if CORRECTION mentions clearing (look for: "cleared", "erased", "reset codes", "codes resolved"). If not, suggest: "Since DTCs were found, consider adding to Correction: 'Cleared DTCs and performed scan to confirm codes resolved.'"
-3. Test drive mileage: If "test drive" or "road test" is mentioned in CAUSE or CORRECTION, search ALL fields (COMPLAINT, CAUSE, and CORRECTION) for a number of miles (e.g., "12 miles", "8 miles", "mileage went from X to Y"). If miles/mileage is found ANYWHERE, do NOT suggest. Only suggest if NO mileage number appears in any field: "Test drive mentioned - consider adding number of miles driven."
-4. Before/after readings: If CAUSE contains measurements or readings (voltages, pressures, thicknesses, temperatures, alignment angles, resistance values, or similar numeric test results) AND a repair was performed in CORRECTION, check if CORRECTION includes post-repair measurements. If not, suggest: "Pre-repair measurements found in Cause — consider adding after-repair readings to Correction to document the resolved condition."
-5. Assembly-level failures: If CAUSE mentions replacing or failure of a major assembly (engine, transmission, transfer case, differential, CVT) but does not identify which internal sub-component caused the failure, suggest: "Assembly-level failure documented — consider identifying the specific sub-component that caused the failure (e.g., cylinder head, torque converter, valve body)."
-6. Standalone documentation: If CAUSE or CORRECTION contains phrases like "see printout", "see attached", "see paperwork", "see document", "see report", "see results", "refer to attached", "refer to document", or "per attached results" without also summarizing the findings inline, suggest: "Documentation should stand alone — summarize the key findings or results inline rather than only referencing an attachment."
+2. Test drive where the job calls for one: if the concern is something felt or heard while driving (a noise, clunk, vibration, pull, shift, brake or drivability concern, a misfire) and neither CAUSE nor CORRECTION records a test drive or road test, suggest one under finalVerification, e.g. "Road test to confirm the noise is gone, and state the result." Never ask for the number of miles. Never suggest a test drive for a job that does not involve driving (lights, locks, windows, wipers, leaks, A/C, a fob).
+3. Before/after readings: If CAUSE contains measurements or readings (voltages, pressures, thicknesses, temperatures, alignment angles, resistance values, or similar numeric test results) AND a repair was performed in CORRECTION, check if CORRECTION includes post-repair measurements. If not, suggest: "Pre-repair measurements found in Cause — consider adding after-repair readings to Correction to document the resolved condition."
+4. Assembly-level failures: If CAUSE mentions replacing or failure of a major assembly (engine, transmission, transfer case, differential, CVT) but does not identify which internal sub-component caused the failure, suggest: "Assembly-level failure documented — consider identifying the specific sub-component that caused the failure (e.g., cylinder head, torque converter, valve body)."
+5. Standalone documentation: If CAUSE or CORRECTION contains phrases like "see printout", "see attached", "see paperwork", "see document", "see report", "see results", "refer to attached", "refer to document", or "per attached results" without also summarizing the findings inline, suggest: "Documentation should stand alone — summarize the key findings or results inline rather than only referencing an attachment."
 
 Return JSON with:
 - elements: object with 7 keys (customerComplaint, complaintVerification, diagnosticApproach, componentIdentification, failureMode, repairAction, finalVerification). For customerComplaint, always use {grade: "ungraded", excerpt: null}. For all other 6 elements, use {grade: "A"|"B"|"C"|"D"|"F"|"missing"|"not_applicable", excerpt: "EXACT verbatim text copy-pasted from CAUSE or CORRECTION. Use null if grade is 'missing', 'not_applicable', or if no good verbatim quote exists. The excerpt MUST be a character-for-character substring that appears in CAUSE or CORRECTION."}
-- suggestions: array of objects, each with {element: "complaintVerification"|"diagnosticApproach"|"componentIdentification"|"failureMode"|"repairAction"|"finalVerification"|"general", text: "the improvement suggestion"}. Do NOT include suggestions for customerComplaint or not_applicable elements. Use "general" for DTC/mileage suggestions from ADDITIONAL CHECKS. For grade-based suggestions, use the element key that suggestion applies to.`,
+- suggestions: array of objects, each with {element: "complaintVerification"|"diagnosticApproach"|"componentIdentification"|"failureMode"|"repairAction"|"finalVerification"|"general", text: "the improvement suggestion"}. Do NOT include suggestions for customerComplaint or not_applicable elements. Use "general" for the DTC suggestion from ADDITIONAL CHECKS. For grade-based suggestions, use the element key that suggestion applies to.`,
 
   fewShotExamples: [
     // FEW-SHOT EXAMPLE 1: Mediocre documentation (typical C grades)
@@ -136,8 +137,7 @@ CORRECTION: Replaced spark plugs. Verified proper operation.`
           { element: "complaintVerification", text: "For a higher grade, add method/conditions: 'Upon starting, confirmed MIL illuminated and engine running rough.'" },
           { element: "componentIdentification", text: "Specify which spark plugs (all 4, cylinders 1 and 2, etc.) and location." },
           { element: "failureMode", text: "Add specific failure details - gap measurement, electrode condition, etc." },
-          { element: "finalVerification", text: "Describe the specific verification - 'Test drove 5 miles, no MIL, engine running smooth.'" },
-          { element: "general", text: "Since DTCs were found, consider adding to Correction: 'Cleared DTCs and performed scan to confirm codes resolved.'" }
+          { element: "finalVerification", text: "Describe the specific verification - 'Road tested, no misfire, no MIL; rescanned with no codes returned.'" }
         ]
       })
     },

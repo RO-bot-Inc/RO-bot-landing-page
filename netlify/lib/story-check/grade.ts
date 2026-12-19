@@ -32,6 +32,18 @@ export interface GraderOutput {
   suggestions?: Array<{ element?: string; text?: string }>;
 }
 
+// The request shape per model family, as the app sends it
+// (app/server/services/vision-model.ts visionParams). GPT-6 models reject
+// `max_tokens` and `temperature` (400), and their reasoning tokens come out of
+// `max_completion_tokens`, the same budget as the answer, so the 1,200-token
+// answer gets headroom on top. A gpt-4 model named in SC_MODEL keeps the old shape.
+const ANSWER_TOKENS = 1200;
+const REASONING_HEADROOM = 6000;
+export function modelParams(model: string) {
+  if (model.startsWith('gpt-4')) return { model, max_tokens: ANSWER_TOKENS };
+  return { model, reasoning_effort: 'low' as const, max_completion_tokens: ANSWER_TOKENS + REASONING_HEADROOM };
+}
+
 export async function gradeLive(cfg: Config, cause: string, correction: string, complaint = ''): Promise<Result> {
   const messages = [
     { role: 'system', content: warrantyPrompt.systemPrompt },
@@ -46,7 +58,7 @@ export async function gradeLive(cfg: Config, cause: string, correction: string, 
     res = await fetch('https://api.openai.com/v1/chat/completions', {
       method: 'POST',
       headers: { authorization: `Bearer ${cfg.openaiKey}`, 'content-type': 'application/json' },
-      body: JSON.stringify({ model: cfg.model, messages, response_format: { type: 'json_object' }, max_tokens: 1200 }),
+      body: JSON.stringify({ ...modelParams(cfg.model), messages, response_format: { type: 'json_object' } }),
       signal: AbortSignal.timeout(cfg.timeoutMs),
     });
   } catch (err) {
