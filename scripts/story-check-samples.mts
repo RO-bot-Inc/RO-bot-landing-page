@@ -1,7 +1,7 @@
 // Regenerates the recorded sample results in src/scripts/story-check/shared.ts
 // (between the GENERATED markers) by running each sample's recorded model
-// output (story-check-samples.raw.json: gpt-4o-mini, live warranty rubric,
-// 2026-11-11) through the same post-model pass live checks use.
+// output (story-check-samples.raw.json: gpt-4o-mini, the warranty rubric as it
+// stood 2026-11-11; live checks moved to gpt-6-luna on 2026-12-19) through the same post-model pass live checks use.
 // Run after the ported app rules change:  npx tsx scripts/story-check-samples.mts
 import { readFileSync, writeFileSync } from 'node:fs';
 import { toResult } from '../netlify/lib/story-check/grade';

@@ -22,7 +22,8 @@ export function config() {
     // Kill switch: SC_ENABLED=false and redeploy stops all grading.
     enabled: env('SC_ENABLED') !== 'false',
     openaiKey,
-    model: env('SC_MODEL') || 'gpt-4o-mini', // same model the app grades with
+    // Same model the app grades with. OpenAI retires gpt-4o-mini on 2027-01-14.
+    model: env('SC_MODEL') || 'gpt-6-luna',
     timeoutMs: num('SC_TIMEOUT_MS', 22_000),
     freePerDay: num('SC_FREE_PER_DAY', 5), // per browser (signed cookie)
     ipCap: num('SC_IP_CAP', 40), // per IP per day; loose, a whole shop can share one IP

@@ -1,14 +1,15 @@
 // Copied word for word from the app: app/server/services/warranty-suggestion-rules.ts
-// at app commit fd4c9be65 (2026-11-12, after app PRs #2764, #2765 and #2770). The app file is
+// at app commit baf603ca6 (2026-12-19, after app PR #3200). The app file is
 // the source of truth. To re-sync after the app changes:
 //   git -C ../app show origin/main:server/services/warranty-suggestion-rules.ts
 // and paste it below this header.
 
 /**
- * Deterministic text rules behind the warranty grader's ADDITIONAL CHECKS
- * (grading-rubrics.ts warrantyPrompt, checks #2 and #3). gpt-4o-mini follows
- * those checks unreliably, so story-processor.ts decides them here and adds or
- * strips the model's suggestions to match. Pure leaf: no imports.
+ * The warranty grader's DTC-clearing and test-drive-mileage checks, decided in
+ * code only: they were checks #2 and #3 of grading-rubrics.ts warrantyPrompt until
+ * 2026-12-07 (⛔ Dave 2026-11-12, item C), when the prompt dropped them. The model
+ * followed them unreliably, so story-processor.ts adds or strips its suggestions
+ * to match. Pure leaf: no imports.
  *
  * Measured 2026-11-12 on 1,103 production warranty grades: the old patterns
  * missed "road tested" / "test driven" (39 of 62 missed mileage hints), read
