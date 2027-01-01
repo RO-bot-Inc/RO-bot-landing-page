@@ -1,0 +1,29 @@
+{
+ "tool": "chatgpt",
+ "n": 8,
+ "q": "Which companies make DVI software for franchise dealerships?",
+ "date": "2027-01-01T19:16:02.792Z",
+ "challenge": false,
+ "body": "Which companies make DVI software for franchise dealerships?\n\nSeveral companies offer Digital Vehicle Inspection (DVI) software for franchised automotive dealerships. The market includes standalone inspection platforms and larger dealership service-lane platforms with DVI built in.\n\nHere are the main companies I'd investigate.\n\nMajor DVI software providers\n \n\n1. \nXtime (Cox Automotive)\n\nDVI through Xtime Inspect.\n\nBuilt around franchise dealership service departments.\n\nService scheduling, customer communication, and service-lane workflow.\n\nXtime website\n \n\n2. \nDealer-FX\n\nONE Platform includes digital inspections.\n\nDesigned for OEM and franchise dealership service departments.\n\nService-lane workflow and customer engagement.\n\nDealer-FX website\n \n\n3. \nTruVideo\n\nVideo-based vehicle inspections.\n\nTechnician-to-customer video communication.\n\nCustomer education and service recommendations.\n\nTruVideo website\n \n\n4. \nmyKaarma\n\nDigital inspection and customer communication capabilities.\n\nService appointment, payment, and repair authorization workflows.\n\nDealership-focused platform.\n\nmyKaarma website\n \n\n5. \nAutoVitals\n\nDigital inspections with photos, videos, and technician notes.\n\nInspection workflow standardization.\n\nMulti-location management and reporting.\n\nParticularly relevant to franchise service networks.\n\nAutoVitals website\n \n\n6. \nKimoby\n\nDigital inspections and video.\n\nCustomer messaging and repair approvals.\n\nBroader service-lane operating platform.\n\nKimoby website\nKimoby\n+2\nOther companies worth investigating\n\nASA Automotive Systems – OMNI DVI, integrated with its TireMaster and GTX platforms. OMNI DVI\n\nRepair Shop Solutions – Standalone digital inspection software. RSS DVI\n\nMy shortlist for franchise dealerships\n\nIf you're evaluating vendors for a group of franchised new-car dealerships, I'd start with:\n\nCompany\n\n\t\n\nPrimary strength\n\n\n\n\nXtime\n\n\t\n\nDealership service-lane integration\n\n\n\n\nDealer-FX\n\n\t\n\nOEM/dealer service workflow\n\n\n\n\nTruVideo\n\n\t\n\nVideo inspections\n\n\n\n\nmyKaarma\n\n\t\n\nCustomer communication and approvals\n\n\n\n\nAutoVitals\n\n\t\n\nInspection standardization and multi-location reporting\n\n\n\n\nKimoby\n\n\t\n\nBroader service-lane platform\n\nOne question that would help narrow this down\n\nAre you looking for DVI software for:\n\nA franchise dealership group – multiple rooftops, centralized reporting, consistent inspection processes.\n\nA single franchise dealership – technician inspections, photos/videos, customer approvals.\n\nA DVI vendor to integrate with a DMS – CDK, Reynolds and Reynolds, Dealertrack, Tekion, etc.\n\nThe distinction matters because some vendors are designed specifically for franchised dealership service departments, while others primarily serve independent repair shops.\n\nChatGPT is AI and can make mistakes.",
+ "links": [
+  "https://www.xtime.com/?utm_source=chatgpt.com",
+  "https://www.dealer-fx.com/?utm_source=chatgpt.com",
+  "https://www.truvideo.com/?utm_source=chatgpt.com",
+  "https://www.mykaarma.com/?utm_source=chatgpt.com",
+  "https://www.autovitals.com/?utm_source=chatgpt.com",
+  "https://www.kimoby.com/?utm_source=chatgpt.com",
+  "https://www.asaauto.com/omni-dvi?utm_source=chatgpt.com",
+  "https://www.repairshopsolutions.com/about/digital-vehicle-inspections/?utm_source=chatgpt.com",
+  "https://chatgpt.com/",
+  "https://chatgpt.com/?noauth_recent_chat_failed=1",
+  "https://chatgpt.com/images",
+  "https://chatgpt.com/plugins?plugins_landing=1",
+  "https://openai.com/chatgpt/pricing/",
+  "https://help.openai.com/",
+  "https://chatgpt.com/settings",
+  "https://chatgpt.com/auth/login",
+  "https://chatgpt.com/auth/login_with?callback_path=%2F&connection=google-oauth2&screen_hint=login_or_signup&ext-web-mobile-direct-social-login=true",
+  "https://chatgpt.com/auth/login_with?callback_path=%2F&connection=windowslive&screen_hint=login_or_signup&ext-web-mobile-direct-social-login=true",
+  "https://chatgpt.com/auth/login_with?callback_path=%2F&connection=apple&screen_hint=login_or_signup&ext-web-mobile-direct-social-login=true"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "tool": "gemini",
+ "n": 5,
+ "q": "Is there inspection software technicians can use by voice?",
+ "date": "2027-01-01T19:14:38.560Z",
+ "challenge": false,
+ "body": "Gemini\nNew chat\nAgent\nScheduled\nVideos\nImages\nSign in to save activity\nAbout Gemini\nFor Business\nSubscriptions\nSettings\nSign in\nGet App\nConversation with Gemini\nYou said Is there inspection software technicians can use by voice?\n\nIs there inspection software technicians can use by voice?\n\nGemini said\n\nYes. Technicians can use voice-enabled and hands-free inspection software—ranging from directed voice systems that prompt each checklist step out loud to live AI field apps that listen to spoken observations, fill report fields, and attach photos or media while you work.\n   \nInspeq\n\nMain Approaches & Examples\n\nDirected Voice-Guided Workflows: Systems like Honeywell Voice (used with wireless headsets and industrial mobile devices) and SMG3 Voice Solutions walk technicians through checklists sequentially via voice prompts and spoken confirmations, enforcing step order and syncing data into enterprise asset management or ERP systems.\n   \nData Capture Systems\n\nLive AI & Multimodal Inspection Apps: Platforms like Inspeq combine voice commands with live camera capture to populate report fields in real time, map photos/video to inspection items, and flag missing data before you move on.\n Other field apps (such as InspectorData) support voice-to-text notes alongside offline capture and AI-assisted reporting.\n   \nInspeq\n+ 1\n\nOn-Device / Offline Voice Engines: Toolkits like Picovoice provide on-device voice AI for custom maintenance and inspection workflows where low latency, noisy environments, data privacy, or dead zones/offline sites matter.\n   \nPicovoice AI\n\nWhat to Check Before Choosing One\nFactor\tWhy It Matters\nNoise & PPE compatibility\tShop floors, mechanical rooms, and job sites need noise-robust microphones or headsets that work with gloves, helmets, or hearing protection.\nOffline capability\tBasements, tunnels, plants, or remote sites often lack reliable signal—verify whether voice recognition and saving work offline.\nStructured vs. freeform capture\tDecide if you want strict step-by-step voice prompts/confirmations or conversational dictation that maps into checklist fields and photos.\nSystem integrations\tCheck whether results need to flow directly into an existing CMMS, EAM, ERP, or client reporting format.\nWant help narrowing down voice inspection tools for your industry?\nYes\nSign in to connect to Google apps, create images, and more\nSign in\n\n\n\n\nAuto\n\nGemini is AI and can make mistakes.\n\nSign in",
+ "links": [
+  "https://www.google.com/intl/en/about/products",
+  "https://accounts.google.com/ServiceLogin?passive=1209600&osid=1&continue=https://gemini.google.com/app&followup=https://gemini.google.com/app&ec=GAZAkgU",
+  "https://gemini.google.com/",
+  "https://gemini.google.com/app",
+  "https://gemini.google.com/feature/agent",
+  "https://gemini.google.com/scheduled",
+  "https://gemini.google.com/videos",
+  "https://gemini.google.com/image",
+  "https://gemini.google.com/#"
+ ]
+}

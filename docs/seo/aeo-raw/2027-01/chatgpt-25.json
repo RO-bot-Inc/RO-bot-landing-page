@@ -1,0 +1,25 @@
+{
+ "tool": "chatgpt",
+ "n": 25,
+ "q": "What is TenthGear?",
+ "date": "2027-01-01T19:17:34.313Z",
+ "challenge": false,
+ "body": "What is TenthGear?\n\nTenthGear is a Chapel Hill, North Carolina-based technology startup that develops voice-first artificial intelligence software for automotive dealership service departments.\n\nIts goal is to help dealership technicians spend less time typing paperwork and more time repairing vehicles.\n\nWebsite: tenthgear.ai\n\n \nWhat does TenthGear actually do?\n\nIt uses AI to automate three major dealership service workflows:\n\n1. AI repair documentation: Technicians describe repairs verbally, and AI converts their notes into professional repair documentation, including the standard 3Cs:\n\nCustomer Complaint\n\nCause\n\nCorrection\n\n2. Digital vehicle inspections: Technicians verbally describe vehicle conditions, and the software builds multi-point inspection reports.\n\n3. AI-guided video inspections: It guides technicians through recording videos explaining recommended repairs to customers.\n\nWho founded it?\n\nFounder and CEO: Dave Sonders.\n\nHeadquarters: Chapel Hill, NC.\n\nCompany: RO-bot, Inc.\n\nOriginal product/company brand: RO-bot.\n\nRebranded as TenthGear in July 2026. \nTenthGear\n+2\n\nHow does it make money?\n\nTenthGear uses a subscription model priced per dealership store, per month.\n\nIts potential value proposition is:\n\nMore repair recommendations identified.\n\nHigher customer approval rates.\n\nLess technician administrative time.\n\nBetter warranty documentation and fewer rejected claims.\n\nIncreased revenue per repair order (RO). \nTenthGear\n+1\n\nWhy is it interesting?\n\nTenthGear is operating at the intersection of three growing markets:\n\nAutomotive dealership software.\n\nVertical AI/SaaS.\n\nWorkflow automation.\n\nRather than building another general-purpose AI chatbot, it is targeting a very specific, expensive problem in automotive dealerships: the time and revenue lost through inefficient service-department workflows.\n\nIn short: TenthGear is essentially an AI copilot for automotive dealership service departments, designed to help dealerships increase technician productivity and revenue.\n\nYou can explore its product and pricing.\n\nChatGPT is AI and can make mistakes.",
+ "links": [
+  "https://tenthgear.ai/?utm_source=chatgpt.com",
+  "https://tenthgear.ai/pricing/?utm_source=chatgpt.com",
+  "https://chatgpt.com/",
+  "https://chatgpt.com/?noauth_recent_chat_failed=1",
+  "https://chatgpt.com/images",
+  "https://chatgpt.com/?shopping=1&noauth_recent_chat_failed=1",
+  "https://chatgpt.com/plugins?plugins_landing=1",
+  "https://openai.com/chatgpt/pricing/",
+  "https://help.openai.com/",
+  "https://chatgpt.com/settings",
+  "https://chatgpt.com/?mode=voice",
+  "https://chatgpt.com/auth/login",
+  "https://chatgpt.com/auth/login_with?callback_path=%2F&connection=google-oauth2&screen_hint=login_or_signup&ext-web-mobile-direct-social-login=true",
+  "https://chatgpt.com/auth/login_with?callback_path=%2F&connection=windowslive&screen_hint=login_or_signup&ext-web-mobile-direct-social-login=true",
+  "https://chatgpt.com/auth/login_with?callback_path=%2F&connection=apple&screen_hint=login_or_signup&ext-web-mobile-direct-social-login=true"
+ ]
+}

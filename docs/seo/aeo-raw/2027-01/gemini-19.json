@@ -1,0 +1,19 @@
+{
+ "tool": "gemini",
+ "n": 19,
+ "q": "Is there voice AI built for automotive technicians?",
+ "date": "2027-01-01T19:12:56.297Z",
+ "challenge": false,
+ "body": "Gemini\nNew chat\nAgent\nScheduled\nVideos\nImages\nSign in to save activity\nAbout Gemini\nFor Business\nSubscriptions\nSettings\nSign in\nGet App\nConversation with Gemini\nYou said Is there voice AI built for automotive technicians?\n\nIs there voice AI built for automotive technicians?\n\nGemini said\n\nYes—voice AI exists for automotive repair operations, though most products target front-desk phone intake rather than hands-free work inside the service bay.\n   \nLineshift.ai\n\nBay-Side Voice AI for Technicians\n\nPurpose-built voice assistants for technicians working under the hood or beneath a lift are still emerging compared to phone-answering tools.\n One documented example is Fleet Rabbit, which offers hands-free voice capture aimed at fleet maintenance workshops:\n   \nBosar Agency\n+ 1\n\nRepair-order narration: Technicians speak naturally to log parts, labor time, and the 3 C's (Complaint, Cause, Correction) into structured work-order fields instead of typing.\n   \nFleetRabbit AI\n\nBay-noise handling: Designed to pick up speech around shop noise such as air tools, compressors, and idling engines.\n\nInspection & routing: Supports hands-free driver inspection logs (such as DVIRs) and routes reported defects into work orders.\n   \nFleetRabbit AI\n\nShop Phone & Front-Desk Voice AI (Indirectly Helps Techs)\n\nMost \"voice AI for auto repair\" platforms—such as AutoShop Voice AI, Lineshift, and SadaWorks—act as AI receptionists or call handlers.\n While callers speak to the AI rather than technicians speaking to it, the main benefit for technicians is fewer interruptions when service advisors are busy:\n   \nautoshopvoice.com\n+ 1\n\nIntake and triage: Captures vehicle year/make/model, symptoms, drivability, and drop-off vs. wait preferences, flagging urgent issues like no-start, overheating, or brake concerns.\n   \nautoshopvoice.com\n\nScheduling and status checks: Books appointments or appointment requests and answers routine \"is my car ready?\" or standard pricing questions without pulling advisors or techs off a job.\n   \nLineshift.ai\n\nPractical Limits in a Real Shop\n\nBefore adopting voice AI for technicians, check how well it holds up against everyday shop realities:\n\nAccents, slang, and part numbers: Generic voice-to-text often mangles OEM part numbers, torque specs, and regional shop slang—test it on real repair notes rather than clean demos.\n\nShop management system (DMS) sync: Verify whether a tool writes directly into your shop management system (such as Tekmetric or Shop-Ware) or stages a summary for an advisor to review and confirm.\n   \nautoshopvoice.com\n\nDiagnostic guardrails: Voice assistants work best for structured intake and documentation; guessing diagnoses or quoting uninspected repairs over the phone creates rework and disputes.\n\nIf you want to narrow this down for a specific shop setup:\nCompare bay narration vs. AI phone receptionists\nCheck shop management system voice integrations\nSign in to save your chats and pick up where you left off.\nSign in\n\n\n\n\nAuto\n\nGemini is AI and can make mistakes.\n\nSign in",
+ "links": [
+  "https://www.google.com/intl/en/about/products",
+  "https://accounts.google.com/ServiceLogin?passive=1209600&osid=1&continue=https://gemini.google.com/app&followup=https://gemini.google.com/app&ec=GAZAkgU",
+  "https://gemini.google.com/",
+  "https://gemini.google.com/app",
+  "https://gemini.google.com/feature/agent",
+  "https://gemini.google.com/scheduled",
+  "https://gemini.google.com/videos",
+  "https://gemini.google.com/image",
+  "https://gemini.google.com/#"
+ ]
+}
