@@ -1,0 +1,19 @@
+{
+ "tool": "gemini",
+ "n": 10,
+ "q": "What software helps technicians write warranty repair stories?",
+ "date": "2027-01-01T19:12:56.234Z",
+ "challenge": false,
+ "body": "Gemini\nNew chat\nAgent\nScheduled\nVideos\nImages\nSign in to save activity\nAbout Gemini\nFor Business\nSubscriptions\nSettings\nSign in\nGet App\nConversation with Gemini\nYou said What software helps technicians write warranty repair stories?\n\nWhat software helps technicians write warranty repair stories?\n\nGemini said\n\nDedicated tools for writing technician warranty repair stories fall into two main buckets: purpose-built AI story writers and general AI or shop-management workflows used around the bay.\n   \nwarrantywriter.com\n\n1. Dedicated AI Warranty Story Writers\n\nWarrantyWriter: Built specifically for automotive technicians to turn rough shop-floor shorthand into structured Complaint, Cause, and Correction narratives, with optional parts, labor, notes, saved claim history, and repair-order hour tracking.\n It is designed to organize the facts you provide rather than invent diagnostic evidence, though every draft still needs a review against the repair order before submission.\n\nwarrantywriter.com\n+ 1\n2. General AI Assistants & Custom Prompts\n\nMany technicians and service writers also use general large language models (such as Gemini or ChatGPT) with a structured prompt or custom workflow to turn quick bay notes into audit-friendly language (e.g., clearly separating Complaint, Cause, and Correction and avoiding vague shorthand).\n\nStrengths: Flexible, fast, and easy to tailor to a specific manufacturer's tone or internal shop checklist.\n\nWatchouts: General models can smooth over missing measurements, test results, or exact part/DTC details if your notes are sparse—and you must follow your dealership's or OEM's data-privacy rules before pasting vehicle or customer details.\n\n3. Dealer Management Systems (DMS) & Warranty Platforms\n\nFull dealership platforms—such as CDK Global (including its Warranty Revenue Assistance Program), Reynolds & Reynolds ERA-IGNITE, or connected workshop tools—handle warranty claim submission, labor times, accounting, and audit/evidence tracking rather than acting purely as a bay-side story generator.\n They work best alongside clear technician notes so the claim data and story match.   \nWickedFile\n\nQuick Tip for Better Stories (Regardless of Tool)\n\nSoftware only polishes what you give it. Jot down what failed or how it was verified, what test or measurement proved the cause, and what exact repair/part/calibration fixed and re-verified it—then let the tool format the prose.\n   \nwarrantywriter.com\n\nHow would you like to take this further?\nCreate a reusable Complaint-Cause-Correction prompt template\nReview common reasons warranty stories get rejected\nSign in to connect to Google apps, create images, and more\nSign in\n\n\n\n\nAuto\n\nGemini is AI and can make mistakes.\n\nSign in",
+ "links": [
+  "https://www.google.com/intl/en/about/products",
+  "https://accounts.google.com/ServiceLogin?passive=1209600&osid=1&continue=https://gemini.google.com/app&followup=https://gemini.google.com/app&ec=GAZAkgU",
+  "https://gemini.google.com/",
+  "https://gemini.google.com/app",
+  "https://gemini.google.com/feature/agent",
+  "https://gemini.google.com/scheduled",
+  "https://gemini.google.com/videos",
+  "https://gemini.google.com/image",
+  "https://gemini.google.com/#"
+ ]
+}

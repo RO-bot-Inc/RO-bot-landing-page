@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "n": 14,
+ "q": "What makes a warranty RO story get approved or denied?",
+ "date": "2027-01-01T19:14:37.359Z",
+ "challenge": false,
+ "body": "Sign in\nConversation with Gemini\n\nWhat makes a warranty RO story get approved or denied?\n\ncontent_copy\nedit\n\nA warranty repair order (RO) story gets approved when it proves a covered defect through a logical Complaint, Cause, and Correction (3 Cs) chain backed by matching records. It gets denied—or charged back during an audit—when the narrative is vague, skips how the defect was verified, or conflicts with coverage rules and supporting documentation.\ndealernavi.com\n\nRepair order story and verification. Source: Autoweb\nWhat Makes an RO Story Get Approved\n\nClear 3 Cs alignment: The Complaint states the customer's symptom in specific terms (conditions, sound/feel, warning lights), the Cause identifies the specific failed component and how it failed—not just a part name or repeated symptom—and the Correction matches that exact root cause.\ndealernavi.com\n\nDocumented verification: Notes show how the technician reproduced and confirmed the concern (test drive, scan tool data, pressure/voltage checks, or inspection findings) rather than jumping straight to part replacement.\n\nLabor-to-story fit: Every billed labor operation, diagnostic step, and replaced part aligns directly with what the story says was tested and fixed, within manufacturer labor guides and policy rules.\nOne View\n\nClean supporting records: VIN, mileage in/out, clock/punch times, prior approval numbers, photos/scan printouts, and part-retention records match the story with zero contradictions.\nOne View\n\nCommon Reasons RO Stories Get Denied or Charged Back\n\nDenial / Chargeback Trigger\n\n\t\n\nWhat Goes Wrong in the Story or Claim\n\n\n\n\nVague or circular Cause\n\n\t\n\nCause repeats the customer concern (\"customer states rattle\") or names a part (\"bad sensor\") without stating the actual failure mode or test result.\n\n\n\n\nUnverified concern or \"no fault found\"\n\n\t\n\nWork is claimed without showing how the concern was duplicated, or codes/tests are unclear.\n\n\n\n\nCorrection mismatch\n\n\t\n\nReplaced parts, updates, or labor ops do not logically resolve the stated cause.\n\n\n\n\nCoverage or exclusion conflicts\n\n\t\n\nTime/mileage limits are exceeded, the component is excluded or normal-characteristic, or outside influence/neglect/modifications caused the failure.\n\n\n\n\nMissing or conflicting proof\n\n\t\n\nMissing prior approvals, mismatched mileage/VIN, unattached scan/photo evidence, or punch times that do not support billed labor.\n\nmore_horiz\nExample: Weak vs. Strong RO Story\n\nWeak: Complaint: Customer states check engine light is on and engine stumbles. Cause: Faulty ignition coil. Correction: Replaced coil and cleared code.\n\nStrong: Complaint: Customer states MIL is illuminated and engine hesitates under light acceleration around 35 mph. Cause: Verified P0302 misfire on scan tool; swapped cylinder 2 coil with cylinder 3 and retested—misfire followed coil due to secondary insulation breakdown. Correction: Installed new cylinder 2 ignition coil per service manual, cleared DTCs, and verified smooth operation on road test.\n\nWays to go deeper on warranty RO claims:\nRewrite a draft RO story to fix weak spots\nprompt_suggestion\nCheck OEM vs. extended warranty claim rules\nprompt_suggestion\ncontent_copy\nmore_horiz\narrow_downward\n\nSign in to connect to Google apps, create images, and more\n\nSign in\nplus\nAsk Gemini\n\n\n\n\nAuto\nkeyboard_arrow_down\nmic\n\nGemini is AI and can make mistakes.",
+ "links": [
+  "https://gemini.google.com/app",
+  "https://gemini.google.com/feature/agent",
+  "https://gemini.google.com/scheduled",
+  "https://gemini.google.com/videos",
+  "https://gemini.google.com/image",
+  "https://gemini.google.com/signin?continue=https%3A%2F%2Fgemini.google.com%2F%3Fsi_src%3Dsidenav_chats",
+  "https://gemini.google/about/?utm_source=gemini&utm_medium=web&utm_campaign=gemini_zero_state_link_to_marketing_microsite",
+  "https://g.co/cloud/gemini-for-business",
+  "https://gemini.google/subscriptions?utm_source=gemini&utm_medium=web&utm_campaign=gemini_pro_upsell_setting",
+  "https://gemini.google.com/signin?continue=https%3A%2F%2Fgemini.google.com%2F%3Fsi_src%3Dsidenav_footer",
+  "https://gemini.google.com/app/download?entry_point=sidenav_signed_out_button",
+  "https://gemini.google.com/signin?continue=https%3A%2F%2Fgemini.google.com%2Fapp%3Fsi_src%3Dtop_bar",
+  "https://www.google.com/intl/en/about/products",
+  "https://accounts.google.com/ServiceLogin?passive=1209600&osid=1&continue=https://gemini.google.com/app&followup=https://gemini.google.com/app&ec=GAZAkgU"
+ ]
+}

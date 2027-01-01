@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "n": 9,
+ "q": "How do I write a warranty 3C story (concern, cause, correction)?",
+ "date": "2027-01-01T19:16:20.713Z",
+ "challenge": false,
+ "body": "Sign in\nConversation with Gemini\n\nHow do I write a warranty 3C story (concern, cause, correction)?\n\ncontent_copy\nedit\n\nA strong warranty 3C story (Concern, Cause, Correction) gives the manufacturer or warranty administrator a clear, verifiable chain of facts so claims get approved without back-and-forth questions.\n\nKeep every line objective, specific, and tied to evidence. Avoid guesswork, vague complaints, or unverified assumptions.\n\n1\nDocument the Concern (What the customer reported and what you verified)\n\nStart with the customer's complaint in plain terms, then add what you observed during inspection or testing. Include when, where, and how the issue occurs (for example, cold start vs. under load, mileage or operating hours, error codes, or physical damage).\n\n2\nIsolate the Cause (Why the failure happened)\n\nState the exact root cause or failed component found during diagnosis—not just a symptom or a guess. Reference the test, measurement, or inspection result that proved it (such as out-of-spec voltage, worn seal, or internal fault code). If the exact root cause is still inconclusive after testing, state what was ruled out and what you observed instead.\n\n3\nRecord the Correction (How you fixed and verified it)\n\nList the exact repair actions taken, including part numbers, part quantities, torque specs or calibration steps if relevant, and software/firmware updates. End with the post-repair verification test showing the unit now operates normally.\n\n4\nReview for claim readiness\n\nRead all three sections together and check that every part number, fault code, measurement, and action matches your work order and photos. Remove filler words or opinionated language so a reviewer can audit the claim in seconds.\n\nExample: Strong vs. Weak 3C Story\n\nElement\n\n\t\n\nWeak (Likely Rejected or Delayed)\n\n\t\n\nStrong (Clear and Auditable)\n\n\n\n\nConcern\n\n\t\n\nCustomer says unit is leaking water and won't heat properly.\n\n\t\n\nCustomer reported water pooling under the base and lukewarm output after 5 minutes of operation at 42 hours runtime. Verified active drip from lower manifold seam during test run.\n\n\n\n\nCause\n\n\t\n\nBad gasket or maybe pump pressure is too high.\n\n\t\n\nFound pinched O-ring (P/N 4082-B) on lower manifold outlet; pressure test held 18 PSI instead of 35 PSI spec due to bypass seal wear.\n\n\n\n\nCorrection\n\n\t\n\nReplaced parts and tested; works fine now.\n\n\t\n\nReplaced lower manifold O-ring (P/N 4082-B) and bypass seal kit (P/N 9104-K); torqued manifold bolts to 12 Nm. Ran 15-minute cycle at 35 PSI with zero leaks and normal temperature rise.\n\nmore_horiz\nQuick Rules That Prevent Claim Denials\n\nSeparate symptom from cause: \"No power\" is a concern; \"blown 15A thermal fuse caused by seized blower motor drawing 22A\" is a cause.\n\nTie claims to measurements or codes: Include actual readings, fault codes, or physical findings rather than words like \"bad,\" \"broken,\" or \"normal\" alone.\n\nKeep the correction matched to the cause: Every replaced part or major adjustment in Correction should trace back to something identified in Concern or Cause.\n\nIf you want to put this into practice right now:\nDraft a 3C story from my notes\nprompt_suggestion\nTighten up a draft 3C story\nprompt_suggestion\ncontent_copy\nmore_horiz\narrow_downward\n\nSign in to connect to Google apps, create images, and more\n\nSign in\nplus\nAsk Gemini\n\n\n\n\nAuto\nkeyboard_arrow_down\nmic\n\nGemini is AI and can make mistakes.",
+ "links": [
+  "https://gemini.google.com/app",
+  "https://gemini.google.com/feature/agent",
+  "https://gemini.google.com/scheduled",
+  "https://gemini.google.com/videos",
+  "https://gemini.google.com/image",
+  "https://gemini.google.com/signin?continue=https%3A%2F%2Fgemini.google.com%2F%3Fsi_src%3Dsidenav_chats",
+  "https://gemini.google/about/?utm_source=gemini&utm_medium=web&utm_campaign=gemini_zero_state_link_to_marketing_microsite",
+  "https://g.co/cloud/gemini-for-business",
+  "https://gemini.google/subscriptions?utm_source=gemini&utm_medium=web&utm_campaign=gemini_pro_upsell_setting",
+  "https://gemini.google.com/signin?continue=https%3A%2F%2Fgemini.google.com%2F%3Fsi_src%3Dsidenav_footer",
+  "https://gemini.google.com/app/download?entry_point=sidenav_signed_out_button",
+  "https://gemini.google.com/signin?continue=https%3A%2F%2Fgemini.google.com%2Fapp%3Fsi_src%3Dtop_bar",
+  "https://www.google.com/intl/en/about/products",
+  "https://accounts.google.com/ServiceLogin?passive=1209600&osid=1&continue=https://gemini.google.com/app&followup=https://gemini.google.com/app&ec=GAZAkgU"
+ ]
+}

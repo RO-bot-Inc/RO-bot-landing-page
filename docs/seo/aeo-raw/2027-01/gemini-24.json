@@ -1,0 +1,19 @@
+{
+ "tool": "gemini",
+ "n": 24,
+ "q": "How much does dealership inspection software cost per store?",
+ "date": "2027-01-01T19:15:12.334Z",
+ "challenge": false,
+ "body": "Gemini\nNew chat\nAgent\nScheduled\nVideos\nImages\nSign in to save activity\nAbout Gemini\nFor Business\nSubscriptions\nSettings\nSign in\nGet App\nConversation with Gemini\nYou said How much does dealership inspection software cost per store?\n\nHow much does dealership inspection software cost per store?\n\nGemini said\n\nMost dealership or service-bay digital vehicle inspection (DVI) tools—when bundled in shop management or inspection platforms with published pricing—run roughly $100 to $450+ per store per month, while dedicated enterprise dealership platforms (such as those integrating deeply with franchise Dealer Management Systems or multi-bay service workflows) typically use custom quote pricing rather than public flat rates.\n   \nDealerVLO\n\nActual per-store costs depend heavily on whether you are pricing an independent/used-car service bay or a high-volume franchise dealership, and how the vendor bills:\n\nPricing Model\tTypical Per-Store Range\tWhat Affects the Bill\nFlat per-location / shop plan\t~$100 – $450+ / month (some entry/basic tools lower; higher tiers reach ~$439–$999+ for full shop suites)\tFeature tier (photos/video, custom checklists, CRM/follow-up, multi-shop reporting) and monthly vs. annual billing.\nBase + per-user / per-seat\t~$180 – $500+ / month depending on headcount\tNumber of technicians, service advisors, and managers logging in beyond included seats (e.g., ~$20/mo per extra seat on some platforms).\nCustom enterprise / DMS-integrated\tCustom quote (varies by store volume, bays, and group size)\tFranchise/enterprise dealership scale, DMS integration, multi-store group discounts, and custom workflows.\nCommon Extra Costs to Factor In\n\nOnboarding & migration: One-time setup or data migration fees can apply depending on the vendor and contract terms.\n   \nAutograff\n\nAdd-on modules: CRM, automated follow-ups/marketing, labor guides, or multi-location analytics are sometimes priced separately from the base subscription.\n   \nAutograff\n\nHardware & workflow time: Tablets/cases for techs and paid technician time to complete thorough photo/video inspections are separate operational costs outside the software license.\n   \nWickedFile\n\nBecause franchise dealerships and multi-rooftop groups rarely rely on standalone entry-level shop apps without checking DMS compatibility, getting accurate per-store numbers usually requires comparing total monthly cost per location (base fee + user seats + add-ons + any onboarding) across 2–3 quotes.\n\nTo narrow this down for your store:\nCompare franchise vs. independent inspection software models\nBuild a per-store software cost checklist\nSign in to connect to Google apps, create images, and more\nSign in\n\n\n\n\nAuto\n\nGemini is AI and can make mistakes.\n\nSign in",
+ "links": [
+  "https://www.google.com/intl/en/about/products",
+  "https://accounts.google.com/ServiceLogin?passive=1209600&osid=1&continue=https://gemini.google.com/app&followup=https://gemini.google.com/app&ec=GAZAkgU",
+  "https://gemini.google.com/",
+  "https://gemini.google.com/app",
+  "https://gemini.google.com/feature/agent",
+  "https://gemini.google.com/scheduled",
+  "https://gemini.google.com/videos",
+  "https://gemini.google.com/image",
+  "https://gemini.google.com/#"
+ ]
+}

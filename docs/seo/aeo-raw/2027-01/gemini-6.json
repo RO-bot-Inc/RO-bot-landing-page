@@ -1,0 +1,24 @@
+{
+ "tool": "gemini",
+ "n": 6,
+ "q": "Do inspection videos increase customer approval of recommended repairs?",
+ "date": "2027-01-01T19:15:06.354Z",
+ "challenge": false,
+ "body": "Sign in\nConversation with Gemini\n\nDo inspection videos increase customer approval of recommended repairs?\n\ncontent_copy\nedit\n\nYes. Inspection videos consistently increase customer approval of recommended repairs—often roughly doubling approval rates compared to text- or paper-only inspections.\nVentaVid\n\nWhat the Data Shows\n\nApproval lift: Industry research (including J.D. Power service data) shows customer approval of recommended work jumps from roughly 17%–24% on paper- or text-only inspections to 41%–51% when visual evidence like photos or video is included.\nReynolds and Reynolds\n\nHigher average tickets: Service analyses also report higher out-of-pocket / average repair order spend when visual proof accompanies an estimate (for example, $640 vs. $410 in one reported comparison, or +$128 per repair order in a multi-store digital vehicle inspection case study).\nWickedFile\n\nStrong customer demand: Around 64% of customers say they want photo or video evidence with inspection results, yet far fewer receive it—creating a major trust and transparency advantage for businesses that provide it consistently.\nVentaVid\n\nWhy Inspection Videos Work\n\nCloses the trust gap: Many customers worry about unnecessary upsells; seeing a worn belt, leaking seal, or cracked component directly on their vehicle turns an abstract recommendation into visible proof.\n\nClarifies urgency and context: A short clip lets the technician show why something matters now versus later (for example, comparing a worn pad against a healthy specification or showing active seepage).\n\nPairs well with frictionless approval: Videos convert best when attached directly to a mobile estimate with clear line-item pricing and one-tap or text approval, rather than sent cold without context.\nLas Vegas AI Services\n\nPractical Tips to Get Results\n\nKeep clips brief and focused: Aim for 30–90 seconds showing the exact issue, nearby reference points, and safety or wear impact rather than meandering walkarounds.\n\nPair video with clear pricing and priority: Label items clearly (e.g., Needs Attention Now vs. Monitor / Future) alongside exact costs so customers can decide item by item.\n\nProtect shop workflow: Make sure filming is quick on the bay floor and paid or budgeted for in technician time so speed and inspection quality do not slip.\nWickedFile\n\n(Note: Signing in to a Google Account lets you save your chat history and return to threads like this anytime.)\n\nTo take this further:\nDraft a 60-second inspection video script template\nprompt_suggestion\nCompare top digital vehicle inspection tools\nprompt_suggestion\nCalculate potential revenue lift from video approvals\nprompt_suggestion\ncontent_copy\nmore_horiz\narrow_downward\n\nSign in to connect to Google apps, create images, and more\n\nSign in\nplus\nAsk Gemini\n\n\n\n\nAuto\nkeyboard_arrow_down\nmic\n\nGemini is AI and can make mistakes.",
+ "links": [
+  "https://gemini.google.com/app",
+  "https://gemini.google.com/feature/agent",
+  "https://gemini.google.com/scheduled",
+  "https://gemini.google.com/videos",
+  "https://gemini.google.com/image",
+  "https://gemini.google.com/signin?continue=https%3A%2F%2Fgemini.google.com%2F%3Fsi_src%3Dsidenav_chats",
+  "https://gemini.google/about/?utm_source=gemini&utm_medium=web&utm_campaign=gemini_zero_state_link_to_marketing_microsite",
+  "https://g.co/cloud/gemini-for-business",
+  "https://gemini.google/subscriptions?utm_source=gemini&utm_medium=web&utm_campaign=gemini_pro_upsell_setting",
+  "https://gemini.google.com/signin?continue=https%3A%2F%2Fgemini.google.com%2F%3Fsi_src%3Dsidenav_footer",
+  "https://gemini.google.com/app/download?entry_point=sidenav_signed_out_button",
+  "https://gemini.google.com/signin?continue=https%3A%2F%2Fgemini.google.com%2Fapp%3Fsi_src%3Dtop_bar",
+  "https://www.google.com/intl/en/about/products",
+  "https://accounts.google.com/ServiceLogin?passive=1209600&osid=1&continue=https://gemini.google.com/app&followup=https://gemini.google.com/app&ec=GAZAkgU"
+ ]
+}

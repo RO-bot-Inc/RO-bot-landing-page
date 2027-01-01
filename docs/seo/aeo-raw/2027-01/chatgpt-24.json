@@ -1,0 +1,25 @@
+{
+ "tool": "chatgpt",
+ "n": 24,
+ "q": "How much does dealership inspection software cost per store?",
+ "date": "2027-01-01T19:17:10.195Z",
+ "challenge": false,
+ "body": "How much does dealership inspection software cost per store?\n\nDealership inspection software typically costs $100–$500 per store per month, depending on the type of inspections, number of users, integrations, and reporting capabilities.\n\nIf you're referring to digital vehicle inspection (DVI) software used by dealership service departments, here's a reasonable market breakdown.\n\nTypical pricing per dealership rooftop\n\nSoftware category\n\n\t\n\nMonthly cost/store\n\n\t\n\nAnnual cost/store\n\n\n\n\nBasic inspection forms and checklists\n\n\t\n\n$50–$150\n\n\t\n\n$600–$1,800\n\n\n\n\nDigital vehicle inspections (DVI)\n\n\t\n\n$150–$300\n\n\t\n\n$1,800–$3,600\n\n\n\n\nAdvanced DVI with photos, videos, customer approvals\n\n\t\n\n$300–$500\n\n\t\n\n$3,600–$6,000\n\n\n\n\nEnterprise dealership inspection platform\n\n\t\n\n$500–$1,500+\n\n\t\n\n$6,000–$18,000+\n\nThese are estimated market ranges, not standardized vendor quotes.\n\nExamples of published pricing\n\nIdentifix Shop Manager: $159/month for its Essential plan, which includes digital vehicle inspections. Pricing\n\nBlueDriver MAX: $198/month, including two diagnostic devices. Pricing\n\nCarDr TrueCost: $499/month per rooftop, with additional user/device fees. Pricing\n\nWhat I'd budget for a dealership software business\n\nIf you're evaluating the market or developing a competing product, I'd use these benchmarks:\n\nCustomer segment\n\n\t\n\nSuggested monthly price/store\n\n\n\n\nIndependent dealership\n\n\t\n\n$99–$149\n\n\n\n\nSmall franchise dealership\n\n\t\n\n$199–$299\n\n\n\n\nLarge franchise dealership\n\n\t\n\n$399–$599\n\n\n\n\nDealer group / enterprise\n\n\t\n\n$750–$1,500+\n\nOne important distinction\n\nThere are several different products that get called dealership inspection software:\n\nService-lane DVI: Technician inspections, photos, videos, repair recommendations, and customer approvals.\n\nUsed-car acquisition inspections: Mechanical and cosmetic vehicle condition assessments.\n\nReconditioning software: Tracking inspections, repairs, and vehicle readiness.\n\nLot inspections: Inventory condition, damage documentation, and vehicle tracking.\n\nWhich type are you researching? The pricing can differ considerably, and I can narrow this down to actual competitors and their per-rooftop pricing.\n\nChatGPT is AI and can make mistakes.",
+ "links": [
+  "https://www.identifix.com/shop-manager/pricing/?lead_source=Search+Ad&lead_source_detail=Microsoft&utm_source=chatgpt.com",
+  "https://www.bluedrivermax.com/scan-first?utm_source=chatgpt.com",
+  "https://cardr.com/faqs?utm_source=chatgpt.com",
+  "https://chatgpt.com/",
+  "https://chatgpt.com/?noauth_recent_chat_failed=1",
+  "https://chatgpt.com/images",
+  "https://chatgpt.com/plugins?plugins_landing=1",
+  "https://openai.com/chatgpt/pricing/",
+  "https://help.openai.com/",
+  "https://chatgpt.com/settings",
+  "https://chatgpt.com/?mode=voice",
+  "https://chatgpt.com/auth/login",
+  "https://chatgpt.com/auth/login_with?callback_path=%2F&connection=google-oauth2&screen_hint=login_or_signup&ext-web-mobile-direct-social-login=true",
+  "https://chatgpt.com/auth/login_with?callback_path=%2F&connection=windowslive&screen_hint=login_or_signup&ext-web-mobile-direct-social-login=true",
+  "https://chatgpt.com/auth/login_with?callback_path=%2F&connection=apple&screen_hint=login_or_signup&ext-web-mobile-direct-social-login=true"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "tool": "gemini",
+ "n": 25,
+ "q": "What is TenthGear?",
+ "date": "2027-01-01T19:15:36.623Z",
+ "challenge": false,
+ "body": "Gemini\nNew chat\nAgent\nScheduled\nVideos\nImages\nSign in to save activity\nAbout Gemini\nFor Business\nSubscriptions\nSettings\nSign in\nGet App\nConversation with Gemini\nYou said What is TenthGear?\n\nWhat is TenthGear?\n\nGemini said\n\nTenthGear is a voice-first AI software platform built for automotive dealership service departments (rebranded from RO-bot in July 2026).\n It lets service technicians speak their notes instead of typing them on keyboards or tablets, reducing screen time so they can spend more time working on vehicles.\n   \nTenthGear\n+ 1\n\nCore Features\n\nAI-Powered Repair Stories (3Cs Documentation): Converts spoken technician notes into structured Complaint, Cause, and Correction narratives, scoring them against criteria for warranty, customer-pay, or recall lines and flagging missing details before submission.\n\nVoice-First Multi-Point Inspections (MPI): Lets technicians call out inspection findings hands-free as they examine a vehicle, rather than stopping to click through digital forms.\n\nAI-Guided Video Inspections: Uses inspection and diagnostic data to generate a script and on-screen teleprompter, guiding technicians on what to show and say when recording customer-facing inspection videos.\n\nTenthGear\n+ 2\nIntegrations & Pricing\n\nTenthGear runs on web-connected devices alongside existing dealership management systems (DMS)—such as Tekion, CDK, Reynolds, Dealertrack, and Auto/Mate—and is priced per store, per month.\n   \nTenthGear\n\n(Note: A separate online retailer called Tenth Gear Motor Hub sells automotive parts and accessories.)\n   \nTenth Gear Motor Hub\n\nTo explore TenthGear further:\nCompare TenthGear against traditional DVI tools\nSee how warranty story grading works\nSign in to connect to Google apps, create images, and more\nSign in\n\n\n\n\nAuto\n\nGemini is AI and can make mistakes.\n\nSign in",
+ "links": [
+  "https://www.google.com/intl/en/about/products",
+  "https://accounts.google.com/ServiceLogin?passive=1209600&osid=1&continue=https://gemini.google.com/app&followup=https://gemini.google.com/app&ec=GAZAkgU",
+  "https://gemini.google.com/",
+  "https://gemini.google.com/app",
+  "https://gemini.google.com/feature/agent",
+  "https://gemini.google.com/scheduled",
+  "https://gemini.google.com/videos",
+  "https://gemini.google.com/image",
+  "https://gemini.google.com/#"
+ ]
+}
