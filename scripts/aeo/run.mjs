@@ -11,6 +11,7 @@ const OUT = `docs/seo/aeo-raw/${new Date().toISOString().slice(0, 7)}`; fs.mkdir
 const [tool, from = 1, to = 27] = process.argv.slice(2);
 const URLS = { chatgpt: 'https://chatgpt.com/', perplexity: 'https://www.perplexity.ai/', gemini: 'https://gemini.google.com/app' };
 const qs = fs.readFileSync(HERE + 'questions.txt', 'utf8').trim().split('\n').map(l => l.split('|')).filter(([n]) => +n >= +from && +n <= +to);
+if (!URLS[tool] || !qs.length) { console.error(`nothing to ask: tool "${tool}", from "${from}", to "${to}" (pass from and to as separate arguments; zsh does not split "1 9")`); process.exit(1); }
 const b = await chromium.launch({ headless: process.env.AEO_HEADLESS === '1' }); // AEO_HEADLESS=1 where there is no screen
 for (const [n, q] of qs) {
   const ctx = await b.newContext({ viewport: { width: 1366, height: 900 } });
